@@ -4704,7 +4704,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">150</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Dragon Valley (west)</param>
 		</goals>
 	</quest>
@@ -4724,7 +4724,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters on the 3rd floor of the Cruma Tower</param>
 		</goals>
 	</quest>
@@ -4741,7 +4741,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters on the 3rd floor of the Cruma Tower</param>
 		</goals>
 	</quest>
@@ -4758,7 +4758,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters on the 3rd floor of the Cruma Tower</param>
 		</goals>
 	</quest>
@@ -4775,7 +4775,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">30</param>
 			<param name="goalString">Level Managers and Level Watchers</param>
 		</goals>
 	</quest>
@@ -4792,7 +4792,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">30</param>
 			<param name="goalString">Level Managers and Level Watchers</param>
 		</goals>
 	</quest>
@@ -4813,7 +4813,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Dragon Valley (east)</param>
 		</goals>
 	</quest>
@@ -4833,7 +4833,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Dragon Valley (east)</param>
 		</goals>
 	</quest>
@@ -4853,7 +4853,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Dragon Valley (east)</param>
 		</goals>
 	</quest>
@@ -4873,7 +4873,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Dragon Valley (east)</param>
 		</goals>
 	</quest>
@@ -4893,7 +4893,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Dragon Valley (east)</param>
 		</goals>
 	</quest>
@@ -4913,7 +4913,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters on the 2nd floor of the Cruma Tower</param>
 		</goals>
 	</quest>
@@ -4930,7 +4930,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters on the 2nd floor of the Cruma Tower</param>
 		</goals>
 	</quest>
@@ -4947,7 +4947,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters on the 2nd floor of the Cruma Tower</param>
 		</goals>
 	</quest>
@@ -4964,7 +4964,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">30</param>
 			<param name="goalString">Level Managers and Level Watchers</param>
 		</goals>
 	</quest>
@@ -4981,7 +4981,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">30</param>
 			<param name="goalString">Level Managers and Level Watchers</param>
 		</goals>
 	</quest>
@@ -5002,7 +5002,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Sel Mahum Snipers</param>
 		</goals>
 	</quest>
@@ -5022,7 +5022,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Sel Mahum Bandits</param>
 		</goals>
 	</quest>
@@ -5042,7 +5042,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Sel Mahum Berserkers</param>
 		</goals>
 	</quest>
@@ -5062,7 +5062,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Sel Mahum Mages</param>
 		</goals>
 	</quest>
@@ -5083,7 +5083,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Sel Mahum Thieves or Elite Sel Mahum Thieves</param>
 		</goals>
 	</quest>
@@ -5105,7 +5105,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Giant Mercenaries</param>
 		</goals>
 	</quest>
@@ -5126,7 +5126,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Mutated Fighters</param>
 		</goals>
 	</quest>
@@ -5147,7 +5147,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Mutated Trackers</param>
 		</goals>
 	</quest>
@@ -5168,7 +5168,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Mutated Archers</param>
 		</goals>
 	</quest>
@@ -5189,7 +5189,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters at the entrance to the Giant's Cave</param>
 		</goals>
 	</quest>
@@ -5211,7 +5211,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Tailed Warriors</param>
 		</goals>
 	</quest>
@@ -5232,7 +5232,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Tailed Hunters</param>
 		</goals>
 	</quest>
@@ -5253,7 +5253,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Tailed Berserkers</param>
 		</goals>
 	</quest>
@@ -5274,7 +5274,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Tailed Wizards</param>
 		</goals>
 	</quest>
@@ -5296,7 +5296,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Hot Springs</param>
 		</goals>
 	</quest>
@@ -5494,7 +5494,7 @@
 			<param name="rewardSp">250000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">150</param>
 			<param name="goalString">Monsters in the west of Gorde Canyon</param>
 		</goals>
 	</quest>
@@ -5515,7 +5515,7 @@
 			<param name="rewardSp">250000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">150</param>
 			<param name="goalString">Monsters in the west of Gorde Canyon</param>
 		</goals>
 	</quest>
@@ -5537,7 +5537,7 @@
 			<param name="rewardSp">250000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">150</param>
 			<param name="goalString">Monsters in the west of Gorde Canyon</param>
 		</goals>
 	</quest>
@@ -5559,7 +5559,7 @@
 			<param name="rewardSp">250000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">150</param>
 			<param name="goalString">Monsters in the east of Gorde Canyon</param>
 		</goals>
 	</quest>
@@ -5580,7 +5580,7 @@
 			<param name="rewardSp">250000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">150</param>
 			<param name="goalString">Monsters in the east of Gorde Canyon</param>
 		</goals>
 	</quest>
@@ -6173,7 +6173,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters on the 3rd floor of the Cruma Tower</param>
 		</goals>
 	</quest>
@@ -6191,7 +6191,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters on the 3rd floor of the Cruma Tower</param>
 		</goals>
 	</quest>
@@ -6209,7 +6209,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">30</param>
 			<param name="goalString">Level Managers and Level Watchers</param>
 		</goals>
 	</quest>
@@ -6231,7 +6231,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Bee Hive (east)</param>
 		</goals>
 	</quest>
@@ -6251,7 +6251,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Bee Hive (east)</param>
 		</goals>
 	</quest>
@@ -6272,7 +6272,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Dragon Valley (east)</param>
 		</goals>
 	</quest>
@@ -6293,7 +6293,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Dragon Valley (east)</param>
 		</goals>
 	</quest>
@@ -6314,7 +6314,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Dragon Valley (east)</param>
 		</goals>
 	</quest>
@@ -6335,7 +6335,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Dragon Valley (east)</param>
 		</goals>
 	</quest>
@@ -6356,7 +6356,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Dragon Valley (east)</param>
 		</goals>
 	</quest>
@@ -6377,7 +6377,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters on the 2nd floor of the Cruma Tower</param>
 		</goals>
 	</quest>
@@ -6395,7 +6395,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters on the 2nd floor of the Cruma Tower</param>
 		</goals>
 	</quest>
@@ -6413,7 +6413,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">30</param>
 			<param name="goalString">Level Managers and Level Watchers</param>
 		</goals>
 	</quest>
@@ -6435,7 +6435,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Bee Hive (west)</param>
 		</goals>
 	</quest>
@@ -6455,7 +6455,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Bee Hive (west)</param>
 		</goals>
 	</quest>
@@ -6476,7 +6476,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Sel Mahum Snipers</param>
 		</goals>
 	</quest>
@@ -6497,7 +6497,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Sel Mahum Bandits</param>
 		</goals>
 	</quest>
@@ -6518,7 +6518,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Sel Mahum Berserkers</param>
 		</goals>
 	</quest>
@@ -6539,7 +6539,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Sel Mahum Mages</param>
 		</goals>
 	</quest>
@@ -6561,7 +6561,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Sel Mahum Thieves or Elite Sel Mahum Thieves</param>
 		</goals>
 	</quest>
@@ -6584,7 +6584,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Giant Mercenaries</param>
 		</goals>
 	</quest>
@@ -6606,7 +6606,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Mutated Fighters</param>
 		</goals>
 	</quest>
@@ -6628,7 +6628,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Mutated Trackers</param>
 		</goals>
 	</quest>
@@ -6650,7 +6650,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Mutated Archers</param>
 		</goals>
 	</quest>
@@ -6672,7 +6672,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters at the entrance to the Giant's Cave</param>
 		</goals>
 	</quest>
@@ -6695,7 +6695,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Tailed Warriors</param>
 		</goals>
 	</quest>
@@ -6717,7 +6717,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Tailed Hunters</param>
 		</goals>
 	</quest>
@@ -6739,7 +6739,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Tailed Berserkers</param>
 		</goals>
 	</quest>
@@ -6761,7 +6761,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">50</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Tailed Wizards</param>
 		</goals>
 	</quest>
@@ -6784,7 +6784,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Hot Springs</param>
 		</goals>
 	</quest>
@@ -6806,7 +6806,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Bee Hive (north)</param>
 		</goals>
 	</quest>
@@ -6826,7 +6826,7 @@
 			<param name="rewardSp">200000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">100</param>
 			<param name="goalString">Monsters in the Bee Hive (north)</param>
 		</goals>
 	</quest>
@@ -7078,7 +7078,7 @@
 			<param name="rewardSp">250000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">150</param>
 			<param name="goalString">Monsters in the west of Gorde Canyon</param>
 		</goals>
 	</quest>
@@ -7100,7 +7100,7 @@
 			<param name="rewardSp">250000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">150</param>
 			<param name="goalString">Monsters in the west of Gorde Canyon</param>
 		</goals>
 	</quest>
@@ -7123,7 +7123,7 @@
 			<param name="rewardSp">250000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">150</param>
 			<param name="goalString">Monsters in the east of Gorde Canyon</param>
 		</goals>
 	</quest>
@@ -7145,7 +7145,7 @@
 			<param name="rewardSp">250000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">200</param>
+			<param name="goalCount">150</param>
 			<param name="goalString">Monsters in the east of Gorde Canyon</param>
 		</goals>
 	</quest>

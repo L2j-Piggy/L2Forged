@@ -123,7 +123,23 @@ public class Q10361_ReconnaissanceInTheWesternDragonValley5 extends Quest
 				}
 				
 				final NewQuestLocation questLocation = getQuestData().getLocation();
-				if (questState.isCond(QuestCondType.STARTED))
+				if ((questState.isCond(QuestCondType.DONE) || (questState.getCount() >= getQuestData().getGoal().getCount())) && !questState.isCompleted())
+				{
+					if (!questState.isCond(QuestCondType.DONE))
+					{
+						questState.setCond(QuestCondType.DONE);
+					}
+					
+					if (questLocation.getEndLocationId() > 0)
+					{
+						final Location location = TeleportListData.getInstance().getTeleport(questLocation.getEndLocationId()).getLocation();
+						if (teleportToQuestLocation(player, location))
+						{
+							sendEndDialog(player);
+						}
+					}
+				}
+				else if (questState.isCond(QuestCondType.STARTED))
 				{
 					if (questLocation.getQuestLocationId() > 0)
 					{
@@ -131,17 +147,6 @@ public class Q10361_ReconnaissanceInTheWesternDragonValley5 extends Quest
 						if (teleportToQuestLocation(player, location) && (questLocation.getQuestLocationId() == questLocation.getEndLocationId()))
 						{
 							questState.setCond(QuestCondType.DONE);
-							sendEndDialog(player);
-						}
-					}
-				}
-				else if (questState.isCond(QuestCondType.DONE) && !questState.isCompleted())
-				{
-					if (questLocation.getEndLocationId() > 0)
-					{
-						final Location location = TeleportListData.getInstance().getTeleport(questLocation.getEndLocationId()).getLocation();
-						if (teleportToQuestLocation(player, location))
-						{
 							sendEndDialog(player);
 						}
 					}

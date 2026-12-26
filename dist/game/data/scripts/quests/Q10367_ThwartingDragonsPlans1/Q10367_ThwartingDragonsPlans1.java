@@ -45,6 +45,12 @@ public class Q10367_ThwartingDragonsPlans1 extends Quest
 	{
 		22305, // Dragon Soldier
 		22306, // Dragon Lancer
+		22307, // Dragon Berserker
+		22308, // Dragon Minion
+		22309, // Dragon Mage
+		22310, // Elite Dragon Mage
+		22311, // Drake Minion
+		22312, // Mutated Drake
 		// Dragons (Changed Spawn)
 		20760,
 		22361,

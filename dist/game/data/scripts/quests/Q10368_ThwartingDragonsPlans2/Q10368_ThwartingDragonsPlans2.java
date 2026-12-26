@@ -43,8 +43,14 @@ public class Q10368_ThwartingDragonsPlans2 extends Quest
 	private static final int QUEST_ID = 10368;
 	private static final int[] MONSTERS =
 	{
+		22305, // Dragon Soldier
+		22306, // Dragon Lancer
+		22307, // Dragon Berserker
 		22308, // Dragon Minion
 		22309, // Dragon Mage
+		22310, // Elite Dragon Mage
+		22311, // Drake Minion
+		22312, // Mutated Drake
 		// Dragons (Changed Spawn)
 		20760,
 		22361,
