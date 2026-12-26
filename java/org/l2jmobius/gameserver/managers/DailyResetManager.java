@@ -70,6 +70,7 @@ import org.l2jmobius.gameserver.mechanics.variables.PlayerVariables;
 import org.l2jmobius.gameserver.mechanics.vip.VipManager;
 import org.l2jmobius.gameserver.network.serverpackets.ExVoteSystemInfo;
 import org.l2jmobius.gameserver.network.serverpackets.ExWorldChatCnt;
+import org.l2jmobius.gameserver.network.serverpackets.pledgeV3.ExPledgeClassicRaidInfo;
 
 /**
  * Manages the server-wide daily reset process.<br>
@@ -387,6 +388,17 @@ public class DailyResetManager
 		for (Clan clan : ClanTable.getInstance().getClans())
 		{
 			GlobalVariablesManager.getInstance().remove(GlobalVariablesManager.MONSTER_ARENA_VARIABLE + clan.getId());
+			for (Player member : clan.getOnlineMembers(0))
+			{
+				final Skill knownSkill = member.getKnownSkill(1867);
+				if (knownSkill != null)
+				{
+					member.removeSkill(knownSkill, true);
+					member.sendSkillList();
+				}
+				
+				member.sendPacket(new ExPledgeClassicRaidInfo(member));
+			}
 		}
 	}
 	

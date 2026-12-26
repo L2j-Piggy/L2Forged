@@ -298,13 +298,17 @@ public class AutoPlayTaskManager
 			// Pickup.
 			if (player.getAutoPlaySettings().doPickup())
 			{
+				final Pet lootPet = player.getPet();
+				final boolean guardianAutoLoot = (lootPet != null) && !lootPet.isDead() && !lootPet.isDisabled() && (lootPet.getSkillLevel(49548) > 0);
+				final Creature picker = guardianAutoLoot ? lootPet : player;
+				
 				// A nearly full bag still takes stackable items that merge into an existing stack.
 				final boolean inventoryUnder90 = player.isInventoryUnder90(false);
 				
 				// First item we can act on: either reachable far (move to it) or reachable close + pickup-eligible.
 				final Item droppedItem = World.getFirstVisibleObjectInRange(player, Item.class, 200, item ->
 				{
-					if (!item.isSpawned() || GeneralConfig.IGNORED_AUTO_PICK_ITEMS.contains(item.getId()) || !GeoEngine.getInstance().canMoveToTarget(player.getX(), player.getY(), player.getZ(), item.getX(), item.getY(), item.getZ(), player.getInstanceWorld()))
+					if (!item.isSpawned() || GeneralConfig.IGNORED_AUTO_PICK_ITEMS.contains(item.getId()) || !GeoEngine.getInstance().canMoveToTarget(picker.getX(), picker.getY(), picker.getZ(), item.getX(), item.getY(), item.getZ(), picker.getInstanceWorld()))
 					{
 						return false;
 					}
@@ -315,7 +319,7 @@ public class AutoPlayTaskManager
 					}
 					
 					// Far item: we can move to it.
-					if (player.calculateDistance2D(item) > 70)
+					if (picker.calculateDistance2D(item) > 70)
 					{
 						return true;
 					}
@@ -326,19 +330,31 @@ public class AutoPlayTaskManager
 				
 				if (droppedItem != null)
 				{
-					if (player.calculateDistance2D(droppedItem) > 70)
+					if (picker.calculateDistance2D(droppedItem) > 70)
 					{
-						if (!player.isMoving())
+						if (!picker.isMoving() && picker.hasAI())
 						{
-							player.getAI().setIntentionMoveTo(droppedItem);
+							picker.getAI().setIntentionMoveTo(droppedItem);
 						}
 						
-						return;
+						if (!guardianAutoLoot)
+						{
+							return;
+						}
 					}
-					
-					// Item is close and pickup-eligible.
-					player.doPickupItem(droppedItem);
-					return; // Avoid pickup being skipped.
+					else
+					{
+						// Item is close and pickup-eligible.
+						if (guardianAutoLoot)
+						{
+							lootPet.doPickupItem(droppedItem);
+						}
+						else
+						{
+							player.doPickupItem(droppedItem);
+							return; // Avoid pickup being skipped.
+						}
+					}
 				}
 			}
 			

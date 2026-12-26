@@ -31,7 +31,6 @@ import org.l2jmobius.gameserver.entity.actor.instance.Pet;
 import org.l2jmobius.gameserver.entity.item.enums.BodyPart;
 import org.l2jmobius.gameserver.entity.item.enums.ItemProcessType;
 import org.l2jmobius.gameserver.entity.item.instance.Item;
-import org.l2jmobius.gameserver.entity.item.type.ArmorType;
 import org.l2jmobius.gameserver.entity.zone.ZoneId;
 import org.l2jmobius.gameserver.network.SystemMessageId;
 import org.l2jmobius.gameserver.network.clientpackets.ClientPacket;
@@ -135,27 +134,6 @@ public class ExPetEquipItem extends ClientPacket
 		{
 			final BodyPart bodyPart = item.getTemplate().getBodyPart();
 			if (pet.getInventory().isItemSlotBlocked(bodyPart))
-			{
-				player.sendPacket(SystemMessageId.YOU_DO_NOT_MEET_THE_REQUIRED_CONDITION_TO_EQUIP_THAT_ITEM);
-				return;
-			}
-			
-			// Pets cannot use item bodyparts after BodyPart.HAIRALL.
-			if (bodyPart.getMask() > BodyPart.HAIRALL.getMask())
-			{
-				player.sendPacket(SystemMessageId.YOU_DO_NOT_MEET_THE_REQUIRED_CONDITION_TO_EQUIP_THAT_ITEM);
-				return;
-			}
-			
-			// Pets cannot use enchanted weapons.
-			if (item.isWeapon() && item.isEnchanted())
-			{
-				player.sendPacket(SystemMessageId.YOU_DO_NOT_MEET_THE_REQUIRED_CONDITION_TO_EQUIP_THAT_ITEM);
-				return;
-			}
-			
-			// Pets cannot use shields or sigils.
-			if (item.isArmor() && ((item.getArmorItem().getItemType() == ArmorType.SHIELD) || (item.getArmorItem().getItemType() == ArmorType.SIGIL)))
 			{
 				player.sendPacket(SystemMessageId.YOU_DO_NOT_MEET_THE_REQUIRED_CONDITION_TO_EQUIP_THAT_ITEM);
 				return;

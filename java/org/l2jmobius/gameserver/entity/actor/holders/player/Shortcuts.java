@@ -33,6 +33,7 @@ import org.l2jmobius.commons.database.DatabaseFactory;
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.actor.enums.player.ShortcutType;
 import org.l2jmobius.gameserver.entity.item.instance.Item;
+import org.l2jmobius.gameserver.network.serverpackets.ShortcutInit;
 import org.l2jmobius.gameserver.network.serverpackets.ShortcutRegister;
 
 /**
@@ -159,12 +160,19 @@ public class Shortcuts
 	 */
 	public void deleteShortcutByObjectId(int objectId)
 	{
+		boolean removed = false;
 		for (Shortcut shortcut : _shortcuts.values())
 		{
 			if ((shortcut.getType() == ShortcutType.ITEM) && (shortcut.getId() == objectId))
 			{
 				deleteShortcut(shortcut.getSlot(), shortcut.getPage());
+				removed = true;
 			}
+		}
+		
+		if (removed && (_owner != null))
+		{
+			_owner.sendPacket(new ShortcutInit(_owner));
 		}
 	}
 	

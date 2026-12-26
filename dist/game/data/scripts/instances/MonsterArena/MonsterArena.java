@@ -24,6 +24,7 @@ import java.util.Collection;
 import java.util.concurrent.ConcurrentHashMap;
 
 import org.l2jmobius.commons.threads.ThreadPool;
+import org.l2jmobius.gameserver.data.sql.ClanTable;
 import org.l2jmobius.gameserver.data.xml.SkillData;
 import org.l2jmobius.gameserver.entity.actor.Npc;
 import org.l2jmobius.gameserver.entity.actor.Player;
@@ -42,6 +43,7 @@ import org.l2jmobius.gameserver.mechanics.skill.Skill;
 import org.l2jmobius.gameserver.network.NpcStringId;
 import org.l2jmobius.gameserver.network.enums.ChatType;
 import org.l2jmobius.gameserver.network.serverpackets.ExSendUIEvent;
+import org.l2jmobius.gameserver.network.serverpackets.pledgeV3.ExPledgeClassicRaidInfo;
 
 /**
  * Manages the logic and mechanics for the {@code MonsterArena} instance.<br>
@@ -202,9 +204,9 @@ public class MonsterArena extends InstanceScript
 					
 					// On max progress, set last four bosses.
 					final int progress = GlobalVariablesManager.getInstance().getInt(varName);
-					if (progress > 17) // TODO: 22 for 25 total bosses.
+					if (progress > 22)
 					{
-						GlobalVariablesManager.getInstance().set(varName, 17); // TODO: 22 for 25 total bosses.
+						GlobalVariablesManager.getInstance().set(varName, 22);
 					}
 					
 					startQuestTimer("machine_talk", 10000, machine, null);
@@ -347,7 +349,9 @@ public class MonsterArena extends InstanceScript
 			machine.broadcastSay(ChatType.NPC_GENERAL, NpcStringId.HMM_NOT_BAD_2);
 			
 			// Save progress to global variables.
-			GlobalVariablesManager.getInstance().increaseInt(GlobalVariablesManager.MONSTER_ARENA_VARIABLE + machine.getScriptValue(), 1);
+			final String varName = GlobalVariablesManager.MONSTER_ARENA_VARIABLE + machine.getScriptValue();
+			GlobalVariablesManager.getInstance().increaseInt(varName, 1);
+			updateClanExuberance(ClanTable.getInstance().getClan(machine.getScriptValue()), GlobalVariablesManager.getInstance().getInt(varName, 0));
 			
 			// Spawn reward chests.
 			world.spawnGroup("supplies");
@@ -414,7 +418,46 @@ public class MonsterArena extends InstanceScript
 		final int stage = GlobalVariablesManager.getInstance().getInt(GlobalVariablesManager.MONSTER_ARENA_VARIABLE + clan.getId(), 0);
 		if (stage > 4)
 		{
-			player.addSkill(SkillData.getInstance().getSkill(CLAN_EXUBERANCE, stage / 5), false);
+			final int level = Math.min(stage / 5, SkillData.getInstance().getMaxLevel(CLAN_EXUBERANCE));
+			player.addSkill(SkillData.getInstance().getSkill(CLAN_EXUBERANCE, level), false);
+		}
+		else
+		{
+			final Skill knownSkill = player.getKnownSkill(CLAN_EXUBERANCE);
+			if (knownSkill != null)
+			{
+				player.removeSkill(knownSkill, true);
+			}
+		}
+	}
+	
+	private void updateClanExuberance(Clan clan, int stage)
+	{
+		if (clan == null)
+		{
+			return;
+		}
+		
+		final int maxLevel = SkillData.getInstance().getMaxLevel(CLAN_EXUBERANCE);
+		final int level = stage > 4 ? Math.min(stage / 5, maxLevel) : 0;
+		for (Player member : clan.getOnlineMembers(0))
+		{
+			final Skill knownSkill = member.getKnownSkill(CLAN_EXUBERANCE);
+			if (level > 0)
+			{
+				if ((knownSkill == null) || (knownSkill.getLevel() != level))
+				{
+					member.addSkill(SkillData.getInstance().getSkill(CLAN_EXUBERANCE, level), false);
+					member.sendSkillList();
+				}
+			}
+			else if (knownSkill != null)
+			{
+				member.removeSkill(knownSkill, true);
+				member.sendSkillList();
+			}
+			
+			member.sendPacket(new ExPledgeClassicRaidInfo(member));
 		}
 	}
 	

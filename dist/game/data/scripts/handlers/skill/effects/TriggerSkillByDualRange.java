@@ -27,6 +27,7 @@ import org.l2jmobius.gameserver.entity.item.instance.Item;
 import org.l2jmobius.gameserver.mechanics.effects.AbstractEffect;
 import org.l2jmobius.gameserver.mechanics.effects.EffectType;
 import org.l2jmobius.gameserver.mechanics.skill.Skill;
+import org.l2jmobius.gameserver.mechanics.skill.SkillCaster;
 import org.l2jmobius.gameserver.mechanics.skill.holders.SkillHolder;
 import org.l2jmobius.gameserver.util.StatSet;
 
@@ -91,7 +92,7 @@ public class TriggerSkillByDualRange extends AbstractEffect
 	@Override
 	public void instant(Creature effector, Creature effected, Skill skill, Item item)
 	{
-		if ((effected == null) || !effector.isPlayer())
+		if ((effected == null) || !effector.isPlayable())
 		{
 			return;
 		}
@@ -103,12 +104,19 @@ public class TriggerSkillByDualRange extends AbstractEffect
 			return;
 		}
 		
-		final Player caster = effector.asPlayer();
-		if ((effected != effector) && effected.isPlayable() && !effected.isAutoAttackable(caster))
+		final Player actingPlayer = effector.asPlayer();
+		if ((actingPlayer != null) && (effected != effector) && (effected != actingPlayer) && effected.isPlayable() && !effected.isAutoAttackable(actingPlayer))
 		{
-			caster.updatePvPStatus();
+			actingPlayer.updatePvPStatus();
 		}
 		
-		caster.useMagic(triggerSkill, null, true, triggerSkill.getCastRange() > 600);
+		if (effector.isPlayer())
+		{
+			effector.asPlayer().useMagic(triggerSkill, null, true, triggerSkill.getCastRange() > 600);
+		}
+		else
+		{
+			SkillCaster.triggerCast(effector, effected, triggerSkill);
+		}
 	}
 }
