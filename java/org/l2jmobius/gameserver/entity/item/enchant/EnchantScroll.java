@@ -48,6 +48,7 @@ public class EnchantScroll extends AbstractEnchantItem
 	private final boolean _isSafe;
 	private final boolean _isGiant;
 	private final boolean _isCursed;
+	private final boolean _allowAllAD;
 	private final int _scrollGroupId;
 	private final Map<Integer, Integer> _items = new HashMap<>();
 	
@@ -69,6 +70,7 @@ public class EnchantScroll extends AbstractEnchantItem
 		_isSafe = (type == EtcItemType.ENCHT_ATTR_ANCIENT_CRYSTAL_ENCHANT_AM) || (type == EtcItemType.ENCHT_ATTR_ANCIENT_CRYSTAL_ENCHANT_WP) || (type == EtcItemType.ENCHT_ATTR_CRYSTAL_ENCHANT_AM) || (type == EtcItemType.ENCHT_ATTR_CRYSTAL_ENCHANT_WP);
 		_isGiant = (type == EtcItemType.GIANT_ENCHT_AM) || (type == EtcItemType.GIANT_ENCHT_WP);
 		_isCursed = (type == EtcItemType.CURSED_ENCHT_AM) || (type == EtcItemType.CURSED_ENCHT_WP);
+		_allowAllAD = set.getBoolean("allowAllAD", false);
 	}
 	
 	/**
@@ -164,6 +166,31 @@ public class EnchantScroll extends AbstractEnchantItem
 	@Override
 	public boolean isValid(Item itemToEnchant, EnchantSupportItem supportItem)
 	{
+		if (_allowAllAD)
+		{
+			if ((itemToEnchant == null) || !itemToEnchant.isEnchantable() || ((itemToEnchant.getTemplate().getEnchantLimit() != 0) && (itemToEnchant.getEnchantLevel() == itemToEnchant.getTemplate().getEnchantLimit())))
+			{
+				return false;
+			}
+			
+			if (((getMinEnchantLevel() != 0) && (itemToEnchant.getEnchantLevel() < getMinEnchantLevel())) || ((getMaxEnchantLevel() != 0) && (itemToEnchant.getEnchantLevel() >= getMaxEnchantLevel())))
+			{
+				return false;
+			}
+			
+			if (!_items.containsKey(itemToEnchant.getId()))
+			{
+				final CrystalType grade = itemToEnchant.getTemplate().getCrystalTypePlus();
+				final boolean isGradeAD = (grade == CrystalType.D) || (grade == CrystalType.C) || (grade == CrystalType.B) || (grade == CrystalType.A);
+				if (!isGradeAD)
+				{
+					return false;
+				}
+			}
+			
+			return true;
+		}
+		
 		if (!_items.isEmpty() && !_items.containsKey(itemToEnchant.getId()))
 		{
 			return false;

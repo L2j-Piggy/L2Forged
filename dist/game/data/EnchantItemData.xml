@@ -1453,6 +1453,25 @@
 		<item id="100371" /> <!-- Ferion's Necklace - Sealed -->
 	</enchant>
 
+	<!-- Enchant Scroll (Sealed) - A-D grade weapons/armor/accessories + special items -->
+	<enchant id="103891" allowAllAD="true" scrollGroupId="0">
+		<item id="49683" /> <!-- Talisman of Baium -->
+		<item id="94119" /> <!-- Talisman of Baium - Sealed -->
+		<item id="94166" /> <!-- Circlet of Hero - Sealed -->
+		<item id="98205" /> <!-- Blessed Circlet of Hero - Sealed -->
+		<item id="70391" /> <!-- Phantom Mask -->
+		<item id="100545" /> <!-- Phantom Mask - Sealed -->
+		<item id="102673" /> <!-- Blessed Phantom Mask - Sealed -->
+		<item id="91862" /> <!-- Dragon Belt - Sealed -->
+		<item id="94621" /> <!-- Blessed Dragon Belt - Sealed -->
+		<item id="100547" /> <!-- Heavenly Talisman - Sealed -->
+		<item id="105987" /> <!-- Blessed Heavenly Talisman - Sealed -->
+		<item id="92403" /> <!-- Talisman of Speed - Sealed -->
+		<item id="97558" /> <!-- Blessed Talisman of Speed - Sealed -->
+		<item id="91061" /> <!-- Talisman of Authority - Sealed -->
+		<item id="98610" /> <!-- Blessed Talisman of Authority - Sealed -->
+	</enchant>
+
 	<!-- Scroll: Enchant Talisman of Baium (Time-limited) -->
 	<enchant id="106766" maxEnchant="10" scrollGroupId="0">
 		<item id="49683" /> <!-- Talisman of Baium -->
