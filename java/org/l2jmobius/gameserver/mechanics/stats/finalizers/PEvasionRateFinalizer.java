@@ -51,6 +51,17 @@ public class PEvasionRateFinalizer implements IStatFunction
 		
 		double baseValue = calcWeaponPlusBaseValue(creature, stat);
 		
+		// Base evasion from DEX and level.
+		if (creature.getDEX() > 0)
+		{
+			baseValue += Math.sqrt(creature.getDEX()) * 5;
+		}
+		baseValue += creature.getLevel();
+		if (creature.getLevel() > 69)
+		{
+			baseValue += creature.getLevel() - 69;
+		}
+		
 		if (creature.isPlayer())
 		{
 			// Enchanted helm bonus

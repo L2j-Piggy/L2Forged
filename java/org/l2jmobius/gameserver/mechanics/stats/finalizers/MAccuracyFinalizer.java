@@ -50,6 +50,13 @@ public class MAccuracyFinalizer implements IStatFunction
 		
 		double baseValue = calcWeaponPlusBaseValue(creature, stat);
 		
+		// Base magic accuracy from WIT and level.
+		if (creature.getWIT() > 0)
+		{
+			baseValue += Math.sqrt(creature.getWIT()) * 3;
+		}
+		baseValue += creature.getLevel() * 2;
+		
 		if (creature.isPlayer())
 		{
 			// Enchanted gloves bonus
