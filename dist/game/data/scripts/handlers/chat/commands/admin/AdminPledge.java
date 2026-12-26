@@ -24,14 +24,17 @@ import java.util.StringTokenizer;
 
 import org.l2jmobius.gameserver.data.sql.ClanTable;
 import org.l2jmobius.gameserver.data.xml.ClanLevelData;
+import org.l2jmobius.gameserver.data.xml.SkillData;
 import org.l2jmobius.gameserver.entity.WorldObject;
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.clan.Clan;
 import org.l2jmobius.gameserver.handler.IAdminCommandHandler;
 import org.l2jmobius.gameserver.managers.GlobalVariablesManager;
+import org.l2jmobius.gameserver.mechanics.skill.Skill;
 import org.l2jmobius.gameserver.network.SystemMessageId;
 import org.l2jmobius.gameserver.network.serverpackets.GMViewPledgeInfo;
 import org.l2jmobius.gameserver.network.serverpackets.SystemMessage;
+import org.l2jmobius.gameserver.network.serverpackets.pledgeV3.ExPledgeClassicRaidInfo;
 
 /**
  * Handles administrative commands for manipulating player pledges.<br>
@@ -245,20 +248,43 @@ public class AdminPledge implements IAdminCommandHandler
 						if (clan == null)
 						{
 							activeChar.sendSysMessage("Target player has no clan!");
-							break;
+							return false;
 						}
 						
 						try
 						{
-							final int stage = Integer.parseInt(parameter);
+							final int stage = Math.max(0, Integer.parseInt(parameter));
 							GlobalVariablesManager.getInstance().set(GlobalVariablesManager.MONSTER_ARENA_VARIABLE + clan.getId(), stage);
+							final int maxLevel = SkillData.getInstance().getMaxLevel(1867);
+							final int level = stage > 4 ? Math.min(stage / 5, maxLevel) : 0;
+							for (Player member : clan.getOnlineMembers(0))
+							{
+								final Skill knownSkill = member.getKnownSkill(1867);
+								if (level > 0)
+								{
+									if ((knownSkill == null) || (knownSkill.getLevel() != level))
+									{
+										member.addSkill(SkillData.getInstance().getSkill(1867, level), false);
+										member.sendSkillList();
+									}
+								}
+								else if (knownSkill != null)
+								{
+									member.removeSkill(knownSkill, true);
+									member.sendSkillList();
+								}
+								
+								member.sendPacket(new ExPledgeClassicRaidInfo(member));
+							}
+							
 							activeChar.sendSysMessage("You set " + stage + " Monster Arena stage for clan " + clan.getName());
+							return true;
 						}
 						catch (Exception e)
 						{
 							activeChar.sendSysMessage("Usage: //pledge arena <number>");
+							return false;
 						}
-						break;
 					}
 					default:
 					{
@@ -267,6 +293,7 @@ public class AdminPledge implements IAdminCommandHandler
 						return false;
 					}
 				}
+				break;
 			}
 			default:
 			{
