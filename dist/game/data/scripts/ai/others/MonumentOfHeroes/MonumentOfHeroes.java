@@ -47,7 +47,8 @@ public class MonumentOfHeroes extends Script
 	// Items
 	private static final int HERO_CLOAK = 30372;
 	// private static final int GLORIOUS_CLOAK = 30373;
-	private static final int WINGS_OF_DESTINY_CIRCLET = 6842;
+	private static final int GLORIOUS_CIRCLET = 93865;
+	private static final int WINGS_OF_DESTINY_CIRCLET = 93865;
 	private static final int[] WEAPONS =
 	{
 		6611, // Infinity Blade
@@ -108,7 +109,7 @@ public class MonumentOfHeroes extends Script
 			case "receiveCloak":
 			{
 				final int olympiadRank = getOlympiadRank(player);
-				if (olympiadRank == 1)
+				if ((olympiadRank == 1) || Hero.getInstance().isHero(player.getObjectId()) || player.isHero())
 				{
 					if (!hasAtLeastOneQuestItem(player, HERO_CLOAK/* , GLORIOUS_CLOAK */))
 					{
@@ -137,26 +138,13 @@ public class MonumentOfHeroes extends Script
 			}
 			case "heroWeapon":
 			{
-				if (Hero.getInstance().isHero(player.getObjectId()))
-				{
-					if (player.isInventoryUnder80(false))
-					{
-						htmltext = hasAtLeastOneQuestItem(player, WEAPONS) ? "MonumentOfHeroes-weaponHave.html" : "MonumentOfHeroes-weaponList.html";
-					}
-					else
-					{
-						player.sendPacket(SystemMessageId.UNABLE_TO_PROCESS_THIS_REQUEST_UNTIL_YOUR_INVENTORY_S_WEIGHT_AND_SLOT_COUNT_ARE_LESS_THAN_80_PERCENT_OF_CAPACITY);
-					}
-				}
-				else
-				{
-					htmltext = "MonumentOfHeroes-weaponNo.html";
-				}
+				// Infinity weapons are disabled on this chronicle.
+				htmltext = "MonumentOfHeroes-reward.html";
 				break;
 			}
 			case "heroCirclet":
 			{
-				if (Hero.getInstance().isHero(player.getObjectId()))
+				if (Hero.getInstance().isHero(player.getObjectId()) || player.isHero())
 				{
 					if (hasQuestItems(player, WINGS_OF_DESTINY_CIRCLET))
 					{
@@ -168,7 +156,8 @@ public class MonumentOfHeroes extends Script
 					}
 					else
 					{
-						giveItems(player, WINGS_OF_DESTINY_CIRCLET, 1);
+						giveItems(player, GLORIOUS_CIRCLET, 1);
+						htmltext = "MonumentOfHeroes-circletDone.html";
 					}
 				}
 				else
@@ -234,11 +223,7 @@ public class MonumentOfHeroes extends Script
 			case "give_6620": // Infinity Wing
 			case "give_6621": // Infinity Spear
 			{
-				final int weaponId = Integer.parseInt(event.replace("give_", ""));
-				if (Hero.getInstance().isHero(player.getObjectId()) && !hasAtLeastOneQuestItem(player, WEAPONS))
-				{
-					giveItems(player, weaponId, 1);
-				}
+				// Infinity weapons are disabled on this chronicle.
 				break;
 			}
 		}
