@@ -1138,6 +1138,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="is_stackable" val="true" />
+		<set name="handler" val="RelicSummonCoupon" />
 	</item>
 	<item id="106688" name="Package: Summon Coupon: Superior Tempest Doll (Sealed)" type="EtcItem">
 		<!-- Double-click to obtain Summon Coupon: Superior Tempest Doll <font color=ff6666>(unexchangeable)</font>. -->

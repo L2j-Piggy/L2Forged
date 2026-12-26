@@ -1048,17 +1048,17 @@
 		</stats>
 		<skills>
 			<skill id="50459" level="1" />
-			<skill id="51511" level="1" />
+			<skill id="51510" level="1" />
 			<skill id="50459" level="2" type="ON_ENCHANT" type_value="1" />
-			<skill id="51511" level="2" type="ON_ENCHANT" type_value="1" />
+			<skill id="51510" level="2" type="ON_ENCHANT" type_value="1" />
 			<skill id="50459" level="3" type="ON_ENCHANT" type_value="2" />
-			<skill id="51511" level="3" type="ON_ENCHANT" type_value="2" />
+			<skill id="51510" level="3" type="ON_ENCHANT" type_value="2" />
 			<skill id="50459" level="4" type="ON_ENCHANT" type_value="3" />
-			<skill id="51511" level="4" type="ON_ENCHANT" type_value="3" />
+			<skill id="51510" level="4" type="ON_ENCHANT" type_value="3" />
 			<skill id="50459" level="5" type="ON_ENCHANT" type_value="4" />
-			<skill id="51511" level="5" type="ON_ENCHANT" type_value="4" />
+			<skill id="51510" level="5" type="ON_ENCHANT" type_value="4" />
 			<skill id="50459" level="6" type="ON_ENCHANT" type_value="5" />
-			<skill id="51511" level="6" type="ON_ENCHANT" type_value="5" />
+			<skill id="51510" level="6" type="ON_ENCHANT" type_value="5" />
 		</skills>
 	</item>
 	<item id="107068" name="Fafurion's Belt" additionalName="Sealed" type="Armor">
@@ -1079,17 +1079,17 @@
 		</stats>
 		<skills>
 			<skill id="50459" level="1" />
-			<skill id="51511" level="1" />
+			<skill id="51510" level="1" />
 			<skill id="50459" level="2" type="ON_ENCHANT" type_value="1" />
-			<skill id="51511" level="2" type="ON_ENCHANT" type_value="1" />
+			<skill id="51510" level="2" type="ON_ENCHANT" type_value="1" />
 			<skill id="50459" level="3" type="ON_ENCHANT" type_value="2" />
-			<skill id="51511" level="3" type="ON_ENCHANT" type_value="2" />
+			<skill id="51510" level="3" type="ON_ENCHANT" type_value="2" />
 			<skill id="50459" level="4" type="ON_ENCHANT" type_value="3" />
-			<skill id="51511" level="4" type="ON_ENCHANT" type_value="3" />
+			<skill id="51510" level="4" type="ON_ENCHANT" type_value="3" />
 			<skill id="50459" level="5" type="ON_ENCHANT" type_value="4" />
-			<skill id="51511" level="5" type="ON_ENCHANT" type_value="4" />
+			<skill id="51510" level="5" type="ON_ENCHANT" type_value="4" />
 			<skill id="50459" level="6" type="ON_ENCHANT" type_value="5" />
-			<skill id="51511" level="6" type="ON_ENCHANT" type_value="5" />
+			<skill id="51510" level="6" type="ON_ENCHANT" type_value="5" />
 		</skills>
 	</item>
 	<item id="107069" name="Package: Fafurion's Belt" type="EtcItem">

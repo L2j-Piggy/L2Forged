@@ -837,7 +837,7 @@
 	<skill id="49548" toLevel="1" name="Guardian's Gratitude: Auto-loot">
 		<!-- If the auto-loot function is active during the auto-hunt, your guardian collects dropped items. -->
 		<icon>icon.s_auto_pickup_high</icon>
-		<operateType>A2</operateType>
+		<operateType>P</operateType>
 	</skill>
 	<skill id="49549" toLevel="1" name="Guardian's Dragon Weapon Effect">
 		<operateType>A1</operateType>
@@ -857,8 +857,59 @@
 		<!-- Level 7: <Buff skill>. <font color="FFFF00">For the master:</font>. Fear Resistance +7%. Hold Resistance +16%. MP Recovery Rate +13 -->
 		<!-- Level 8: <Buff skill>. <font color="FFFF00">For the master:</font>. Fear Resistance +10%. Hold Resistance +20%. MP Recovery Rate +15 -->
 		<icon>icon.s_carnage_play</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>OWNER_PET</targetType>
+		<abnormalLevel>
+			<value level="1">1</value>
+			<value level="2">2</value>
+			<value level="3">3</value>
+			<value level="4">4</value>
+			<value level="5">5</value>
+			<value level="6">6</value>
+			<value level="7">7</value>
+			<value level="8">8</value>
+		</abnormalLevel>
+		<abnormalTime>180</abnormalTime>
+		<affectScope>SINGLE</affectScope>
+		<isMagic>5</isMagic>
 		<reuseDelay>300000</reuseDelay>
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">6</value>
+					<value level="4">8</value>
+					<value level="5">10</value>
+					<value level="6">12</value>
+					<value level="7">16</value>
+					<value level="8">20</value>
+				</HOLD>
+				<DERANGEMENT>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">0</value>
+					<value level="4">0</value>
+					<value level="5">3</value>
+					<value level="6">5</value>
+					<value level="7">7</value>
+					<value level="8">10</value>
+				</DERANGEMENT>
+			</effect>
+			<effect name="MpRegen">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">3</value>
+					<value level="3">5</value>
+					<value level="4">7</value>
+					<value level="5">9</value>
+					<value level="6">11</value>
+					<value level="7">13</value>
+					<value level="8">15</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="49552" toLevel="6" name="Mace Smash">
 		<!-- Level 1: <font color="FFFF00">For the guardian:</font>. P./ M. Def. +80. <font color="FFFF00">For the master:</font>. Knockback/ Knockdown Resistance +4% -->
@@ -908,7 +959,152 @@
 		<!-- Level 7: P. Def. +700. P. Def. +7%. Soulshot/ Spiritshot Damage Resistance +7%. Received skill damage -7%. Received damage -7%. Skill Power when hit -7%. Received AoE Skill Damage -7% -->
 		<!-- Level 8: P. Def. +1000. P. Def. +10%. Soulshot/ Spiritshot Damage Resistance +10%. Received skill damage -10%. Received damage -10%. Skill Power when hit -10%. Received AoE Skill Damage -10% -->
 		<icon>icon.s_lord_of_snow_mountain</icon>
-		<operateType>A2</operateType>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">100</value>
+					<value level="2">200</value>
+					<value level="3">300</value>
+					<value level="4">400</value>
+					<value level="5">500</value>
+					<value level="6">600</value>
+					<value level="7">700</value>
+					<value level="8">1000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SoulshotResistance">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotResistance">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDefenceBonus">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDefenceBonus">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvpPhysicalSkillDefenceBonus">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvpMagicalSkillDefenceBonus">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ReduceDamage">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="EnemySkillPower">
+				<amount>
+					<value level="1">-1</value>
+					<value level="2">-2</value>
+					<value level="3">-3</value>
+					<value level="4">-4</value>
+					<value level="5">-5</value>
+					<value level="6">-6</value>
+					<value level="7">-7</value>
+					<value level="8">-10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="49558" toLevel="8" name="True Massacre">
 		<!-- Level 1: <Buff skill>. <font color="FFFF00">For the master:</font>. Reflects 1% of received damage. -->
@@ -920,7 +1116,36 @@
 		<!-- Level 7: <Buff skill>. <font color="FFFF00">For the master:</font>. Reflects 4% of received damage. -->
 		<!-- Level 8: <Buff skill>. <font color="FFFF00">For the master:</font>. Reflects 5% of received damage. -->
 		<icon>icon.s_carnage_play</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>OWNER_PET</targetType>
+		<abnormalLevel>
+			<value level="1">1</value>
+			<value level="2">2</value>
+			<value level="3">3</value>
+			<value level="4">4</value>
+			<value level="5">5</value>
+			<value level="6">6</value>
+			<value level="7">7</value>
+			<value level="8">8</value>
+		</abnormalLevel>
+		<abnormalTime>8</abnormalTime>
+		<affectScope>SINGLE</affectScope>
+		<isMagic>5</isMagic>
 		<reuseDelay>300000</reuseDelay>
+		<effects>
+			<effect name="DamageShield">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">1</value>
+					<value level="3">2</value>
+					<value level="4">2</value>
+					<value level="5">3</value>
+					<value level="6">3</value>
+					<value level="7">4</value>
+					<value level="8">5</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 </list>
