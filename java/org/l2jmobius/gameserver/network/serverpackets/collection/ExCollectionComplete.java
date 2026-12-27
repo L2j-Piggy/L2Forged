@@ -33,6 +33,7 @@ import org.l2jmobius.gameserver.network.serverpackets.ServerPacket;
 public class ExCollectionComplete extends ServerPacket
 {
 	private final int _collectionId;
+	private final int _remainingTime;
 	
 	/**
 	 * This constructor initializes a new {@code ExCollectionComplete} packet.<br>
@@ -41,7 +42,18 @@ public class ExCollectionComplete extends ServerPacket
 	 */
 	public ExCollectionComplete(int collectionId)
 	{
+		this(collectionId, 0);
+	}
+	
+	/**
+	 * This constructor initializes a new {@code ExCollectionComplete} packet with remaining active duration.
+	 * @param collectionId The unique ID of the collection that was finished.
+	 * @param remainingTime Remaining time in seconds for time-limited collections ({@code 0} for permanent).
+	 */
+	public ExCollectionComplete(int collectionId, int remainingTime)
+	{
 		_collectionId = collectionId;
+		_remainingTime = remainingTime;
 	}
 	
 	@Override
@@ -49,6 +61,6 @@ public class ExCollectionComplete extends ServerPacket
 	{
 		ServerPackets.EX_COLLECTION_COMPLETE.writeId(this, buffer);
 		buffer.writeShort(_collectionId);
-		buffer.writeInt(0); // remainingTime
+		buffer.writeInt(_remainingTime);
 	}
 }

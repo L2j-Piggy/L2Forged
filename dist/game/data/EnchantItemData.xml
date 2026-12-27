@@ -530,7 +530,6 @@
 	<!-- Scroll: Enchant Dragon Belt - Sealed -->
 	<enchant id="91863" maxEnchant="10">
 		<item id="91862" /> <!-- Dragon Belt - Sealed -->
-		<item id="107068" /> <!-- Fafurion's Belt - Sealed -->
 		<item id="94621" /> <!-- Blessed Dragon Belt - Sealed -->
 	</enchant>
 
@@ -696,7 +695,7 @@
 	<!-- Scroll: Enchant D-grade Armor - Sealed -->
 	<enchant id="93411" targetGrade="D" safeEnchant="4" />
 
-	<!-- Scroll: Enchant Death Knight's Flame Sword -->
+	<!-- Scroll: Enchant Legendary Equipment -->
 	<enchant id="93931" targetGrade="A" maxEnchant="16" scrollGroupId="2">
 		<item id="93864" /> <!-- Death Knight's Flame Sword -->
 		<item id="96927" /> <!-- Demon King's Great Axe - In development -->
@@ -712,9 +711,22 @@
 		<item id="96940" /> <!-- Demon King's Bow - In development -->
 		<item id="97088" /> <!-- Demon King's Sword - In development -->
 		<item id="97089" /> <!-- Demon King's Dual Swords - In development -->
+		<item id="106383" /> <!-- Celestial Armor - Helmet -->
+		<item id="106384" /> <!-- Celestial Armor - Gauntlets -->
+		<item id="106385" /> <!-- Celestial Armor - Boots -->
+		<item id="106386" /> <!-- Celestial Armor - Helmet - Sealed -->
+		<item id="106387" /> <!-- Celestial Armor - Gauntlets - Sealed -->
+		<item id="106388" /> <!-- Celestial Armor - Boots - Sealed -->
+		<item id="106389" /> <!-- Celestial Armor - Upper -->
+		<item id="106390" /> <!-- Celestial Armor - Lower -->
+		<item id="106391" /> <!-- Celestial Armor - Upper - Sealed -->
+		<item id="106392" /> <!-- Celestial Armor - Lower - Sealed -->
+		<item id="106393" /> <!-- Celestial Armor (Assassin, High Elf, Samurai) -->
+		<item id="106394" /> <!-- Celestial Armor (Death Knight) -->
+		<item id="106395" /> <!-- Celestial Armor (Warg, Blood Rose) -->
 	</enchant>
 
-	<!-- Scroll: Enchant Death Knight's Flame Sword - Sealed -->
+	<!-- Scroll: Enchant Legendary Equipment - Sealed -->
 	<enchant id="93932" targetGrade="A" maxEnchant="5" scrollGroupId="2">
 		<item id="93864" /> <!-- Death Knight's Flame Sword -->
 		<item id="96927" /> <!-- Demon King's Great Axe - In development -->
@@ -730,6 +742,19 @@
 		<item id="96940" /> <!-- Demon King's Bow - In development -->
 		<item id="97088" /> <!-- Demon King's Sword - In development -->
 		<item id="97089" /> <!-- Demon King's Dual Swords - In development -->
+		<item id="106383" /> <!-- Celestial Armor - Helmet -->
+		<item id="106384" /> <!-- Celestial Armor - Gauntlets -->
+		<item id="106385" /> <!-- Celestial Armor - Boots -->
+		<item id="106386" /> <!-- Celestial Armor - Helmet - Sealed -->
+		<item id="106387" /> <!-- Celestial Armor - Gauntlets - Sealed -->
+		<item id="106388" /> <!-- Celestial Armor - Boots - Sealed -->
+		<item id="106389" /> <!-- Celestial Armor - Upper -->
+		<item id="106390" /> <!-- Celestial Armor - Lower -->
+		<item id="106391" /> <!-- Celestial Armor - Upper - Sealed -->
+		<item id="106392" /> <!-- Celestial Armor - Lower - Sealed -->
+		<item id="106393" /> <!-- Celestial Armor (Assassin, High Elf, Samurai) -->
+		<item id="106394" /> <!-- Celestial Armor (Death Knight) -->
+		<item id="106395" /> <!-- Celestial Armor (Warg, Blood Rose) -->
 	</enchant>
 
 	<!-- Scroll: Enchant A-grade Weapon - Sealed -->
@@ -853,7 +878,6 @@
 	<!-- Scroll: Enchant Dragon Belt (Time-limited) - Sealed -->
 	<enchant id="95596" maxEnchant="9">
 		<item id="91862" /> <!-- Dragon Belt - Sealed -->
-		<item id="107068" /> <!-- Fafurion's Belt - Sealed -->
 		<item id="94621" /> <!-- Blessed Dragon Belt - Sealed -->
 	</enchant>
 
@@ -1022,7 +1046,6 @@
 		<item id="91061" /> <!-- Talisman of Authority - Sealed -->
 		<item id="91745" /> <!-- Talisman of Aden - Sealed -->
 		<item id="91862" /> <!-- Dragon Belt - Sealed -->
-		<item id="107068" /> <!-- Fafurion's Belt - Sealed -->
 		<item id="92018" /> <!-- Talisman of Eva - Sealed -->
 		<item id="92403" /> <!-- Talisman of Speed - Sealed -->
 		<item id="93128" /> <!-- Agathion Ignis - Sealed -->
@@ -1043,6 +1066,11 @@
 		<item id="98610" /> <!-- Blessed Talisman of Authority - Sealed -->
 		<item id="98709" /> <!-- Blessed Talisman of Aden - Sealed -->
 		<item id="98782" /> <!-- Gran Kain's Pendant - Sealed -->
+		<item id="104416" /> <!-- Fire Spirit King Ignis - Sealed -->
+		<item id="104417" /> <!-- Water Spirit Queen Nebula - Sealed -->
+		<item id="104418" /> <!-- Wind Spirit King Procella - Sealed -->
+		<item id="104419" /> <!-- Earth Spirit King Petram - Sealed -->
+		<item id="104420" /> <!-- Light Spirit Queen Rumiel - Sealed -->
 	</enchant>
 
 	<!-- Incredible Enhancement Stone - Sealed -->
@@ -1050,7 +1078,6 @@
 		<item id="91061" /> <!-- Talisman of Authority - Sealed -->
 		<item id="91745" /> <!-- Talisman of Aden - Sealed -->
 		<item id="91862" /> <!-- Dragon Belt - Sealed -->
-		<item id="107068" /> <!-- Fafurion's Belt - Sealed -->
 		<item id="92018" /> <!-- Talisman of Eva - Sealed -->
 		<item id="92403" /> <!-- Talisman of Speed - Sealed -->
 		<item id="93128" /> <!-- Agathion Ignis - Sealed -->
@@ -1082,12 +1109,11 @@
 		<item id="98314" /> <!-- Sealed Collection Book - Sealed -->
 	</enchant>
 
-	<!-- Scroll: Enchant Accessories - Sealed -->
+	<!-- Scroll: Enchant Ornaments - Sealed -->
 	<enchant id="98611" maxEnchant="10" safeEnchant="3">
 		<item id="91061" /> <!-- Talisman of Authority - Sealed -->
 		<item id="91745" /> <!-- Talisman of Aden - Sealed -->
 		<item id="91862" /> <!-- Dragon Belt - Sealed -->
-		<item id="107068" /> <!-- Fafurion's Belt - Sealed -->
 		<item id="92018" /> <!-- Talisman of Eva - Sealed -->
 		<item id="92403" /> <!-- Talisman of Speed - Sealed -->
 		<item id="93128" /> <!-- Agathion Ignis - Sealed -->
@@ -1098,7 +1124,6 @@
 		<item id="93301" /> <!-- Cloak of Protection - Sealed -->
 		<item id="94166" /> <!-- Circlet of Hero - Sealed -->
 		<item id="97259" /> <!-- Piercing Mask - Sealed -->
-		<item id="97259" /> <!-- Piercing Mask - Sealed -->
 		<item id="97452" /> <!-- Heavenly Cloak - Sealed -->
 		<item id="97558" /> <!-- Blessed Talisman of Speed - Sealed -->
 		<item id="97559" /> <!-- Blessed Talisman of Eva - Sealed -->
@@ -1108,9 +1133,15 @@
 		<item id="98610" /> <!-- Blessed Talisman of Authority - Sealed -->
 		<item id="98709" /> <!-- Blessed Talisman of Aden - Sealed -->
 		<item id="98782" /> <!-- Gran Kain's Pendant - Sealed -->
-		<item id="98782" /> <!-- Gran Kain's Pendant - Sealed -->
 		<item id="98931" /> <!-- Hunter's Earring - Sealed -->
 		<item id="100545" /> <!-- Phantom Mask - Sealed -->
+		<item id="104416" /> <!-- Fire Spirit King Ignis - Sealed -->
+		<item id="104417" /> <!-- Water Spirit Queen Nebula - Sealed -->
+		<item id="104418" /> <!-- Wind Spirit King Procella - Sealed -->
+		<item id="104419" /> <!-- Earth Spirit King Petram - Sealed -->
+		<item id="104420" /> <!-- Light Spirit Queen Rumiel - Sealed -->
+		<item id="107067" /> <!-- Fafurion's Belt -->
+		<item id="107068" /> <!-- Fafurion's Belt - Sealed -->
 	</enchant>
 
 	<!-- Scroll: Enchant Pet Accessories -->

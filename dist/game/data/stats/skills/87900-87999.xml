@@ -1445,8 +1445,8 @@
 		<operateType>A1</operateType>
 		<targetType>TARGET</targetType>
 		<affectScope>SINGLE</affectScope>
-		<alternateAllySkillId>87862</alternateAllySkillId>
-		<alternateEnemySkillId>87861</alternateEnemySkillId>
+		<alternateAllySkillId>87962</alternateAllySkillId>
+		<alternateEnemySkillId>87961</alternateEnemySkillId>
 		<castRange>500</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>-1</effectPoint>
@@ -1465,7 +1465,11 @@
 			<value level="9">94</value>
 			<value level="10">95</value>
 		</magicLevel>
-		<reuseDelay>30000</reuseDelay>
+		<reuseDelay>
+			<value fromLevel="1" toLevel="10">30000</value>
+			<value fromLevel="1" toLevel="10" fromSubLevel="1001" toSubLevel="1002">25000</value>
+			<value fromLevel="1" toLevel="10" fromSubLevel="1003" toSubLevel="1003">20000</value>
+		</reuseDelay>
 		<reuseDelayGroup>87810</reuseDelayGroup>
 		<staticReuse>
 			<value fromLevel="1" toLevel="10">true</value>

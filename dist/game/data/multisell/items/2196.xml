@@ -4,4 +4,18 @@
 		<npc>-1</npc> <!-- Item Multisell -->
 	</npcs>
 	<!-- Rarities/ Blessed Rarities -->
+	<item>
+		<ingredient id="106037" count="1" /> <!-- Selection Coupon: Scroll: Enchant Rare Accessories (Time-limited) -->
+		<production id="101289" count="1" /> <!-- Scroll: Enchant Rare Accessories (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106037" count="1" /> <!-- Selection Coupon: Scroll: Enchant Rare Accessories (Time-limited) -->
+		<ingredient id="57" count="10000000" /> <!-- Adena -->
+		<production id="102458" count="1" /> <!-- Improved Scroll: Enchant Rare Accessories (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106037" count="1" /> <!-- Selection Coupon: Scroll: Enchant Rare Accessories (Time-limited) -->
+		<ingredient id="57" count="30000000" /> <!-- Adena -->
+		<production id="107094" count="1" /> <!-- Stable Scroll: Enchant Rare Accessories (Time-limited) - Sealed -->
+	</item>
 </list>

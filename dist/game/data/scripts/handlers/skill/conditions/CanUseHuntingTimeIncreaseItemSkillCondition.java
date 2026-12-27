@@ -74,15 +74,14 @@ public class CanUseHuntingTimeIncreaseItemSkillCondition implements ISkillCondit
 			return false;
 		}
 		
-		final long currentTime = System.currentTimeMillis();
-		final long endTime = currentTime + player.getTimedHuntingZoneRemainingTime(_zoneId);
-		if ((endTime > currentTime) && (((endTime - currentTime) + _time) > holder.getMaximumAddedTime()))
+		final long remainTime = player.getVariables().getLong(PlayerVariables.HUNTING_ZONE_TIME + _zoneId, holder.getInitialTime());
+		if ((remainTime + _time) > holder.getMaximumAddedTime())
 		{
 			return false;
 		}
 		
 		final long remainRefill = player.getVariables().getInt(PlayerVariables.HUNTING_ZONE_REMAIN_REFILL + _zoneId, holder.getRemainRefillTime());
-		if ((_time < remainRefill) || (remainRefill == 0))
+		if (((_time / 1000) > remainRefill) || (remainRefill <= 0))
 		{
 			return false;
 		}

@@ -4,5 +4,40 @@
 		<npc>-1</npc> <!-- Item Multisell -->
 	</npcs>
 	<!-- Armor -->
-	<!-- https://l2wiki.com/essence/items/72574.html -->
+	<item>
+		<ingredient id="72574" count="5" /> <!-- Coin of Authority - Sealed -->
+		<production id="97753" count="1" /> <!-- Package: +6 Leather Armor of Protection - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="5" /> <!-- Coin of Authority - Sealed -->
+		<production id="97754" count="1" /> <!-- Package: +6 Leather Leggings of Protection - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="5" /> <!-- Coin of Authority - Sealed -->
+		<production id="97755" count="1" /> <!-- Package: +6 Leather Armor of Protection (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="5" /> <!-- Coin of Authority - Sealed -->
+		<production id="97756" count="1" /> <!-- Package: +6 Leather Leggings of Protection (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="5" /> <!-- Coin of Authority - Sealed -->
+		<production id="97757" count="1" /> <!-- Package: +6 Tunic of Protection - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="5" /> <!-- Coin of Authority - Sealed -->
+		<production id="97758" count="1" /> <!-- Package: +6 Stockings of Protection - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="5" /> <!-- Coin of Authority - Sealed -->
+		<production id="97759" count="1" /> <!-- Package: +6 Tunic of Protection (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="5" /> <!-- Coin of Authority - Sealed -->
+		<production id="97760" count="1" /> <!-- Package: +6 Stockings of Protection (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="5" /> <!-- Coin of Authority - Sealed -->
+		<production id="97761" count="1" /> <!-- Package: +6 Gauntlets of Protection - Sealed -->
+	</item>
 </list>

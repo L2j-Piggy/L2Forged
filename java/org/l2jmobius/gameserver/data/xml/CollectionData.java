@@ -37,6 +37,7 @@ import org.l2jmobius.commons.util.IXmlReader;
 import org.l2jmobius.gameserver.data.holders.CollectionDataHolder;
 import org.l2jmobius.gameserver.entity.item.ItemTemplate;
 import org.l2jmobius.gameserver.entity.item.holders.ItemEnchantHolder;
+import org.l2jmobius.gameserver.entity.item.holders.ItemHolder;
 import org.l2jmobius.gameserver.util.StatSet;
 
 /**
@@ -71,6 +72,7 @@ public class CollectionData implements IXmlReader
 	public void load()
 	{
 		_collections.clear();
+		_collectionsByTabId.clear();
 		parseDatapackFile("data/CollectionData.xml");
 		
 		if (!_collections.isEmpty())
@@ -115,7 +117,9 @@ public class CollectionData implements IXmlReader
 						final int optionId = parseInteger(attrs, "optionId");
 						final int category = parseInteger(attrs, "category");
 						final int completeCount = parseInteger(attrs, "completeCount");
+						final int period = parseInteger(attrs, "period", 0);
 						final List<ItemEnchantHolder> items = new ArrayList<>();
+						final List<ItemHolder> rewardItems = new ArrayList<>();
 						for (Node b = d.getFirstChild(); b != null; b = b.getNextSibling())
 						{
 							attrs = b.getAttributes();
@@ -131,11 +135,24 @@ public class CollectionData implements IXmlReader
 								
 								final long itemCount = parseLong(attrs, "count", 1L);
 								final int itemEnchantLevel = parseInteger(attrs, "enchantLevel", 0);
-								items.add(new ItemEnchantHolder(itemId, itemCount, itemEnchantLevel));
+								final int itemIndex = parseInteger(attrs, "index", 0);
+								items.add(new ItemEnchantHolder(itemId, itemCount, itemEnchantLevel, itemIndex));
+							}
+							else if ("rewardItem".equalsIgnoreCase(b.getNodeName()))
+							{
+								final int itemId = parseInteger(attrs, "id");
+								if (ItemData.getInstance().getTemplate(itemId) == null)
+								{
+									LOGGER.severe(getClass().getSimpleName() + ": Reward item template null for itemId: " + itemId + " collection: " + id);
+									continue;
+								}
+								
+								final long itemCount = parseLong(attrs, "count", 1L);
+								rewardItems.add(new ItemHolder(itemId, itemCount));
 							}
 						}
 						
-						final CollectionDataHolder template = new CollectionDataHolder(id, name, optionId, category, completeCount, items);
+						final CollectionDataHolder template = new CollectionDataHolder(id, name, optionId, category, completeCount, items, period, rewardItems);
 						_collections.put(id, template);
 						_collectionsByTabId.computeIfAbsent(template.getCategory(), _ -> new ArrayList<>()).add(template);
 					}

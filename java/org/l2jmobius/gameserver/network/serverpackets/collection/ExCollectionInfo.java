@@ -40,20 +40,22 @@ import org.l2jmobius.gameserver.network.serverpackets.ServerPacket;
 /**
  * This packet sends information about a player's collection to the client.<br>
  * It contains data regarding completed items and progress within the collection system.
- * @author Mobius
+ * @author L2jMobius
  */
 public class ExCollectionInfo extends ServerPacket
 {
 	final Player _player;
 	final int _category;
+	final int _totalCollectionCount;
 	final Set<Integer> _collectionIds = new HashSet<>();
 	final List<Integer> _favoriteIds;
+	final List<Integer> _rewardIds = new ArrayList<>();
 	final List<CollectionHolder> _collectionHolders = new ArrayList<>();
 	
 	/**
 	 * Creates a new {@code ExCollectionInfo} packet for a specific player.<br>
 	 * This constructor filters collections based on the provided category.<br>
-	 * It also populates favorite IDs and collection holder data.
+	 * It also populates favorite IDs, claimed reward IDs, and collection holder data.
 	 * @param player The {@code Player} who owns the collections.
 	 * @param category The integer ID of the category to filter by.
 	 */
@@ -61,6 +63,7 @@ public class ExCollectionInfo extends ServerPacket
 	{
 		_player = player;
 		_category = category;
+		_totalCollectionCount = CollectionData.getInstance().getCollectionsByTabId(category).size();
 		final CollectionList collectionList = player.getCollectionList();
 		for (PlayerCollectionData collection : collectionList.getCollections())
 		{
@@ -78,12 +81,26 @@ public class ExCollectionInfo extends ServerPacket
 			}
 		}
 		
-		_favoriteIds = collectionList.getFavorites();
+		_favoriteIds = new ArrayList<>(collectionList.getFavorites());
+		for (int id : collectionList.getClaimedRewards())
+		{
+			final CollectionDataHolder collectionData = CollectionData.getInstance().getCollection(id);
+			if ((collectionData != null) && (collectionData.getCategory() == category))
+			{
+				_rewardIds.add(id);
+			}
+		}
 		
 		for (int id : _collectionIds)
 		{
+			final CollectionDataHolder collectionData = CollectionData.getInstance().getCollection(id);
+			if (collectionData == null)
+			{
+				continue;
+			}
+			
 			final CollectionHolder holder = new CollectionHolder(id);
-			final List<ItemEnchantHolder> items = CollectionData.getInstance().getCollection(id).getItems();
+			final List<ItemEnchantHolder> items = collectionData.getItems();
 			for (PlayerCollectionData collection : collectionList.getCollections())
 			{
 				if (collection.getCollectionId() != id)
@@ -92,13 +109,23 @@ public class ExCollectionInfo extends ServerPacket
 				}
 				
 				final int index = collection.getIndex();
-				if ((index < 0) || (index >= items.size()))
+				ItemEnchantHolder matchedItem = null;
+				for (ItemEnchantHolder entry : items)
 				{
-					PacketLogger.warning(ExCollectionInfo.class.getSimpleName() + ": Player " + player + " holds collection " + id + " slot " + index + ", but the data defines only " + items.size() + " items for it.");
+					if ((entry.getIndex() == index) && (entry.getId() == collection.getItemId()))
+					{
+						matchedItem = entry;
+						break;
+					}
+				}
+				
+				if (matchedItem == null)
+				{
+					PacketLogger.warning(ExCollectionInfo.class.getSimpleName() + ": Player " + player + " holds collection " + id + " slot " + index + " item " + collection.getItemId() + ", which the data no longer defines.");
 					continue;
 				}
 				
-				holder.addCollectionData(collection, items.get(index).getEnchantLevel());
+				holder.addCollectionData(collection, matchedItem.getEnchantLevel(), matchedItem.getCount());
 			}
 			
 			_collectionHolders.add(holder);
@@ -124,7 +151,7 @@ public class ExCollectionInfo extends ServerPacket
 				buffer.writeByte(dataHolder.getEnchantLevel()); // enchant level
 				buffer.writeByte(0); // bless
 				buffer.writeByte(0); // bless Condition
-				buffer.writeInt(1); // amount
+				buffer.writeInt((int) dataHolder.getCount()); // amount
 			}
 			
 			buffer.writeShort(holder.getCollectionId());
@@ -137,11 +164,15 @@ public class ExCollectionInfo extends ServerPacket
 			buffer.writeShort(id);
 		}
 		
-		// rewardList
-		buffer.writeInt(0);
+		// rewardList (collections whose completion reward was already claimed)
+		buffer.writeInt(_rewardIds.size());
+		for (int id : _rewardIds)
+		{
+			buffer.writeShort(id);
+		}
 		
 		buffer.writeByte(_category);
-		buffer.writeShort(0);
+		buffer.writeShort(_totalCollectionCount);
 	}
 	
 	private class CollectionHolder
@@ -165,9 +196,9 @@ public class ExCollectionInfo extends ServerPacket
 			return _collectionData;
 		}
 		
-		public void addCollectionData(PlayerCollectionData data, int enchantLevel)
+		public void addCollectionData(PlayerCollectionData data, int enchantLevel, long count)
 		{
-			_collectionData.add(new CollectionEntry(data, enchantLevel));
+			_collectionData.add(new CollectionEntry(data, enchantLevel, count));
 		}
 	}
 	
@@ -175,11 +206,13 @@ public class ExCollectionInfo extends ServerPacket
 	{
 		private final PlayerCollectionData _collectionData;
 		private final int _enchantLevel;
+		private final long _count;
 		
-		public CollectionEntry(PlayerCollectionData collectionData, int enchantLevel)
+		public CollectionEntry(PlayerCollectionData collectionData, int enchantLevel, long count)
 		{
 			_collectionData = collectionData;
 			_enchantLevel = enchantLevel;
+			_count = count;
 		}
 		
 		public PlayerCollectionData getCollectionData()
@@ -190,6 +223,11 @@ public class ExCollectionInfo extends ServerPacket
 		public int getEnchantLevel()
 		{
 			return _enchantLevel;
+		}
+		
+		public long getCount()
+		{
+			return _count;
 		}
 	}
 }

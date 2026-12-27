@@ -1994,16 +1994,16 @@
 		<item id="95636" count="1" enchantLevel="8" index="0" /> <!-- Clan Cloak - Sealed -->
 		<item id="95637" count="1" enchantLevel="8" index="1" /> <!-- Clan Circlet - Sealed -->
 	</collection>
-	<collection id="141" optionId="39171" category="7" completeCount="1" name="PA - Attack Boost (6-hour)">
+	<collection id="141" optionId="39171" category="7" completeCount="1" name="PA - Attack Boost (6-hour)" period="21600">
 		<item id="95639" count="1" enchantLevel="0" index="0" /> <!-- Alligator Island's Blessing - Sealed -->
 	</collection>
-	<collection id="142" optionId="39172" category="7" completeCount="1" name="PA - Defense Boost (6-hour)">
+	<collection id="142" optionId="39172" category="7" completeCount="1" name="PA - Defense Boost (6-hour)" period="21600">
 		<item id="95639" count="1" enchantLevel="0" index="0" /> <!-- Alligator Island's Blessing - Sealed -->
 	</collection>
-	<collection id="143" optionId="39173" category="7" completeCount="1" name="PA - Health Boost (6-hour)">
+	<collection id="143" optionId="39173" category="7" completeCount="1" name="PA - Health Boost (6-hour)" period="21600">
 		<item id="95639" count="1" enchantLevel="0" index="0" /> <!-- Alligator Island's Blessing - Sealed -->
 	</collection>
-	<collection id="144" optionId="39174" category="7" completeCount="1" name="PA - Growth Boost (6-hour)">
+	<collection id="144" optionId="39174" category="7" completeCount="1" name="PA - Growth Boost (6-hour)" period="21600">
 		<item id="95639" count="1" enchantLevel="0" index="0" /> <!-- Alligator Island's Blessing - Sealed -->
 	</collection>
 	<collection id="145" optionId="39175" category="6" completeCount="5" name="Growth Rune Collection I">
@@ -5504,7 +5504,7 @@
 		<item id="95481" count="5" enchantLevel="0" index="2" /> <!-- Aden Purge Crystal - Sealed -->
 		<item id="103153" count="100" enchantLevel="0" index="2" /> <!-- Master's Collection Mark - Sealed -->
 	</collection>
-	<collection id="366" optionId="90205" category="7" completeCount="2" name="Time-limited Purge Collection I">
+	<collection id="366" optionId="90205" category="7" completeCount="2" name="Time-limited Purge Collection I" period="1209600">
 		<item id="95446" count="1" enchantLevel="0" index="0" /> <!-- Excuro's Staff - Sealed -->
 		<item id="95452" count="1" enchantLevel="0" index="0" /> <!-- Lizardman Shaman's Staff - Sealed -->
 		<item id="95454" count="1" enchantLevel="0" index="0" /> <!-- Deadman's Dagger - Sealed -->
@@ -5522,7 +5522,7 @@
 		<item id="95442" count="1" enchantLevel="4" index="1" /> <!-- Berserker's Sword -->
 		<item id="96720" count="1" enchantLevel="4" index="1" /> <!-- Giant's One-handed Axe -->
 	</collection>
-	<collection id="367" optionId="90206" category="7" completeCount="2" name="Time-limited Purge Collection II">
+	<collection id="367" optionId="90206" category="7" completeCount="2" name="Time-limited Purge Collection II" period="1209600">
 		<item id="95447" count="1" enchantLevel="0" index="0" /> <!-- Torfe's Claw - Sealed -->
 		<item id="95453" count="1" enchantLevel="0" index="0" /> <!-- Lizard Slayer - Sealed -->
 		<item id="95455" count="1" enchantLevel="0" index="0" /> <!-- Dragon Bone Blade - Sealed -->
@@ -6529,7 +6529,7 @@
 		<item id="105280" count="1" enchantLevel="0" index="1" /> <!-- Superior Spellbook - Sealed -->
 		<item id="100212" count="1" enchantLevel="0" index="1" /> <!-- Alligator Island's Blessing Collection - Lv. 4 - Sealed -->
 	</collection>
-	<collection id="432" optionId="94905" category="7" completeCount="1" name="Alligator Island's Blessing">
+	<collection id="432" optionId="94905" category="7" completeCount="1" name="Alligator Island's Blessing" period="1209600">
 		<item id="95639" count="1" enchantLevel="0" index="0" /> <!-- Alligator Island's Blessing - Sealed -->
 	</collection>
 	<collection id="433" optionId="95409" category="2" completeCount="3" name="Battle in the Tower of Insolence">
@@ -6555,7 +6555,7 @@
 		<item id="95718" count="1" enchantLevel="8" index="2" /> <!-- Ring of Insolence - Sealed -->
 		<item id="102081" count="15" enchantLevel="0" index="2" /> <!-- Collection Coin (Time-limited) - Sealed -->
 	</collection>
-	<collection id="435" optionId="95411" category="7" completeCount="2" name="Summons to the Tower of Insolence">
+	<collection id="435" optionId="95411" category="7" completeCount="2" name="Summons to the Tower of Insolence" period="1209600">
 		<item id="95436" count="1" enchantLevel="4" index="0" /> <!-- Guardian Messenger's Spear -->
 		<item id="95450" count="1" enchantLevel="4" index="0" /> <!-- Guardian Messenger's Spear - Sealed -->
 		<item id="95437" count="1" enchantLevel="4" index="1" /> <!-- Sealed Angel's Hammer -->
@@ -6589,10 +6589,10 @@
 		<item id="105284" count="1" enchantLevel="0" index="2" /> <!-- Rare Spellbook - Sealed -->
 		<item id="100213" count="1" enchantLevel="0" index="2" /> <!-- Alligator Island's Blessing Collection - Lv. 5 - Sealed -->
 	</collection>
-	<collection id="438" optionId="95419" category="7" completeCount="1" name="+8 Sealed Collection Book">
+	<collection id="438" optionId="95419" category="7" completeCount="1" name="+8 Sealed Collection Book" period="2419200">
 		<item id="98314" count="1" enchantLevel="8" index="0" /> <!-- Sealed Collection Book - Sealed -->
 	</collection>
-	<collection id="439" optionId="95420" category="7" completeCount="1" name="Unsealed Collection Book">
+	<collection id="439" optionId="95420" category="7" completeCount="1" name="Unsealed Collection Book" period="2419200">
 		<item id="98314" count="1" enchantLevel="10" index="0" /> <!-- Sealed Collection Book - Sealed -->
 		<item id="103153" count="10000" enchantLevel="0" index="0" /> <!-- Master's Collection Mark - Sealed -->
 	</collection>
@@ -6834,7 +6834,7 @@
 		<item id="103153" count="11" enchantLevel="0" index="4" /> <!-- Master's Collection Mark - Sealed -->
 		<item id="95408" count="1" enchantLevel="5" index="4" /> <!-- Black Ore Necklace - Sealed -->
 	</collection>
-	<collection id="455" optionId="95664" category="7" completeCount="4" name="Time-limited Purge Weapon Collection">
+	<collection id="455" optionId="95664" category="7" completeCount="4" name="Time-limited Purge Weapon Collection" period="1209600">
 		<item id="95446" count="1" enchantLevel="0" index="0" /> <!-- Excuro's Staff - Sealed -->
 		<item id="95452" count="1" enchantLevel="0" index="0" /> <!-- Lizardman Shaman's Staff - Sealed -->
 		<item id="95454" count="1" enchantLevel="0" index="0" /> <!-- Deadman's Dagger - Sealed -->
@@ -6872,7 +6872,7 @@
 		<item id="95443" count="1" enchantLevel="4" index="3" /> <!-- Sel Mahum Sniper -->
 		<item id="96721" count="1" enchantLevel="4" index="3" /> <!-- Giant's Two-handed Staff -->
 	</collection>
-	<collection id="456" optionId="95665" category="7" completeCount="1" name="+7 Sealed Collection Book">
+	<collection id="456" optionId="95665" category="7" completeCount="1" name="+7 Sealed Collection Book" period="2419200">
 		<item id="98314" count="1" enchantLevel="7" index="0" /> <!-- Sealed Collection Book - Sealed -->
 	</collection>
 	<collection id="457" optionId="96586" category="2" completeCount="2" name="Giant's Cave's Enchanted Weapons">
@@ -6991,7 +6991,7 @@
 		<item id="100794" count="1" enchantLevel="7" index="2" /> <!-- Hunter's Stockings - Sealed -->
 		<item id="102081" count="30" enchantLevel="0" index="2" /> <!-- Collection Coin (Time-limited) - Sealed -->
 	</collection>
-	<collection id="467" optionId="98407" category="7" completeCount="2" name="Lv. 10 Growth Rune Challenge">
+	<collection id="467" optionId="98407" category="7" completeCount="2" name="Lv. 10 Growth Rune Challenge" period="2419200">
 		<item id="94790" count="1" enchantLevel="0" index="0" /> <!-- Growth Rune Lv. 10 - Sealed -->
 		<item id="103153" count="50000" enchantLevel="0" index="0" /> <!-- Master's Collection Mark - Sealed -->
 		<item id="94780" count="50" enchantLevel="0" index="1" /> <!-- Growth Rune Fragment - Sealed -->
@@ -7155,12 +7155,15 @@
 	</collection>
 	<collection id="2021" optionId="90214" category="7" completeCount="1" name="Anniversary Event Collection I">
 		<item id="97165" count="1" enchantLevel="0" index="0" /> <!-- VIP Token - Bronze (Time-limited) - Sealed -->
+		<rewardItem id="97181" count="1" />
 	</collection>
 	<collection id="2022" optionId="90215" category="7" completeCount="1" name="Anniversary Event Collection II">
 		<item id="97166" count="1" enchantLevel="0" index="0" /> <!-- VIP Token - Silver (Time-limited) - Sealed -->
+		<rewardItem id="97180" count="1" />
 	</collection>
 	<collection id="2023" optionId="90216" category="7" completeCount="1" name="Anniversary Event Collection III">
 		<item id="97167" count="1" enchantLevel="0" index="0" /> <!-- VIP Token - Gold (Time-limited) - Sealed -->
+		<rewardItem id="97179" count="1" />
 	</collection>
 	<collection id="2024" optionId="90217" category="7" completeCount="2" name="Comiсs Buff Ⅰ">
 		<item id="97150" count="1" enchantLevel="0" index="0" /> <!-- Darkness (Time-limited) - Sealed -->
@@ -7178,6 +7181,7 @@
 		<item id="97299" count="1" enchantLevel="0" index="0" /> <!-- Lineage 2 Reward - Trophy (Time-limited) - Sealed -->
 		<item id="97299" count="1" enchantLevel="0" index="1" /> <!-- Lineage 2 Reward - Trophy (Time-limited) - Sealed -->
 		<item id="97299" count="1" enchantLevel="0" index="2" /> <!-- Lineage 2 Reward - Trophy (Time-limited) - Sealed -->
+		<rewardItem id="97303" count="3" />
 	</collection>
 	<collection id="2028" optionId="90257" category="7" completeCount="2" name="Year 2022 Energy I">
 		<item id="97402" count="1" enchantLevel="0" index="0" /> <!-- Magpie Buff Pouch (Time-limited) - Sealed -->
@@ -7199,14 +7203,17 @@
 		<item id="92403" count="1" enchantLevel="2" index="1" /> <!-- Talisman of Speed - Sealed -->
 		<item id="103153" count="9" enchantLevel="0" index="1" /> <!-- Master's Collection Mark - Sealed -->
 	</collection>
-	<collection id="2032" optionId="3" category="7" completeCount="1" name="Happy Kids">
+	<collection id="2032" optionId="103801" category="7" completeCount="1" name="Happy Kids">
 		<item id="97747" count="1" enchantLevel="0" index="0" /> <!-- Carnation (Time-limited) - Sealed -->
+		<rewardItem id="97170" count="1" />
 	</collection>
-	<collection id="2033" optionId="4" category="7" completeCount="1" name="Filial Gratitude">
+	<collection id="2033" optionId="103802" category="7" completeCount="1" name="Filial Gratitude">
 		<item id="97747" count="1" enchantLevel="0" index="0" /> <!-- Carnation (Time-limited) - Sealed -->
+		<rewardItem id="97475" count="1" />
 	</collection>
-	<collection id="2034" optionId="5" category="7" completeCount="1" name="Teacher's Protection">
+	<collection id="2034" optionId="103803" category="7" completeCount="1" name="Teacher's Protection">
 		<item id="97747" count="1" enchantLevel="0" index="0" /> <!-- Carnation (Time-limited) - Sealed -->
+		<rewardItem id="97652" count="1" />
 	</collection>
 	<collection id="2035" optionId="95414" category="7" completeCount="1" name="Reconnaissance in Kelbim's Fortress I">
 		<item id="98153" count="2" enchantLevel="0" index="0" /> <!-- Fortress Exploration Log - 1 (Time-limited) - Sealed -->
@@ -7246,23 +7253,26 @@
 	<collection id="2046" optionId="95653" category="7" completeCount="1" name="Winter Queen's Collection">
 		<item id="98631" count="1" enchantLevel="0" index="0" /> <!-- Token of Freya Elimination Team (Time-limited) - Sealed -->
 	</collection>
-	<collection id="2047" optionId="1" category="7" completeCount="1" name="Hunter's Mark">
+	<collection id="2047" optionId="103804" category="7" completeCount="1" name="Hunter's Mark">
 		<item id="98781" count="1" enchantLevel="0" index="0" /> <!-- Hunter's Mark (Time-limited) - Sealed -->
 	</collection>
-	<collection id="2048" optionId="2" category="7" completeCount="1" name="Hunter's Mark">
+	<collection id="2048" optionId="103804" category="7" completeCount="1" name="Hunter's Mark">
 		<item id="98781" count="1" enchantLevel="0" index="0" /> <!-- Hunter's Mark (Time-limited) - Sealed -->
 	</collection>
-	<collection id="2049" optionId="3" category="7" completeCount="1" name="Hunter's Mark">
+	<collection id="2049" optionId="103804" category="7" completeCount="1" name="Hunter's Mark">
 		<item id="98781" count="1" enchantLevel="0" index="0" /> <!-- Hunter's Mark (Time-limited) - Sealed -->
 	</collection>
 	<collection id="2050" optionId="94906" category="7" completeCount="1" name="Happy Kids">
 		<item id="97747" count="1" enchantLevel="0" index="0" /> <!-- Carnation (Time-limited) - Sealed -->
+		<rewardItem id="97170" count="1" />
 	</collection>
 	<collection id="2051" optionId="94907" category="7" completeCount="1" name="Filial Gratitude">
 		<item id="97747" count="1" enchantLevel="0" index="0" /> <!-- Carnation (Time-limited) - Sealed -->
+		<rewardItem id="97475" count="1" />
 	</collection>
 	<collection id="2052" optionId="94908" category="7" completeCount="1" name="Teacher's Protection">
 		<item id="97747" count="1" enchantLevel="0" index="0" /> <!-- Carnation (Time-limited) - Sealed -->
+		<rewardItem id="97652" count="1" />
 	</collection>
 	<collection id="2053" optionId="96591" category="7" completeCount="1" name="Manager's Key Card">
 		<item id="100100" count="1" enchantLevel="0" index="0" /> <!-- Manager's Key Card (Time-limited) - Sealed -->
@@ -7276,10 +7286,10 @@
 	<collection id="2056" optionId="96594" category="7" completeCount="1" name="Native Language">
 		<item id="100742" count="1" enchantLevel="0" index="0" /> <!-- Copy of "The Proper Sounds for the Instruction of the People" (Time-limited) - Sealed -->
 	</collection>
-	<collection id="2057" optionId="101653" category="7" completeCount="1" name="Proof of Immortality I">
+	<collection id="2057" optionId="101653" category="7" completeCount="1" name="Proof of Immortality I" period="259200">
 		<item id="106371" count="30" enchantLevel="0" index="0" /> <!-- Certificate of Immortality (Time-limited) - Sealed -->
 	</collection>
-	<collection id="2058" optionId="101654" category="7" completeCount="1" name="Proof of Immortality II">
+	<collection id="2058" optionId="101654" category="7" completeCount="1" name="Proof of Immortality II" period="604800">
 		<item id="106371" count="80" enchantLevel="0" index="0" /> <!-- Certificate of Immortality (Time-limited) - Sealed -->
 	</collection>
 	<collection id="10071" optionId="99949" category="4" completeCount="4" name="Star Explosion">
@@ -10489,7 +10499,11 @@
 		<item id="102246" count="1" enchantLevel="0" index="2" /> <!-- Venir's Talisman Lv. 5 -->
 		<item id="103620" count="240" enchantLevel="0" index="2" /> <!-- Master's Collection Mark -->
 	</collection>
-	<collection id="20006" optionId="81302" category="7" completeCount="1" name="Nana's Crafted Doll">
+	<collection id="20006" optionId="81302" category="7" completeCount="1" name="Nana's Crafted Doll" period="1209600">
 		<item id="72454" count="1" enchantLevel="0" index="0" /> <!-- Nana's Crafted Doll - Santa Claus (Time-limited) - Sealed -->
+		<rewardItem id="72448" count="500" />
+	</collection>
+	<collection id="20007" optionId="81303" category="7" completeCount="1" name="Unfading Glory" period="604800">
+		<item id="103991" count="1" enchantLevel="0" index="0" /> <!-- Mark of Glory - Sealed -->
 	</collection>
 </list>

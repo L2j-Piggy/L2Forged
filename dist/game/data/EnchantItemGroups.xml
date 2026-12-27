@@ -424,6 +424,7 @@
 		<enchantRate group="DRAGON_BELT">
 			<item itemId="91862" /> <!-- Dragon Belt - Sealed -->
 			<item itemId="94621" /> <!-- Blessed Dragon Belt - Sealed -->
+			<item itemId="107067" /> <!-- Fafurion's Belt -->
 			<item itemId="107068" /> <!-- Fafurion's Belt - Sealed -->
 		</enchantRate>
 		<enchantRate group="CIRCLET_HERO">
@@ -499,6 +500,19 @@
 			<item itemId="96940" /> <!-- Bow of Immortality -->
 			<item itemId="97088" /> <!-- Sword of Immortality -->
 			<item itemId="97089" /> <!-- Dual Swords of Immortality -->
+			<item itemId="106383" /> <!-- Celestial Armor - Helmet -->
+			<item itemId="106384" /> <!-- Celestial Armor - Gauntlets -->
+			<item itemId="106385" /> <!-- Celestial Armor - Boots -->
+			<item itemId="106386" /> <!-- Celestial Armor - Helmet - Sealed -->
+			<item itemId="106387" /> <!-- Celestial Armor - Gauntlets - Sealed -->
+			<item itemId="106388" /> <!-- Celestial Armor - Boots - Sealed -->
+			<item itemId="106389" /> <!-- Celestial Armor - Upper -->
+			<item itemId="106390" /> <!-- Celestial Armor - Lower -->
+			<item itemId="106391" /> <!-- Celestial Armor - Upper - Sealed -->
+			<item itemId="106392" /> <!-- Celestial Armor - Lower - Sealed -->
+			<item itemId="106393" /> <!-- Celestial Armor (Assassin, High Elf, Samurai) -->
+			<item itemId="106394" /> <!-- Celestial Armor (Death Knight) -->
+			<item itemId="106395" /> <!-- Celestial Armor (Warg, Blood Rose) -->
 		</enchantRate>
 	</enchantScrollGroup>
 	<!-- Rare Accessories scrolls enchanting route line -->

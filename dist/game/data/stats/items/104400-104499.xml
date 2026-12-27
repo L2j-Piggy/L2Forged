@@ -1400,9 +1400,11 @@
 		<set name="extractableCountMin" val="1" />
 		<set name="extractableCountMax" val="1" />
 		<capsuled_items>
-			<item id="3880" min="1" max="1" chance="33.333333" /> <!-- Letter H (Time-limited) - Sealed -->
-			<item id="3884" min="1" max="1" chance="33.333333" /> <!-- Letter O (Time-limited) - Sealed -->
-			<item id="3887" min="1" max="1" chance="33.333333" /> <!-- Letter T (Time-limited) - Sealed -->
+			<item id="3886" min="1" max="1" chance="20" /> <!-- Letter S (Time-limited) - Sealed -->
+			<item id="3887" min="1" max="1" chance="20" /> <!-- Letter T (Time-limited) - Sealed -->
+			<item id="3877" min="1" max="1" chance="20" /> <!-- Letter E (Time-limited) - Sealed -->
+			<item id="3875" min="1" max="1" chance="20" /> <!-- Letter A (Time-limited) - Sealed -->
+			<item id="34956" min="1" max="1" chance="20" /> <!-- Letter M (Time-limited) - Sealed -->
 		</capsuled_items>
 	</item>
 	<item id="104477" name="S.U.M.M.E.R Word Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
@@ -1419,11 +1421,11 @@
 		<set name="extractableCountMin" val="1" />
 		<set name="extractableCountMax" val="1" />
 		<capsuled_items>
-			<item id="3877" min="1" max="1" chance="20" /> <!-- Letter E (Time-limited) - Sealed -->
 			<item id="3885" min="1" max="1" chance="20" /> <!-- Letter R (Time-limited) - Sealed -->
+			<item id="3877" min="1" max="1" chance="20" /> <!-- Letter E (Time-limited) - Sealed -->
+			<item id="3882" min="1" max="1" chance="20" /> <!-- Letter L (Time-limited) - Sealed -->
+			<item id="3875" min="1" max="1" chance="20" /> <!-- Letter A (Time-limited) - Sealed -->
 			<item id="3886" min="1" max="1" chance="20" /> <!-- Letter S (Time-limited) - Sealed -->
-			<item id="34956" min="1" max="1" chance="20" /> <!-- Letter M (Time-limited) - Sealed -->
-			<item id="93413" min="1" max="1" chance="20" /> <!-- Letter U (Time-limited) - Sealed -->
 		</capsuled_items>
 	</item>
 	<item id="104478" name="Special H.O.T Word Reward Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
@@ -1439,8 +1441,8 @@
 		<set name="handler" val="ExtractableItems" />
 		<capsuled_items>
 			<item id="103178" min="2" max="2" chance="100" /> <!-- Package: Scroll: Boost Attack/ Defense and XP Scroll (5 pcs.) (Time-limited) - Sealed -->
-			<item id="104179" min="1" max="1" chance="100" /> <!-- Berserker's Scroll (Time-limited) - Sealed -->
-			<item id="98471" min="10" max="10" chance="100" /> <!-- Soulshot Ticket (Time-limited) - Sealed -->
+			<item id="104179" min="5" max="5" chance="100" /> <!-- Berserker's Scroll (Time-limited) - Sealed -->
+			<item id="98471" min="5" max="5" chance="100" /> <!-- Soulshot Ticket (Time-limited) - Sealed -->
 		</capsuled_items>
 	</item>
 	<item id="104479" name="Special S.U.M.M.E.R Word Reward Pack (Time-limited)" additionalName="Sealed" type="EtcItem">

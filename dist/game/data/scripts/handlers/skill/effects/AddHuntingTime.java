@@ -90,9 +90,8 @@ public class AddHuntingTime extends AbstractEffect
 			return;
 		}
 		
-		final long currentTime = System.currentTimeMillis();
-		final long endTime = currentTime + player.getTimedHuntingZoneRemainingTime(_zoneId);
-		if ((endTime > currentTime) && (((endTime - currentTime) + _time) > holder.getMaximumAddedTime()))
+		final long remainTime = player.getVariables().getLong(PlayerVariables.HUNTING_ZONE_TIME + _zoneId, holder.getInitialTime());
+		if ((remainTime + _time) > holder.getMaximumAddedTime())
 		{
 			player.getInventory().addItem(ItemProcessType.REFUND, item.getId(), 1, player, player);
 			player.sendMessage("You cannot exceed the time zone limit.");
@@ -100,14 +99,13 @@ public class AddHuntingTime extends AbstractEffect
 		}
 		
 		final long remainRefill = player.getVariables().getInt(PlayerVariables.HUNTING_ZONE_REMAIN_REFILL + _zoneId, holder.getRemainRefillTime());
-		if ((_time < remainRefill) || (remainRefill == 0))
+		if (((_time / 1000) > remainRefill) || (remainRefill <= 0))
 		{
 			player.getInventory().addItem(ItemProcessType.REFUND, item.getId(), 1, player, player);
 			player.sendMessage("You cannot exceed the time zone limit.");
 			return;
 		}
 		
-		final long remainTime = player.getVariables().getLong(PlayerVariables.HUNTING_ZONE_TIME + _zoneId, holder.getInitialTime());
 		player.getVariables().set(PlayerVariables.HUNTING_ZONE_TIME + _zoneId, remainTime + _time);
 		player.getVariables().set(PlayerVariables.HUNTING_ZONE_REMAIN_REFILL + _zoneId, remainRefill - (_time / 1000));
 		player.sendPacket(new TimedHuntingZoneChargeResult(_zoneId, (int) ((remainTime + _time) / 1000), (int) (remainRefill - (_time / 1000)), (int) _time / 1000));

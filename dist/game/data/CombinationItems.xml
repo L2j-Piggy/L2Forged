@@ -8061,24 +8061,73 @@
 		<reward id="94262" count="1" type="ON_FAILURE" /> <!-- Package: Einhasad's Pendant Lv. 5 - Sealed -->
 	</item>
 	<!-- Fafurion's Belt (Sealed) -->
-	<item one="94621" enchantOne="10" two="94621" enchantTwo="10" commission="300000000" chance="25" announce="true"> <!-- +10 Blessed Dragon Belt - Sealed / +10 Blessed Dragon Belt - Sealed -->
+	<item one="94621" enchantOne="10" two="94621" enchantTwo="10" commission="300000000" chance="30" announce="true"> <!-- +10 Blessed Dragon Belt - Sealed / +10 Blessed Dragon Belt - Sealed -->
 		<reward id="107068" count="1" type="ON_SUCCESS" /> <!-- Fafurion's Belt - Sealed -->
 		<reward id="94621" count="1" enchant="10" type="ON_FAILURE" /> <!-- +10 Blessed Dragon Belt - Sealed -->
 	</item>
-	<item one="94621" enchantOne="10" two="98039" commission="20000" chance="0.1" announce="true"> <!-- +10 Blessed Dragon Belt - Sealed / Transcendent Upgrade Stone -->
+	<item one="94621" enchantOne="10" two="91862" enchantTwo="10" commission="300000000" chance="30" announce="true"> <!-- +10 Blessed Dragon Belt - Sealed / +10 Dragon Belt - Sealed -->
 		<reward id="107068" count="1" type="ON_SUCCESS" /> <!-- Fafurion's Belt - Sealed -->
 		<reward id="94621" count="1" enchant="10" type="ON_FAILURE" /> <!-- +10 Blessed Dragon Belt - Sealed -->
 	</item>
-	<item one="94621" enchantOne="10" two="98040" commission="20000" chance="0.1" announce="true"> <!-- +10 Blessed Dragon Belt - Sealed / Transcendent Upgrade Stone - Sealed -->
+	<item one="94621" enchantOne="10" two="98039" commission="20000" chance="30" announce="true"> <!-- +10 Blessed Dragon Belt - Sealed / Transcendent Upgrade Stone -->
 		<reward id="107068" count="1" type="ON_SUCCESS" /> <!-- Fafurion's Belt - Sealed -->
 		<reward id="94621" count="1" enchant="10" type="ON_FAILURE" /> <!-- +10 Blessed Dragon Belt - Sealed -->
 	</item>
-	<item one="94621" enchantOne="10" two="100602" commission="20000" chance="0.1" announce="true"> <!-- +10 Blessed Dragon Belt - Sealed / Transcendent Upgrade Stone (Time-limited) - Sealed -->
+	<item one="94621" enchantOne="10" two="98040" commission="20000" chance="30" announce="true"> <!-- +10 Blessed Dragon Belt - Sealed / Transcendent Upgrade Stone - Sealed -->
 		<reward id="107068" count="1" type="ON_SUCCESS" /> <!-- Fafurion's Belt - Sealed -->
 		<reward id="94621" count="1" enchant="10" type="ON_FAILURE" /> <!-- +10 Blessed Dragon Belt - Sealed -->
 	</item>
-	<item one="94621" enchantOne="10" two="91862" enchantTwo="10" commission="300000000" chance="10" announce="true"> <!-- +10 Blessed Dragon Belt - Sealed / +10 Dragon Belt - Sealed -->
+	<item one="94621" enchantOne="10" two="100602" commission="20000" chance="30" announce="true"> <!-- +10 Blessed Dragon Belt - Sealed / Transcendent Upgrade Stone (Time-limited) - Sealed -->
 		<reward id="107068" count="1" type="ON_SUCCESS" /> <!-- Fafurion's Belt - Sealed -->
 		<reward id="94621" count="1" enchant="10" type="ON_FAILURE" /> <!-- +10 Blessed Dragon Belt - Sealed -->
+	</item>
+	<!-- Jewel Crystal Lv. 8 / 9 -->
+	<item one="92043" two="72673" commission="1000" chance="30"> <!-- Amber Lv. 8 - Sealed / Amber Crystal Lv. 8 (Time-limited) - Sealed -->
+		<reward id="92044" count="1" type="ON_SUCCESS" /> <!-- Amber Lv. 9 - Sealed -->
+		<reward id="92043" count="1" type="ON_FAILURE" /> <!-- Amber Lv. 8 - Sealed -->
+	</item>
+	<item one="92044" two="72674" commission="1000" chance="30"> <!-- Amber Lv. 9 - Sealed / Amber Crystal Lv. 9 (Time-limited) - Sealed -->
+		<reward id="92045" count="1" type="ON_SUCCESS" /> <!-- Amber Lv. 10 - Sealed -->
+		<reward id="92044" count="1" type="ON_FAILURE" /> <!-- Amber Lv. 9 - Sealed -->
+	</item>
+	<item one="92053" two="72675" commission="1000" chance="30"> <!-- Opal Lv. 8 - Sealed / Opal Crystal Lv. 8 (Time-limited) - Sealed -->
+		<reward id="92054" count="1" type="ON_SUCCESS" /> <!-- Opal Lv. 9 - Sealed -->
+		<reward id="92053" count="1" type="ON_FAILURE" /> <!-- Opal Lv. 8 - Sealed -->
+	</item>
+	<item one="92054" two="72676" commission="1000" chance="30"> <!-- Opal Lv. 9 - Sealed / Opal Crystal Lv. 9 (Time-limited) - Sealed -->
+		<reward id="92055" count="1" type="ON_SUCCESS" /> <!-- Opal Lv. 10 - Sealed -->
+		<reward id="92054" count="1" type="ON_FAILURE" /> <!-- Opal Lv. 9 - Sealed -->
+	</item>
+	<item one="102804" two="72677" commission="1000" chance="30"> <!-- Ruby Lv. 8 - Sealed / Ruby Crystal Lv. 8 (Time-limited) - Sealed -->
+		<reward id="102805" count="1" type="ON_SUCCESS" /> <!-- Ruby Lv. 9 - Sealed -->
+		<reward id="102804" count="1" type="ON_FAILURE" /> <!-- Ruby Lv. 8 - Sealed -->
+	</item>
+	<item one="102805" two="72678" commission="1000" chance="30"> <!-- Ruby Lv. 9 - Sealed / Ruby Crystal Lv. 9 (Time-limited) - Sealed -->
+		<reward id="102806" count="1" type="ON_SUCCESS" /> <!-- Ruby Lv. 10 - Sealed -->
+		<reward id="102805" count="1" type="ON_FAILURE" /> <!-- Ruby Lv. 9 - Sealed -->
+	</item>
+	<item one="102814" two="72679" commission="1000" chance="30"> <!-- Emerald Lv. 8 - Sealed / Emerald Crystal Lv. 8 (Time-limited) - Sealed -->
+		<reward id="102815" count="1" type="ON_SUCCESS" /> <!-- Emerald Lv. 9 - Sealed -->
+		<reward id="102814" count="1" type="ON_FAILURE" /> <!-- Emerald Lv. 8 - Sealed -->
+	</item>
+	<item one="102815" two="72680" commission="1000" chance="30"> <!-- Emerald Lv. 9 - Sealed / Emerald Crystal Lv. 9 (Time-limited) - Sealed -->
+		<reward id="102816" count="1" type="ON_SUCCESS" /> <!-- Emerald Lv. 10 - Sealed -->
+		<reward id="102815" count="1" type="ON_FAILURE" /> <!-- Emerald Lv. 9 - Sealed -->
+	</item>
+	<item one="102824" two="72681" commission="1000" chance="30"> <!-- Sapphire Lv. 8 - Sealed / Sapphire Crystal Lv. 8 (Time-limited) - Sealed -->
+		<reward id="102825" count="1" type="ON_SUCCESS" /> <!-- Sapphire Lv. 9 - Sealed -->
+		<reward id="102824" count="1" type="ON_FAILURE" /> <!-- Sapphire Lv. 8 - Sealed -->
+	</item>
+	<item one="102825" two="72682" commission="1000" chance="30"> <!-- Sapphire Lv. 9 - Sealed / Sapphire Crystal Lv. 9 (Time-limited) - Sealed -->
+		<reward id="102826" count="1" type="ON_SUCCESS" /> <!-- Sapphire Lv. 10 - Sealed -->
+		<reward id="102825" count="1" type="ON_FAILURE" /> <!-- Sapphire Lv. 9 - Sealed -->
+	</item>
+	<item one="102834" two="72683" commission="1000" chance="30"> <!-- Aquamarine Lv. 8 - Sealed / Aquamarine Crystal Lv. 8 (Time-limited) - Sealed -->
+		<reward id="102835" count="1" type="ON_SUCCESS" /> <!-- Aquamarine Lv. 9 - Sealed -->
+		<reward id="102834" count="1" type="ON_FAILURE" /> <!-- Aquamarine Lv. 8 - Sealed -->
+	</item>
+	<item one="102835" two="72684" commission="1000" chance="30"> <!-- Aquamarine Lv. 9 - Sealed / Aquamarine Crystal Lv. 9 (Time-limited) - Sealed -->
+		<reward id="102836" count="1" type="ON_SUCCESS" /> <!-- Aquamarine Lv. 10 - Sealed -->
+		<reward id="102835" count="1" type="ON_FAILURE" /> <!-- Aquamarine Lv. 9 - Sealed -->
 	</item>
 </list>

@@ -4,5 +4,28 @@
 		<npc>-1</npc> <!-- Item Multisell -->
 	</npcs>
 	<!-- Other equipment -->
-	<!-- https://l2wiki.com/essence/items/72574.html -->
+	<item>
+		<ingredient id="72574" count="3" /> <!-- Coin of Authority - Sealed -->
+		<production id="91864" count="1" /> <!-- Dragon Belt Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="3" /> <!-- Coin of Authority - Sealed -->
+		<production id="92456" count="1" /> <!-- +6 Talisman of Eva Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="3" /> <!-- Coin of Authority - Sealed -->
+		<production id="92465" count="1" /> <!-- +6 Talisman of Speed Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="3" /> <!-- Coin of Authority - Sealed -->
+		<production id="97954" count="1" /> <!-- +6 Talisman of Authority Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="3" /> <!-- Coin of Authority - Sealed -->
+		<production id="96926" count="1" /> <!-- Package: +6 Circlet of Hero - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="3" /> <!-- Coin of Authority - Sealed -->
+		<production id="98183" count="1" /> <!-- Package: +7 Cloak of Protection - Sealed -->
+	</item>
 </list>

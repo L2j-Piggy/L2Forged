@@ -26,6 +26,7 @@ import org.l2jmobius.gameserver.entity.item.instance.Item;
 import org.l2jmobius.gameserver.mechanics.stats.Stat;
 import org.l2jmobius.gameserver.mechanics.variables.PlayerVariables;
 import org.l2jmobius.gameserver.network.SystemMessageId;
+import org.l2jmobius.gameserver.network.serverpackets.ExElixirResult;
 import org.l2jmobius.gameserver.network.serverpackets.SystemMessage;
 
 /**
@@ -34,6 +35,24 @@ import org.l2jmobius.gameserver.network.serverpackets.SystemMessage;
  */
 public class Elixir extends ItemSkills
 {
+	/**
+	 * Calculates the maximum number of Elixirs a player can activate at their current level.
+	 * @param player The player to check.
+	 * @return The maximum Elixir usage limit.
+	 */
+	public static int getMaxElixirs(Player player)
+	{
+		final int level = player.getLevel();
+		if (level < 76)
+		{
+			return 0;
+		}
+		
+		final int levelCap = 5 + (Math.min(Math.max(0, level - 85), 12) * 2);
+		final int effectBonus = (int) player.getStat().getValue(Stat.ELIXIR_USAGE_LIMIT, 0);
+		return levelCap + effectBonus;
+	}
+	
 	/**
 	 * Handles the logic when an entity tries to use an item.<br>
 	 * This method checks if the {@code playable} actor is a player.<br>
@@ -58,22 +77,26 @@ public class Elixir extends ItemSkills
 			return false;
 		}
 		
-		final int effectBonus = (int) player.getStat().getValue(Stat.ELIXIR_USAGE_LIMIT, 0);
-		final int elixirsAvailable = player.getVariables().getInt(PlayerVariables.ELIXIRS_AVAILABLE, 0);
-		if ((player.getLevel() < 76) || (elixirsAvailable >= (5 + effectBonus)))
+		final int elixirsUsed = player.getVariables().getInt(PlayerVariables.ELIXIRS_AVAILABLE, 0);
+		final int maxElixirs = getMaxElixirs(player);
+		if ((maxElixirs <= 0) || (elixirsUsed >= maxElixirs))
 		{
 			player.sendPacket(SystemMessageId.THE_ELIXIR_IS_UNAVAILABLE);
+			player.sendPacket(new ExElixirResult(false, elixirsUsed));
 			return false;
 		}
 		
 		if (super.onItemUse(player, item, forceUse))
 		{
-			player.getVariables().set(PlayerVariables.ELIXIRS_AVAILABLE, elixirsAvailable + 1);
-			player.sendPacket(new SystemMessage(SystemMessageId.DUE_TO_THE_ELIXIR_S_EFFECT_YOUR_STATS_S1).addInt(elixirsAvailable + 1));
-			player.broadcastUserInfo();
+			final int newCount = elixirsUsed + 1;
+			player.getVariables().set(PlayerVariables.ELIXIRS_AVAILABLE, newCount);
+			player.sendPacket(new SystemMessage(SystemMessageId.DUE_TO_THE_ELIXIR_S_EFFECT_YOUR_STATS_S1).addInt(newCount));
+			player.sendPacket(new ExElixirResult(true, newCount));
+			player.updateUserInfo();
 			return true;
 		}
 		
+		player.sendPacket(new ExElixirResult(false, elixirsUsed));
 		return false;
 	}
 }

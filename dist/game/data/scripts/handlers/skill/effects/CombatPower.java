@@ -20,7 +20,8 @@
  */
 package handlers.skill.effects;
 
-import java.util.concurrent.atomic.AtomicInteger;
+import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
 
 import org.l2jmobius.gameserver.entity.actor.Creature;
 import org.l2jmobius.gameserver.entity.actor.Player;
@@ -39,7 +40,7 @@ public class CombatPower extends AbstractEffect
 {
 	private final int _amount;
 	private final StatModifierType _mode;
-	private final AtomicInteger _appliedAmount = new AtomicInteger(0);
+	private final Map<Integer, Integer> _appliedAmounts = new ConcurrentHashMap<>();
 	
 	/**
 	 * Creates a new {@code CombatPower} effect.<br>
@@ -89,8 +90,12 @@ public class CombatPower extends AbstractEffect
 		
 		final Player player = effected.asPlayer();
 		final int apply = computeAmount(player);
-		_appliedAmount.set(apply);
-		player.getCombatPower().addSkillCombatPower(apply);
+		final Integer previous = _appliedAmounts.put(player.getObjectId(), apply);
+		final int delta = previous == null ? apply : apply - previous;
+		if (delta != 0)
+		{
+			player.getCombatPower().addSkillCombatPower(delta);
+		}
 	}
 	
 	/**
@@ -110,7 +115,10 @@ public class CombatPower extends AbstractEffect
 		}
 		
 		final Player player = effected.asPlayer();
-		final int remove = _appliedAmount.get();
-		player.getCombatPower().addSkillCombatPower(-remove);
+		final Integer remove = _appliedAmounts.remove(player.getObjectId());
+		if ((remove != null) && (remove != 0))
+		{
+			player.getCombatPower().addSkillCombatPower(-remove);
+		}
 	}
 }

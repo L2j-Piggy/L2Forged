@@ -32,7 +32,6 @@ import org.l2jmobius.gameserver.entity.item.instance.Item;
 import org.l2jmobius.gameserver.mechanics.options.Options;
 import org.l2jmobius.gameserver.network.SystemMessageId;
 import org.l2jmobius.gameserver.network.clientpackets.ClientPacket;
-import org.l2jmobius.gameserver.network.serverpackets.ConfirmDlg;
 import org.l2jmobius.gameserver.network.serverpackets.SystemMessage;
 import org.l2jmobius.gameserver.network.serverpackets.collection.ExCollectionComplete;
 import org.l2jmobius.gameserver.network.serverpackets.collection.ExCollectionRegister;
@@ -41,7 +40,7 @@ import org.l2jmobius.gameserver.network.serverpackets.collection.ExCollectionReg
  * Handles the client request to register a completed collection.<br>
  * This packet is sent when a player finishes all requirements for a specific collection.<br>
  * It triggers the server to validate the completion and send back the appropriate response.
- * @author Berezkin Nikolay, Mobius
+ * @author Berezkin Nikolay, L2jMobius
  */
 public class RequestCollectionRegister extends ClientPacket
 {
@@ -61,7 +60,7 @@ public class RequestCollectionRegister extends ClientPacket
 	protected void runImpl()
 	{
 		final Player player = getPlayer();
-		if (player == null)
+		if ((player == null) || player.isProcessingTransaction() || player.isInStoreMode() || player.hasItemRequest())
 		{
 			return;
 		}
@@ -80,56 +79,54 @@ public class RequestCollectionRegister extends ClientPacket
 			return;
 		}
 		
-		long count = 0;
+		ItemEnchantHolder matchedData = null;
 		for (ItemEnchantHolder data : collection.getItems())
 		{
-			if ((data.getIndex() == _index) && (data.getId() == item.getId()) && ((data.getEnchantLevel() == 0) || (data.getEnchantLevel() == item.getEnchantLevel())))
+			if ((data.getIndex() == _index) && (data.getId() == item.getId()) && (item.getEnchantLevel() >= data.getEnchantLevel()))
 			{
-				count = data.getCount();
+				matchedData = data;
 				break;
 			}
 		}
 		
-		if ((count == 0) || (item.getCount() < count) || item.isEquipped())
+		if ((matchedData == null) || (item.getCount() < matchedData.getCount()) || item.isEquipped())
 		{
-			player.sendMessage("Incorrect item count.");
+			player.sendPacket(SystemMessageId.THIS_ITEM_CANNOT_BE_ADDED_TO_YOUR_COLLECTION);
 			return;
 		}
 		
+		final long count = matchedData.getCount();
+		final int displayEnchantLevel = matchedData.getEnchantLevel();
 		final CollectionList collectionList = player.getCollectionList();
-		for (PlayerCollectionData coll : collectionList.getCollections())
+		if (collectionList.hasRegistered(_collectionId, _index))
 		{
-			// Every slot of a collection can be registered once.
-			if ((coll.getCollectionId() == _collectionId) && (coll.getIndex() == _index))
-			{
-				player.sendPacket(new ExCollectionRegister(false, _collectionId, _index, new ItemEnchantHolder(item.getId(), count, item.getEnchantLevel())));
-				player.sendPacket(SystemMessageId.THIS_ITEM_CANNOT_BE_ADDED_TO_YOUR_COLLECTION);
-				player.sendPacket(new ConfirmDlg("Collection already registered;"));
-				return;
-			}
+			player.sendPacket(new ExCollectionRegister(false, _collectionId, _index, new ItemEnchantHolder(item.getId(), count, displayEnchantLevel)));
+			player.sendPacket(SystemMessageId.THIS_ITEM_CANNOT_BE_ADDED_TO_YOUR_COLLECTION);
+			return;
 		}
 		
-		// Destroy item and wait for inventory updates to complete.
-		player.destroyItem(ItemProcessType.FEE, item, count, player, true);
-		
-		// Add to player's collection.
-		collectionList.add(new PlayerCollectionData(_collectionId, item.getId(), _index));
-		
-		int completeCount = 0;
-		for (PlayerCollectionData coll : collectionList.getCollections())
+		final boolean wasComplete = collectionList.isComplete(_collectionId);
+		if (!player.destroyItem(ItemProcessType.FEE, item, count, player, true))
 		{
-			if (coll.getCollectionId() == _collectionId)
-			{
-				completeCount++;
-			}
+			player.sendPacket(new ExCollectionRegister(false, _collectionId, _index, new ItemEnchantHolder(item.getId(), count, displayEnchantLevel)));
+			player.sendPacket(SystemMessageId.THIS_ITEM_CANNOT_BE_ADDED_TO_YOUR_COLLECTION);
+			return;
 		}
+		
+		final PlayerCollectionData entry = new PlayerCollectionData(_collectionId, item.getId(), _index);
+		collectionList.add(entry);
+		collectionList.storeEntry(entry);
+		
+		final boolean completedNow = !wasComplete && collectionList.isComplete(_collectionId);
+		final boolean recursiveReward = completedNow && !collection.getRewardItems().isEmpty() && !collectionList.hasClaimedReward(_collectionId);
 		
 		// Send collection registration response AFTER inventory updates.
-		player.sendPacket(new ExCollectionRegister(true, _collectionId, _index, new ItemEnchantHolder(item.getId(), count, item.getEnchantLevel())));
+		player.sendPacket(new ExCollectionRegister(true, _collectionId, _index, new ItemEnchantHolder(item.getId(), count, displayEnchantLevel), recursiveReward));
 		
-		if (completeCount == collection.getCompleteCount())
+		if (completedNow)
 		{
-			player.sendPacket(new ExCollectionComplete(_collectionId));
+			collectionList.onCompleted(collection);
+			player.sendPacket(new ExCollectionComplete(_collectionId, collectionList.getRemainingTimeSeconds(_collectionId)));
 			player.sendPacket(new SystemMessage(SystemMessageId.S1_COLLECTION_IS_COMPLETE).addString(collection.getName()));
 			
 			// Apply collection option if all requirements are met.

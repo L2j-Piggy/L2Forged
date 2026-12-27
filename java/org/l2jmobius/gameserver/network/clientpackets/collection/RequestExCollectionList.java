@@ -21,14 +21,13 @@
 package org.l2jmobius.gameserver.network.clientpackets.collection;
 
 import org.l2jmobius.gameserver.entity.actor.Player;
-import org.l2jmobius.gameserver.entity.actor.request.CollectionRequest;
 import org.l2jmobius.gameserver.network.clientpackets.ClientPacket;
 import org.l2jmobius.gameserver.network.serverpackets.collection.ExCollectionList;
 
 /**
  * This packet is sent by the client to request a list of exclusive collections.<br>
  * It allows the player to view their current collection data.
- * @author Berezkin Nikolay, Mobius
+ * @author Berezkin Nikolay, L2jMobius
  */
 public class RequestExCollectionList extends ClientPacket
 {
@@ -49,12 +48,6 @@ public class RequestExCollectionList extends ClientPacket
 			return;
 		}
 		
-		if (player.hasRequest(CollectionRequest.class))
-		{
-			return;
-		}
-		
-		player.addRequest(new CollectionRequest(player));
-		player.sendPacket(new ExCollectionList(_category));
+		player.sendPacket(new ExCollectionList(player, _category));
 	}
 }

@@ -20,14 +20,19 @@
  */
 package org.l2jmobius.gameserver.network.clientpackets.collection;
 
+import org.l2jmobius.gameserver.data.holders.CollectionDataHolder;
+import org.l2jmobius.gameserver.data.xml.CollectionData;
 import org.l2jmobius.gameserver.entity.actor.Player;
+import org.l2jmobius.gameserver.entity.actor.holders.player.CollectionList;
+import org.l2jmobius.gameserver.entity.item.enums.ItemProcessType;
+import org.l2jmobius.gameserver.entity.item.holders.ItemHolder;
 import org.l2jmobius.gameserver.network.clientpackets.ClientPacket;
 import org.l2jmobius.gameserver.network.serverpackets.collection.ExCollectionReceiveReward;
 
 /**
  * This packet is sent by the client to request receiving a reward from a collection.<br>
- * It triggers the server to process the reward logic and send back an {@code ExCollectionReceiveReward} packet.
- * @author Mobius
+ * It validates completion and reward eligibility, grants configured reward items, and notifies the client.
+ * @author L2jMobius
  */
 public class RequestCollectionReceiveReward extends ClientPacket
 {
@@ -46,6 +51,20 @@ public class RequestCollectionReceiveReward extends ClientPacket
 		if (player == null)
 		{
 			return;
+		}
+		
+		final CollectionDataHolder collection = CollectionData.getInstance().getCollection(_collectionId);
+		final CollectionList collectionList = player.getCollectionList();
+		if ((collection == null) || collection.getRewardItems().isEmpty() || !collectionList.isComplete(_collectionId) || collectionList.hasClaimedReward(_collectionId))
+		{
+			player.sendPacket(new ExCollectionReceiveReward(_collectionId, false));
+			return;
+		}
+		
+		collectionList.markRewardClaimed(_collectionId);
+		for (ItemHolder reward : collection.getRewardItems())
+		{
+			player.addItem(ItemProcessType.REWARD, reward.getId(), reward.getCount(), player, true);
 		}
 		
 		player.sendPacket(new ExCollectionReceiveReward(_collectionId, true));

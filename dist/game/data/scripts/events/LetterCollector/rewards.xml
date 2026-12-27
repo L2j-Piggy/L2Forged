@@ -28,7 +28,7 @@
 		<!-- sumChances - sum item chances cumulatively -->
 		<rewards sumChances="true">
 			<!-- item id; count; chance; enchantLevel; / id="-1" = no reward -->
-			<item id="104478" count="10" chance="100" /> <!-- Special H.O.T Word Reward Pack (Time-limited) Sealed -->
+			<item id="104478" count="1" chance="100" /> <!-- Special H.O.T Word Reward Pack (Time-limited) Sealed -->
 		</rewards>
 	</reward>
 	<reward id="1">

@@ -57,10 +57,41 @@
 		</mpConsume>
 		<reuseDelay>1000</reuseDelay>
 		<effects>
-			<effect name="PhysicalDamage">
-				<power>310</power>
+			<effect name="PhysicalDamage" fromLevel="1" toLevel="15">
+				<power>
+					<value level="1">310</value>
+					<value level="2">430</value>
+					<value level="3">550</value>
+					<value level="4">807</value>
+					<value level="5">954</value>
+					<value level="6">1267</value>
+					<value level="7">1583</value>
+					<value level="8">1791</value>
+					<value level="9">2006</value>
+					<value level="10">2356</value>
+					<value level="11">2947</value>
+					<value level="12">3470</value>
+					<value level="13">3846</value>
+					<value level="14">4113</value>
+					<value level="15">4688</value>
+				</power>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.9</pDefMod>
+			</effect>
+			<effect name="PhysicalDamage" fromLevel="16" toLevel="23">
+				<power>
+					<value level="16">5694</value>
+					<value level="17">6409</value>
+					<value level="18">7045</value>
+					<value level="19">7186</value>
+					<value level="20">7329</value>
+					<value level="21">7476</value>
+					<value level="22">7625</value>
+					<value level="23">7778</value>
+				</power>
+				<repeatCount>2</repeatCount>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
 			</effect>
 		</effects>
 	</skill>
@@ -121,10 +152,41 @@
 		</mpConsume>
 		<reuseDelay>1000</reuseDelay>
 		<effects>
-			<effect name="PhysicalDamage">
-				<power>310</power>
+			<effect name="PhysicalDamage" fromLevel="1" toLevel="15">
+				<power>
+					<value level="1">310</value>
+					<value level="2">430</value>
+					<value level="3">550</value>
+					<value level="4">807</value>
+					<value level="5">954</value>
+					<value level="6">1267</value>
+					<value level="7">1583</value>
+					<value level="8">1791</value>
+					<value level="9">2006</value>
+					<value level="10">2356</value>
+					<value level="11">2947</value>
+					<value level="12">3470</value>
+					<value level="13">3846</value>
+					<value level="14">4113</value>
+					<value level="15">4688</value>
+				</power>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.9</pDefMod>
+			</effect>
+			<effect name="PhysicalDamage" fromLevel="16" toLevel="23">
+				<power>
+					<value level="16">5694</value>
+					<value level="17">6409</value>
+					<value level="18">7045</value>
+					<value level="19">7186</value>
+					<value level="20">7329</value>
+					<value level="21">7476</value>
+					<value level="22">7625</value>
+					<value level="23">7778</value>
+				</power>
+				<repeatCount>2</repeatCount>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
 			</effect>
 		</effects>
 	</skill>
@@ -185,10 +247,41 @@
 		</mpConsume>
 		<reuseDelay>1000</reuseDelay>
 		<effects>
-			<effect name="PhysicalDamage">
-				<power>1010</power>
+			<effect name="PhysicalDamage" fromLevel="1" toLevel="15">
+				<power>
+					<value level="1">1010</value>
+					<value level="2">1130</value>
+					<value level="3">1250</value>
+					<value level="4">1507</value>
+					<value level="5">1654</value>
+					<value level="6">1967</value>
+					<value level="7">2283</value>
+					<value level="8">2491</value>
+					<value level="9">2706</value>
+					<value level="10">3056</value>
+					<value level="11">3647</value>
+					<value level="12">4170</value>
+					<value level="13">4546</value>
+					<value level="14">4813</value>
+					<value level="15">5388</value>
+				</power>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.9</pDefMod>
+			</effect>
+			<effect name="PhysicalDamage" fromLevel="16" toLevel="23">
+				<power>
+					<value level="16">6394</value>
+					<value level="17">7109</value>
+					<value level="18">7745</value>
+					<value level="19">7886</value>
+					<value level="20">8029</value>
+					<value level="21">8176</value>
+					<value level="22">8325</value>
+					<value level="23">8478</value>
+				</power>
+				<repeatCount>2</repeatCount>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
 			</effect>
 		</effects>
 	</skill>
@@ -302,12 +395,91 @@
 			<value level="19">74</value>
 			<value level="20">77</value>
 		</mpConsume>
-		<reuseDelay>7000</reuseDelay>
+		<reuseDelay>
+			<value fromLevel="1" toLevel="20">7000</value>
+			<value fromLevel="13" toLevel="20" fromSubLevel="1003" toSubLevel="1003">5000</value>
+		</reuseDelay>
 		<effects>
-			<effect name="PhysicalDamage">
-				<power>1184</power>
+			<effect name="PhysicalDamage" fromLevel="1" toLevel="12">
+				<power>
+					<value level="1">1184</value>
+					<value level="2">2076</value>
+					<value level="3">2999</value>
+					<value level="4">3949</value>
+					<value level="5">4432</value>
+					<value level="6">5692</value>
+					<value level="7">6078</value>
+					<value level="8">6466</value>
+					<value level="9">6858</value>
+					<value level="10">7063</value>
+					<value level="11">7274</value>
+					<value level="12">7492</value>
+				</power>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.9</pDefMod>
+				<criticalChance>15</criticalChance>
+			</effect>
+			<effect name="PhysicalDamage" fromLevel="13" toLevel="20" fromSubLevel="0" toSubLevel="0">
+				<power>
+					<value level="13">8017</value>
+					<value level="14">8338</value>
+					<value level="15">8588</value>
+					<value level="16">8759</value>
+					<value level="17">8935</value>
+					<value level="18">9113</value>
+					<value level="19">9296</value>
+					<value level="20">9481</value>
+				</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+				<criticalChance>15</criticalChance>
+			</effect>
+			<effect name="PhysicalDamage" fromLevel="13" toLevel="20" fromSubLevel="1001" toSubLevel="1001">
+				<power>
+					<value fromLevel="13" toLevel="13" fromSubLevel="1001" toSubLevel="1001">9017</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1001" toSubLevel="1001">9338</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1001" toSubLevel="1001">9588</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="1001" toSubLevel="1001">9759</value>
+					<value fromLevel="17" toLevel="17" fromSubLevel="1001" toSubLevel="1001">9935</value>
+					<value fromLevel="18" toLevel="18" fromSubLevel="1001" toSubLevel="1001">10113</value>
+					<value fromLevel="19" toLevel="19" fromSubLevel="1001" toSubLevel="1001">10296</value>
+					<value fromLevel="20" toLevel="20" fromSubLevel="1001" toSubLevel="1001">10481</value>
+				</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+				<criticalChance>15</criticalChance>
+			</effect>
+			<effect name="PhysicalDamage" fromLevel="13" toLevel="20" fromSubLevel="1002" toSubLevel="1002">
+				<power>
+					<value fromLevel="13" toLevel="13" fromSubLevel="1002" toSubLevel="1002">10517</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1002" toSubLevel="1002">10838</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1002" toSubLevel="1002">11088</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="1002" toSubLevel="1002">11259</value>
+					<value fromLevel="17" toLevel="17" fromSubLevel="1002" toSubLevel="1002">11435</value>
+					<value fromLevel="18" toLevel="18" fromSubLevel="1002" toSubLevel="1002">11613</value>
+					<value fromLevel="19" toLevel="19" fromSubLevel="1002" toSubLevel="1002">11796</value>
+					<value fromLevel="20" toLevel="20" fromSubLevel="1002" toSubLevel="1002">11981</value>
+				</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+				<criticalChance>15</criticalChance>
+				<repeatCount>2</repeatCount>
+			</effect>
+			<effect name="PhysicalDamage" fromLevel="13" toLevel="20" fromSubLevel="1003" toSubLevel="1003">
+				<power>
+					<value fromLevel="13" toLevel="13" fromSubLevel="1003" toSubLevel="1003">10517</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1003" toSubLevel="1003">10838</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1003" toSubLevel="1003">11088</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="1003" toSubLevel="1003">11259</value>
+					<value fromLevel="17" toLevel="17" fromSubLevel="1003" toSubLevel="1003">11435</value>
+					<value fromLevel="18" toLevel="18" fromSubLevel="1003" toSubLevel="1003">11613</value>
+					<value fromLevel="19" toLevel="19" fromSubLevel="1003" toSubLevel="1003">11796</value>
+					<value fromLevel="20" toLevel="20" fromSubLevel="1003" toSubLevel="1003">11981</value>
+				</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.8</pDefMod>
+				<criticalChance>15</criticalChance>
+				<repeatCount>2</repeatCount>
 			</effect>
 		</effects>
 	</skill>
@@ -384,12 +556,91 @@
 			<value level="19">74</value>
 			<value level="20">77</value>
 		</mpConsume>
-		<reuseDelay>7000</reuseDelay>
+		<reuseDelay>
+			<value fromLevel="1" toLevel="20">7000</value>
+			<value fromLevel="13" toLevel="20" fromSubLevel="1003" toSubLevel="1003">5000</value>
+		</reuseDelay>
 		<effects>
-			<effect name="PhysicalDamage">
-				<power>1884</power>
+			<effect name="PhysicalDamage" fromLevel="1" toLevel="12">
+				<power>
+					<value level="1">1884</value>
+					<value level="2">2776</value>
+					<value level="3">3699</value>
+					<value level="4">4649</value>
+					<value level="5">5132</value>
+					<value level="6">6392</value>
+					<value level="7">6778</value>
+					<value level="8">7166</value>
+					<value level="9">7558</value>
+					<value level="10">7763</value>
+					<value level="11">7974</value>
+					<value level="12">8192</value>
+				</power>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.9</pDefMod>
+				<criticalChance>15</criticalChance>
+			</effect>
+			<effect name="PhysicalDamage" fromLevel="13" toLevel="20" fromSubLevel="0" toSubLevel="0">
+				<power>
+					<value level="13">8717</value>
+					<value level="14">9038</value>
+					<value level="15">9288</value>
+					<value level="16">9459</value>
+					<value level="17">9635</value>
+					<value level="18">9813</value>
+					<value level="19">9996</value>
+					<value level="20">10181</value>
+				</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+				<criticalChance>15</criticalChance>
+			</effect>
+			<effect name="PhysicalDamage" fromLevel="13" toLevel="20" fromSubLevel="1001" toSubLevel="1001">
+				<power>
+					<value fromLevel="13" toLevel="13" fromSubLevel="1001" toSubLevel="1001">9717</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1001" toSubLevel="1001">10038</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1001" toSubLevel="1001">10288</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="1001" toSubLevel="1001">10459</value>
+					<value fromLevel="17" toLevel="17" fromSubLevel="1001" toSubLevel="1001">10635</value>
+					<value fromLevel="18" toLevel="18" fromSubLevel="1001" toSubLevel="1001">10813</value>
+					<value fromLevel="19" toLevel="19" fromSubLevel="1001" toSubLevel="1001">10996</value>
+					<value fromLevel="20" toLevel="20" fromSubLevel="1001" toSubLevel="1001">11181</value>
+				</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+				<criticalChance>15</criticalChance>
+			</effect>
+			<effect name="PhysicalDamage" fromLevel="13" toLevel="20" fromSubLevel="1002" toSubLevel="1002">
+				<power>
+					<value fromLevel="13" toLevel="13" fromSubLevel="1002" toSubLevel="1002">11217</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1002" toSubLevel="1002">11538</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1002" toSubLevel="1002">11788</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="1002" toSubLevel="1002">11959</value>
+					<value fromLevel="17" toLevel="17" fromSubLevel="1002" toSubLevel="1002">12135</value>
+					<value fromLevel="18" toLevel="18" fromSubLevel="1002" toSubLevel="1002">12313</value>
+					<value fromLevel="19" toLevel="19" fromSubLevel="1002" toSubLevel="1002">12496</value>
+					<value fromLevel="20" toLevel="20" fromSubLevel="1002" toSubLevel="1002">12681</value>
+				</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+				<criticalChance>15</criticalChance>
+				<repeatCount>2</repeatCount>
+			</effect>
+			<effect name="PhysicalDamage" fromLevel="13" toLevel="20" fromSubLevel="1003" toSubLevel="1003">
+				<power>
+					<value fromLevel="13" toLevel="13" fromSubLevel="1003" toSubLevel="1003">11217</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1003" toSubLevel="1003">11538</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1003" toSubLevel="1003">11788</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="1003" toSubLevel="1003">11959</value>
+					<value fromLevel="17" toLevel="17" fromSubLevel="1003" toSubLevel="1003">12135</value>
+					<value fromLevel="18" toLevel="18" fromSubLevel="1003" toSubLevel="1003">12313</value>
+					<value fromLevel="19" toLevel="19" fromSubLevel="1003" toSubLevel="1003">12496</value>
+					<value fromLevel="20" toLevel="20" fromSubLevel="1003" toSubLevel="1003">12681</value>
+				</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.8</pDefMod>
+				<criticalChance>15</criticalChance>
+				<repeatCount>2</repeatCount>
 			</effect>
 		</effects>
 	</skill>
@@ -622,44 +873,88 @@
 		</effects>
 	</skill>
 	<skill id="89918" toLevel="2" name="Light Master">
-		<!-- Level 1: Absorbs <font color="F7F965">Light Soul</font>. - With a certain chance, triggers on a basic attack. - With a certain chance, triggers when using attack skills. - With a certain chance, triggers when acquiring XP. When 100 <font color="F7F965">Light Souls</font> are absorbed, triggers <font color="F7F965">Shining Transformation</font>. <font color="F7F965">Shining Transformation</font>. Duration: 30 sec. <Base effect>. P. Atk. +300. Atk. Spd. +80. P. Def. +5%. M. Def. +5%. Speed +15. <Special effect>. When using <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>, makes an <font color="FFBB00">additional attack</font> with a 50% chance. -->
-		<!-- Level 2: Absorbs <font color="F7F965">Light Soul</font>. - With a certain chance, triggers on a basic attack. - With a certain chance, triggers when using attack skills. - With a certain chance, triggers when acquiring XP. When 100 <font color="F7F965">Light Souls</font> are absorbed, triggers <font color="F7F965">Shining Transformation</font>. <font color="F7F965">Shining Transformation</font>. Duration: 30 sec. Max HP +10%. (Momentarily recovers bonus HP.). P. Atk. +800. Atk. Spd. +200. P. Def. +10%. M. Def. +10%. Speed +20. Skill Critical Damage +200. Received Skill Critical Rate -3%. Received Skill Critical Damage -3%. Recovers 40 HP per 0.67 sec. Recovers 2 MP per 0.67 sec. <Special effect>. When using <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>, triggers an <font color="FFBB00">additional attack</font> with a 50% chance. The following skills are enhanced to their <font color="FF8800">Ultimate</font> versions:. <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>. - Bonus damage to barriers +30% -->
+		<!-- Level 1: Absorbs Light Soul on basic attacks, attack skills, and acquiring XP. When 100 Light Souls are absorbed, triggers Shining Transformation. -->
+		<!-- Level 2: Absorbs Light Soul on basic attacks, attack skills, and acquiring XP. When 100 Light Souls are absorbed, triggers Shining Transformation (enhances Soul Smash / Soul Impulse). -->
 		<icon>icon.skill_jinkama_white1</icon>
 		<operateType>P</operateType>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>
+			<value level="1">20</value>
+			<value level="2">40</value>
+		</magicLevel>
 		<effects>
+			<effect name="SoulEating">
+				<maxSouls>100</maxSouls>
+				<expNeeded>
+					<value level="1">294</value>
+					<value level="2">2160</value>
+				</expNeeded>
+				<chance>
+					<value level="1">30</value>
+					<value level="2">50</value>
+				</chance>
+				<type>LIGHT</type>
+			</effect>
 			<effect name="TriggerSkillByDamageDealt">
+				<skillId>45180</skillId> <!-- Activate Light Soul Absorption -->
+				<skillLevel>1</skillLevel>
+				<allowWeapons>ALL</allowWeapons>
 				<attackerType>Creature</attackerType>
-				<minDamage>1</minDamage>
-				<chance>20</chance>
-				<targetType>SELF</targetType>
 				<allowNormalAttack>true</allowNormalAttack>
 				<allowSkillAttack>true</allowSkillAttack>
-				<skillId>89920</skillId> <!-- Shining Transformation -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-				</skillLevel>
+				<targetType>SELF</targetType>
+				<minDamage>1</minDamage>
+				<chance>7</chance>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="89919" toLevel="2" name="Shadow Master">
-		<!-- Level 1: Absorbs <font color="F657C4">Shadow Soul</font>. - With a certain chance, triggers on a basic attack. - With a certain chance, triggers when using attack skills. - With a certain chance, triggers when hit. - With a certain chance, triggers on evasion. When 100 <font color="F657C4">Shadow Souls</font> are absorbed, triggers <font color="F657C4">Shadow Transformation</font>. <font color="F657C4">Shadow Transformation</font>. Duration: 60 sec. <Base effect>. P. Atk. +300. Atk. Spd. +80. Speed +15. Skill Power +1%. Ancient sword damage bonus +2%. <Special effect>. When using <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>, triggers an <font color="FFBB00">additional attack</font> with a 50% chance. -->
-		<!-- Level 2: Absorbs <font color="F657C4">Shadow Soul</font>. - With a certain chance, triggers on a basic attack. - With a certain chance, triggers when using attack skills. - With a certain chance, triggers when hit. - With a certain chance, triggers on evasion. When 100 <font color="F657C4">Shadow Souls</font> are absorbed, triggers <font color="F657C4">Shadow Transformation</font>. <font color="F657C4">Shadow Transformation</font>. Duration: 60 sec. Max HP +10%. (Momentarily recovers bonus HP.). P. Atk. +800. Atk. Spd. +200. Speed +20. Skill Critical Damage +200. Skill Power +3%. Ancient sword damage bonus +5%. <Special effect>. When using <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>, triggers an <font color="FFBB00">additional attack</font> with a 50% chance. The following skills are enhanced to their <font color="FF8800">Ultimate</font> versions:. <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>. - Bonus damage to barriers +30% -->
+		<!-- Level 1: Absorbs Shadow Soul on basic attacks, attack skills, when hit, and on evasion. When 100 Shadow Souls are absorbed, triggers Shadow Transformation. -->
+		<!-- Level 2: Absorbs Shadow Soul on basic attacks, attack skills, when hit, and on evasion. When 100 Shadow Souls are absorbed, triggers Shadow Transformation (enhances Soul Smash / Soul Impulse). -->
 		<icon>icon.skill_jinkama_black1</icon>
 		<operateType>P</operateType>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>
+			<value level="1">20</value>
+			<value level="2">40</value>
+		</magicLevel>
 		<effects>
+			<effect name="SoulEating">
+				<maxSouls>100</maxSouls>
+				<expNeeded>
+					<value level="1">294</value>
+					<value level="2">2160</value>
+				</expNeeded>
+				<chance>
+					<value level="1">20</value>
+					<value level="2">30</value>
+				</chance>
+				<type>SHADOW</type>
+			</effect>
 			<effect name="TriggerSkillByDamageDealt">
+				<skillId>45181</skillId> <!-- Activate Shadow Soul Absorption -->
+				<skillLevel>1</skillLevel>
+				<allowWeapons>ALL</allowWeapons>
 				<attackerType>Creature</attackerType>
-				<minDamage>1</minDamage>
-				<chance>20</chance>
-				<targetType>SELF</targetType>
 				<allowNormalAttack>true</allowNormalAttack>
 				<allowSkillAttack>true</allowSkillAttack>
-				<skillId>89921</skillId> <!-- Shadow Transformation -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-				</skillLevel>
+				<targetType>SELF</targetType>
+				<minDamage>1</minDamage>
+				<chance>7</chance>
+			</effect>
+			<effect name="TriggerSkillByDamageReceived">
+				<skillId>45181</skillId> <!-- Activate Shadow Soul Absorption -->
+				<skillLevel>1</skillLevel>
+				<attackerType>Creature</attackerType>
+				<targetType>SELF</targetType>
+				<minDamage>1</minDamage>
+				<chance>7</chance>
+			</effect>
+			<effect name="TriggerSkillByAvoid">
+				<skillId>45181</skillId> <!-- Activate Shadow Soul Absorption -->
+				<skillLevel>1</skillLevel>
+				<targetType>SELF</targetType>
+				<chance>7</chance>
 			</effect>
 		</effects>
 	</skill>
@@ -744,6 +1039,14 @@
 				<power>2</power>
 				<ticks>1</ticks>
 			</effect>
+			<effect name="ReplaceSkillBySkill" fromLevel="2" toLevel="2">
+				<existingSkillId>477</existingSkillId> <!-- Soul Smash -->
+				<replacementSkillId>89900</replacementSkillId> <!-- Ultimate Soul Smash -->
+			</effect>
+			<effect name="ReplaceSkillBySkill" fromLevel="2" toLevel="2">
+				<existingSkillId>45155</existingSkillId> <!-- Soul Impulse -->
+				<replacementSkillId>89905</replacementSkillId> <!-- Ultimate Soul Impulse -->
+			</effect>
 		</effects>
 	</skill>
 	<skill id="89921" toLevel="2" name="Shadow Transformation">
@@ -808,6 +1111,14 @@
 					<value level="1">2</value>
 					<value level="2">5</value>
 				</ANCIENTSWORD>
+			</effect>
+			<effect name="ReplaceSkillBySkill" fromLevel="2" toLevel="2">
+				<existingSkillId>477</existingSkillId> <!-- Soul Smash -->
+				<replacementSkillId>89901</replacementSkillId> <!-- Ultimate Soul Smash -->
+			</effect>
+			<effect name="ReplaceSkillBySkill" fromLevel="2" toLevel="2">
+				<existingSkillId>45155</existingSkillId> <!-- Soul Impulse -->
+				<replacementSkillId>45156</replacementSkillId> <!-- Ultimate Soul Impulse -->
 			</effect>
 		</effects>
 	</skill>
@@ -880,11 +1191,11 @@
 				<mode>PER</mode>
 			</effect>
 			<effect name="DefencePhysicalSkillCriticalDamage">
-				<amount>100</amount>
+				<amount>-100</amount>
 				<mode>DIFF</mode>
 			</effect>
 			<effect name="DefenceMagicCriticalDamage">
-				<amount>100</amount>
+				<amount>-100</amount>
 				<mode>DIFF</mode>
 			</effect>
 			<effect name="Speed">
@@ -1035,10 +1346,41 @@
 		</mpConsume>
 		<reuseDelay>1000</reuseDelay>
 		<effects>
-			<effect name="PhysicalDamage">
-				<power>1010</power>
+			<effect name="PhysicalDamage" fromLevel="1" toLevel="15">
+				<power>
+					<value level="1">1010</value>
+					<value level="2">1130</value>
+					<value level="3">1250</value>
+					<value level="4">1507</value>
+					<value level="5">1654</value>
+					<value level="6">1967</value>
+					<value level="7">2283</value>
+					<value level="8">2491</value>
+					<value level="9">2706</value>
+					<value level="10">3056</value>
+					<value level="11">3647</value>
+					<value level="12">4170</value>
+					<value level="13">4546</value>
+					<value level="14">4813</value>
+					<value level="15">5388</value>
+				</power>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.9</pDefMod>
+			</effect>
+			<effect name="PhysicalDamage" fromLevel="16" toLevel="23">
+				<power>
+					<value level="16">6394</value>
+					<value level="17">7109</value>
+					<value level="18">7745</value>
+					<value level="19">7886</value>
+					<value level="20">8029</value>
+					<value level="21">8176</value>
+					<value level="22">8325</value>
+					<value level="23">8478</value>
+				</power>
+				<repeatCount>2</repeatCount>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
 			</effect>
 		</effects>
 	</skill>
@@ -1115,12 +1457,91 @@
 			<value level="19">74</value>
 			<value level="20">77</value>
 		</mpConsume>
-		<reuseDelay>7000</reuseDelay>
+		<reuseDelay>
+			<value fromLevel="1" toLevel="20">7000</value>
+			<value fromLevel="13" toLevel="20" fromSubLevel="1003" toSubLevel="1003">5000</value>
+		</reuseDelay>
 		<effects>
-			<effect name="PhysicalDamage">
-				<power>1884</power>
+			<effect name="PhysicalDamage" fromLevel="1" toLevel="12">
+				<power>
+					<value level="1">1884</value>
+					<value level="2">2776</value>
+					<value level="3">3699</value>
+					<value level="4">4649</value>
+					<value level="5">5132</value>
+					<value level="6">6392</value>
+					<value level="7">6778</value>
+					<value level="8">7166</value>
+					<value level="9">7558</value>
+					<value level="10">7763</value>
+					<value level="11">7974</value>
+					<value level="12">8192</value>
+				</power>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.9</pDefMod>
+				<criticalChance>15</criticalChance>
+			</effect>
+			<effect name="PhysicalDamage" fromLevel="13" toLevel="20" fromSubLevel="0" toSubLevel="0">
+				<power>
+					<value level="13">8717</value>
+					<value level="14">9038</value>
+					<value level="15">9288</value>
+					<value level="16">9459</value>
+					<value level="17">9635</value>
+					<value level="18">9813</value>
+					<value level="19">9996</value>
+					<value level="20">10181</value>
+				</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+				<criticalChance>15</criticalChance>
+			</effect>
+			<effect name="PhysicalDamage" fromLevel="13" toLevel="20" fromSubLevel="1001" toSubLevel="1001">
+				<power>
+					<value fromLevel="13" toLevel="13" fromSubLevel="1001" toSubLevel="1001">9717</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1001" toSubLevel="1001">10038</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1001" toSubLevel="1001">10288</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="1001" toSubLevel="1001">10459</value>
+					<value fromLevel="17" toLevel="17" fromSubLevel="1001" toSubLevel="1001">10635</value>
+					<value fromLevel="18" toLevel="18" fromSubLevel="1001" toSubLevel="1001">10813</value>
+					<value fromLevel="19" toLevel="19" fromSubLevel="1001" toSubLevel="1001">10996</value>
+					<value fromLevel="20" toLevel="20" fromSubLevel="1001" toSubLevel="1001">11181</value>
+				</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+				<criticalChance>15</criticalChance>
+			</effect>
+			<effect name="PhysicalDamage" fromLevel="13" toLevel="20" fromSubLevel="1002" toSubLevel="1002">
+				<power>
+					<value fromLevel="13" toLevel="13" fromSubLevel="1002" toSubLevel="1002">11217</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1002" toSubLevel="1002">11538</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1002" toSubLevel="1002">11788</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="1002" toSubLevel="1002">11959</value>
+					<value fromLevel="17" toLevel="17" fromSubLevel="1002" toSubLevel="1002">12135</value>
+					<value fromLevel="18" toLevel="18" fromSubLevel="1002" toSubLevel="1002">12313</value>
+					<value fromLevel="19" toLevel="19" fromSubLevel="1002" toSubLevel="1002">12496</value>
+					<value fromLevel="20" toLevel="20" fromSubLevel="1002" toSubLevel="1002">12681</value>
+				</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+				<criticalChance>15</criticalChance>
+				<repeatCount>2</repeatCount>
+			</effect>
+			<effect name="PhysicalDamage" fromLevel="13" toLevel="20" fromSubLevel="1003" toSubLevel="1003">
+				<power>
+					<value fromLevel="13" toLevel="13" fromSubLevel="1003" toSubLevel="1003">11217</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1003" toSubLevel="1003">11538</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1003" toSubLevel="1003">11788</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="1003" toSubLevel="1003">11959</value>
+					<value fromLevel="17" toLevel="17" fromSubLevel="1003" toSubLevel="1003">12135</value>
+					<value fromLevel="18" toLevel="18" fromSubLevel="1003" toSubLevel="1003">12313</value>
+					<value fromLevel="19" toLevel="19" fromSubLevel="1003" toSubLevel="1003">12496</value>
+					<value fromLevel="20" toLevel="20" fromSubLevel="1003" toSubLevel="1003">12681</value>
+				</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.8</pDefMod>
+				<criticalChance>15</criticalChance>
+				<repeatCount>2</repeatCount>
 			</effect>
 		</effects>
 	</skill>
@@ -1208,11 +1629,11 @@
 				<mode>PER</mode>
 			</effect>
 			<effect name="DefencePhysicalSkillCriticalDamage">
-				<amount>100</amount>
+				<amount>-100</amount>
 				<mode>DIFF</mode>
 			</effect>
 			<effect name="DefenceMagicCriticalDamage">
-				<amount>100</amount>
+				<amount>-100</amount>
 				<mode>DIFF</mode>
 			</effect>
 			<effect name="Speed">

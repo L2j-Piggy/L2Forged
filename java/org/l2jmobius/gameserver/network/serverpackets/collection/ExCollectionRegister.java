@@ -37,6 +37,7 @@ public class ExCollectionRegister extends ServerPacket
 	private final int _collectionId;
 	private final int _index;
 	private final ItemEnchantHolder _collectionInfo;
+	private final boolean _recursiveReward;
 	
 	/**
 	 * Creates a new {@code ExCollectionRegister} packet.<br>
@@ -48,10 +49,25 @@ public class ExCollectionRegister extends ServerPacket
 	 */
 	public ExCollectionRegister(boolean success, int collectionId, int index, ItemEnchantHolder collectionInfo)
 	{
+		this(success, collectionId, index, collectionInfo, false);
+	}
+	
+	/**
+	 * Creates a new {@code ExCollectionRegister} packet.<br>
+	 * This constructor initializes the success status, collection details, and recursive reward state.
+	 * @param success The result of the registration attempt.
+	 * @param collectionId The unique identifier for the collection.
+	 * @param index The position or index within the collection.
+	 * @param collectionInfo The data holder containing item enchantment information.
+	 * @param recursiveReward Whether a completion reward is available to claim.
+	 */
+	public ExCollectionRegister(boolean success, int collectionId, int index, ItemEnchantHolder collectionInfo, boolean recursiveReward)
+	{
 		_success = success ? 1 : 0;
 		_collectionId = collectionId;
 		_index = index;
 		_collectionInfo = collectionInfo;
+		_recursiveReward = recursiveReward;
 	}
 	
 	@Override
@@ -60,11 +76,11 @@ public class ExCollectionRegister extends ServerPacket
 		ServerPackets.EX_COLLECTION_REGISTER.writeId(this, buffer);
 		buffer.writeShort(_collectionId);
 		buffer.writeByte(_success); // success
-		buffer.writeByte(0); // recursive reward
-		buffer.writeShort(249); // 256 - size so far
+		buffer.writeByte(_recursiveReward ? 1 : 0); // recursive reward
+		buffer.writeShort(14); // 2 (size short) + 12 (CollectionItemInfo size)
 		buffer.writeByte(_index); // slot index
 		buffer.writeInt(_collectionInfo.getId()); // item classId
-		buffer.writeShort(_collectionInfo.getEnchantLevel()); // enchant level
+		buffer.writeByte(_collectionInfo.getEnchantLevel()); // enchant level (DecodeChar)
 		buffer.writeByte(0); // is blessed
 		buffer.writeByte(0); // blessed conditions
 		buffer.writeInt((int) _collectionInfo.getCount()); // amount

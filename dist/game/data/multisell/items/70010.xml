@@ -4,5 +4,52 @@
 		<npc>-1</npc> <!-- Item Multisell -->
 	</npcs>
 	<!-- Weapons -->
-	<!-- https://l2wiki.com/essence/items/72574.html -->
+	<item>
+		<ingredient id="72574" count="10" /> <!-- Coin of Authority - Sealed -->
+		<production id="97810" count="1" /> <!-- Package: +7 Zaken's Blood Sword - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="10" /> <!-- Coin of Authority - Sealed -->
+		<production id="97811" count="1" /> <!-- Package: +7 Core's Plasmic Bow - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="10" /> <!-- Coin of Authority - Sealed -->
+		<production id="97812" count="1" /> <!-- Package: +7 Queen Ant's Stone Breaker - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="10" /> <!-- Coin of Authority - Sealed -->
+		<production id="97813" count="1" /> <!-- Package: +7 Orfen's Venom Sword - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="10" /> <!-- Coin of Authority - Sealed -->
+		<production id="97814" count="1" /> <!-- Package: +7 Baium's Thunder Breaker - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="10" /> <!-- Coin of Authority - Sealed -->
+		<production id="97815" count="1" /> <!-- Package: +7 Anakim's Divine Pistols - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="10" /> <!-- Coin of Authority - Sealed -->
+		<production id="97816" count="1" /> <!-- Package: +7 Beleth' Soul Eater - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="10" /> <!-- Coin of Authority - Sealed -->
+		<production id="97817" count="1" /> <!-- Package: +7 Gorde's Flame Spear - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="10" /> <!-- Coin of Authority - Sealed -->
+		<production id="97818" count="1" /> <!-- Package: +7 Ice Crystal Breastplate - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="10" /> <!-- Coin of Authority - Sealed -->
+		<production id="97819" count="1" /> <!-- Package: +7 Ice Crystal Gaiters - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="10" /> <!-- Coin of Authority - Sealed -->
+		<production id="97820" count="1" /> <!-- Package: +7 Leather Armor of Lightning - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="10" /> <!-- Coin of Authority - Sealed -->
+		<production id="97821" count="1" /> <!-- Package: +7 Leather Leggings of Lightning - Sealed -->
+	</item>
 </list>

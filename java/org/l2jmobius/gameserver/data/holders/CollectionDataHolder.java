@@ -20,9 +20,11 @@
  */
 package org.l2jmobius.gameserver.data.holders;
 
+import java.util.Collections;
 import java.util.List;
 
 import org.l2jmobius.gameserver.entity.item.holders.ItemEnchantHolder;
+import org.l2jmobius.gameserver.entity.item.holders.ItemHolder;
 
 /**
  * This class acts as a data container for collection-related information.<br>
@@ -37,6 +39,8 @@ public class CollectionDataHolder
 	private final int _category;
 	private final int _completeCount;
 	private final List<ItemEnchantHolder> _items;
+	private final int _period;
+	private final List<ItemHolder> _rewardItems;
 	
 	/**
 	 * Creates a new instance of {@code CollectionDataHolder}.<br>
@@ -50,12 +54,30 @@ public class CollectionDataHolder
 	 */
 	public CollectionDataHolder(int collectionId, String name, int optionId, int category, int completeCount, List<ItemEnchantHolder> items)
 	{
+		this(collectionId, name, optionId, category, completeCount, items, 0, Collections.emptyList());
+	}
+	
+	/**
+	 * Creates a new instance of {@code CollectionDataHolder} with optional duration and completion rewards.
+	 * @param collectionId The unique identifier for the collection.
+	 * @param name The display name of the collection.
+	 * @param optionId The specific option ID associated with this entry.
+	 * @param category The category group the collection belongs to.
+	 * @param completeCount The number of items required to complete the collection.
+	 * @param items A list of {@code ItemEnchantHolder} objects belonging to this collection.
+	 * @param period The duration in seconds after completion before resetting ({@code 0} for permanent).
+	 * @param rewardItems A list of {@code ItemHolder} rewards granted upon completion.
+	 */
+	public CollectionDataHolder(int collectionId, String name, int optionId, int category, int completeCount, List<ItemEnchantHolder> items, int period, List<ItemHolder> rewardItems)
+	{
 		_collectionId = collectionId;
 		_name = name;
 		_optionId = optionId;
 		_category = category;
 		_completeCount = completeCount;
 		_items = items;
+		_period = period;
+		_rewardItems = rewardItems != null ? rewardItems : Collections.emptyList();
 	}
 	
 	/**
@@ -116,5 +138,21 @@ public class CollectionDataHolder
 	public List<ItemEnchantHolder> getItems()
 	{
 		return _items;
+	}
+	
+	/**
+	 * @return The active duration in seconds for time-limited collections, or {@code 0} if permanent.
+	 */
+	public int getPeriod()
+	{
+		return _period;
+	}
+	
+	/**
+	 * @return The list of completion reward items for this collection.
+	 */
+	public List<ItemHolder> getRewardItems()
+	{
+		return _rewardItems;
 	}
 }

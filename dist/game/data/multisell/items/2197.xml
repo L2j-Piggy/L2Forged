@@ -4,4 +4,20 @@
 		<npc>-1</npc> <!-- Item Multisell -->
 	</npcs>
 	<!-- Enchant Scrolls -->
+	<item>
+		<ingredient id="106038" count="1" /> <!-- Enchant Scroll Coupon (Time-limited) -->
+		<production id="93268" count="1" /> <!-- Improved Scroll: Enchant A-grade Weapon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106038" count="1" /> <!-- Enchant Scroll Coupon (Time-limited) -->
+		<production id="93269" count="1" /> <!-- Improved Scroll: Enchant A-grade Armor - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106038" count="2" /> <!-- Enchant Scroll Coupon (Time-limited) -->
+		<production id="94384" count="1" /> <!-- Scroll: Enchant Rare Accessories - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106038" count="5" /> <!-- Enchant Scroll Coupon (Time-limited) -->
+		<production id="97449" count="1" /> <!-- Scroll: Enchant Talisman of Baium - Sealed -->
+	</item>
 </list>

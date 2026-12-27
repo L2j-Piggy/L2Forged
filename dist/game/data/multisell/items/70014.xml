@@ -4,5 +4,24 @@
 		<npc>-1</npc> <!-- Item Multisell -->
 	</npcs>
 	<!-- Upgrade items -->
-	<!-- https://l2wiki.com/essence/items/72574.html -->
+	<item>
+		<ingredient id="72574" count="1" /> <!-- Coin of Authority - Sealed -->
+		<production id="101531" count="2" /> <!-- Greater Upgrade Stone - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="3" /> <!-- Coin of Authority - Sealed -->
+		<production id="100602" count="1" /> <!-- Transcendent Upgrade Stone (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="2" /> <!-- Coin of Authority - Sealed -->
+		<production id="93268" count="1" /> <!-- Improved Scroll: Enchant A-grade Weapon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="2" /> <!-- Coin of Authority - Sealed -->
+		<production id="93269" count="1" /> <!-- Improved Scroll: Enchant A-grade Armor - Sealed -->
+	</item>
+	<item>
+		<ingredient id="72574" count="3" /> <!-- Coin of Authority - Sealed -->
+		<production id="94384" count="1" /> <!-- Scroll: Enchant Rare Accessories - Sealed -->
+	</item>
 </list>

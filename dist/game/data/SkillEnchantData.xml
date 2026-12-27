@@ -121,8 +121,18 @@
 		<skill id="89336" starLevel="1" maxEnchantLevel="3" /> <!-- Soul Hound's Training -->
 		<skill id="88760" starLevel="2" maxEnchantLevel="3" /> <!-- Hammer Smash -->
 		<skill id="88762" starLevel="2" maxEnchantLevel="3" /> <!-- Transcendent Hammer Smash -->
+		<skill id="1145036" starLevel="1" maxEnchantLevel="3" /> <!-- Expert Sense -->
 		<skill id="1145101" starLevel="3" maxEnchantLevel="3" /> <!-- Battle Edge -->
 		<skill id="1170001" starLevel="2" maxEnchantLevel="3" /> <!-- Cherished Dream -->
+		<skill id="45155" starLevel="1" maxEnchantLevel="3" /> <!-- Soul Impulse -->
+		<skill id="47698" starLevel="3" maxEnchantLevel="3" /> <!-- Flame Piercing -->
+		<skill id="47699" starLevel="3" maxEnchantLevel="3" /> <!-- Water Piercing -->
+		<skill id="47700" starLevel="3" maxEnchantLevel="3" /> <!-- Storm Piercing -->
+		<skill id="47929" starLevel="3" maxEnchantLevel="3" /> <!-- Blade Wave: Slash -->
+		<skill id="87718" starLevel="3" maxEnchantLevel="3" /> <!-- Shining Claidheamh Soluis -->
+		<skill id="87960" starLevel="3" maxEnchantLevel="3" /> <!-- Noblesse Light Discharge -->
+		<skill id="88304" starLevel="3" maxEnchantLevel="3" /> <!-- Embrace of Darkness -->
+		<skill id="89970" starLevel="2" maxEnchantLevel="3" /> <!-- Dexterous Body: Archer -->
 	</skills>
 	<!-- Enchant levels -->
 	<stars>
