@@ -32,6 +32,7 @@ import org.l2jmobius.gameserver.entity.actor.enums.creature.Race;
 import org.l2jmobius.gameserver.entity.item.enums.ShotType;
 import org.l2jmobius.gameserver.entity.item.instance.Item;
 import org.l2jmobius.gameserver.mechanics.effects.AbstractEffect;
+import org.l2jmobius.gameserver.mechanics.effects.EffectFlag;
 import org.l2jmobius.gameserver.mechanics.effects.EffectType;
 import org.l2jmobius.gameserver.mechanics.skill.AbnormalType;
 import org.l2jmobius.gameserver.mechanics.skill.Skill;
@@ -236,7 +237,8 @@ public class PhysicalDamage extends AbstractEffect
 			}
 		}
 		
-		for (int i = 0; i < _repeatCount; i++)
+		final int repeatCount = effector.isAffected(EffectFlag.BLOCK_ADDITIONAL_ATTACKS) ? 1 : _repeatCount;
+		for (int i = 0; i < repeatCount; i++)
 		{
 			if (_minRepeatCount > 1)
 			{
@@ -319,7 +321,7 @@ public class PhysicalDamage extends AbstractEffect
 			}
 			
 			// Multi-Hit Damage Resistance
-			if (_repeatCount >= 2)
+			if (repeatCount >= 2)
 			{
 				damage *= (2.0 - effected.getStat().getMul(Stat.MULTI_HIT_DEFENCE, 1.0));
 			}

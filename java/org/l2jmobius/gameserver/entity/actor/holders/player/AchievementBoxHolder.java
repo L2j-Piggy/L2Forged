@@ -607,13 +607,9 @@ public class AchievementBoxHolder
 		{
 			case BOX_2H:
 			{
-				if (rnd < 3)
+				if (rnd < 15)
 				{
-					reward = new ItemHolder(Rnd.get(72084, 72102), 1);
-				}
-				else if (rnd < 30)
-				{
-					reward = new ItemHolder(93274, 5); // Sayha Cookie
+					reward = new ItemHolder(Rnd.get(72084, 72102), 1); // Devoted Hero's (1-day)
 				}
 				else if (rnd < 70)
 				{
@@ -627,13 +623,9 @@ public class AchievementBoxHolder
 			}
 			case BOX_6H:
 			{
-				if (rnd < 10)
+				if (rnd < 25)
 				{
-					reward = new ItemHolder(Rnd.get(72084, 72102), 1);
-				}
-				else if (rnd < 30)
-				{
-					reward = new ItemHolder(93274, 10); // Sayha Cookie
+					reward = new ItemHolder(Rnd.get(72084, 72102), 1); // Devoted Hero's (1-day)
 				}
 				else if (rnd < 70)
 				{
@@ -647,13 +639,9 @@ public class AchievementBoxHolder
 			}
 			case BOX_12H:
 			{
-				if (rnd < 20)
+				if (rnd < 40)
 				{
-					reward = new ItemHolder(Rnd.get(72084, 72102), 1);
-				}
-				else if (rnd < 30)
-				{
-					reward = new ItemHolder(93274, 20); // Sayha Cookie
+					reward = new ItemHolder(Rnd.get(72084, 72102), 1); // Devoted Hero's (1-day)
 				}
 				else if (rnd < 70)
 				{

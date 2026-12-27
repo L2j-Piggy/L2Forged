@@ -790,7 +790,7 @@
 		<hitTime>0</hitTime>
 		<isMagic>2</isMagic> <!-- Magic Skill -->
 		<itemConsumeCount>1</itemConsumeCount>
-		<itemConsumeId>94776</itemConsumeId> <!-- Berserker's Scroll (Exchangeable) -->
+		<itemConsumeId>102732</itemConsumeId> <!-- Berserker's Scroll (Time-limited) -->
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
 		<reuseDelay>60000</reuseDelay>

@@ -8,5 +8,29 @@
 	</option>
 	<option id="81302" name="option_id_81302">
 		<!-- Skill Critical Damage +3%, acquired XP/ SP +3%, HP/ MP Recovery Rate +3 -->
+		<effects>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalDamage">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>3</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>3</amount>
+			</effect>
+			<effect name="HpRegen">
+				<amount>3</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MpRegen">
+				<amount>3</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 </list>

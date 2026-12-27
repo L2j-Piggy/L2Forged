@@ -71,6 +71,39 @@ public class MAttackSpeedFinalizer implements IStatFunction
 	}
 	
 	/**
+	 * Calculates the casting speed exceeding {@code PlayerConfig.MAX_MATK_SPEED} for playable creatures.
+	 * @param creature The {@code Creature} to calculate the excess casting speed for.
+	 * @return The excess casting speed above the cap, or {@code 0} if not exceeding.
+	 */
+	public static double calcExcess(Creature creature)
+	{
+		if (!creature.isPlayable())
+		{
+			return 0;
+		}
+		
+		if (creature.getStat().getValue(Stat.STATIC_MAGICAL_ATTACK_SPEED, 0) > 0)
+		{
+			return 0;
+		}
+		
+		double baseValue = Stat.weaponBaseValue(creature, Stat.MAGIC_ATTACK_SPEED);
+		if (ChampionMonstersConfig.CHAMPION_ENABLE && creature.isChampion())
+		{
+			baseValue *= ChampionMonstersConfig.CHAMPION_SPD_ATK;
+		}
+		
+		final double witBonus = ((creature.getWIT() > 0) && (!creature.isNpc() || !NpcConfig.NPC_SPEEDS_WITHOUT_STAT_BONUS)) ? BaseStat.WIT.calcBonus(creature) : 1;
+		baseValue *= witBonus;
+		
+		final CreatureStat creatureStat = creature.getStat();
+		final double mul = Math.max(creatureStat.getMul(Stat.MAGIC_ATTACK_SPEED), 0.7);
+		final double add = creatureStat.getAdd(Stat.MAGIC_ATTACK_SPEED);
+		final double rawValue = (baseValue * mul) + add + creatureStat.getMoveTypeValue(Stat.MAGIC_ATTACK_SPEED, creature.getMoveType());
+		return Math.max(0, rawValue - PlayerConfig.MAX_MATK_SPEED);
+	}
+	
+	/**
 	 * Calculates the final value for a specific stat.<br>
 	 * This method applies multipliers and additions to a base value.<br>
 	 * It also includes move type bonuses for the {@code Creature}.

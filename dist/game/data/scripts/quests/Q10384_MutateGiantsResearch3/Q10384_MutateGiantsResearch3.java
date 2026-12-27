@@ -43,7 +43,10 @@ public class Q10384_MutateGiantsResearch3 extends Quest
 	private static final int QUEST_ID = 10384;
 	private static final int[] MONSTERS =
 	{
-		22371 // Mutated Tracker
+		22369, // Giant Mercenary
+		22370, // Mutated Warrior
+		22371, // Mutated Tracker
+		22372, // Mutated Archer
 	};
 	
 	public Q10384_MutateGiantsResearch3()

@@ -1014,13 +1014,19 @@
 		<!-- Applies a buff when used. <Buff effect>. STR/ INT +1. Atk. Spd./ Casting Spd. +100. Speed +5. Skill Power +5%. Max HP/ MP +5%. Acquired XP/ SP +30%. Paralysis/ Silence/ Fear Resistance +15%. Duration: 20 min. Cooldown: 1 min. The effect remains after death. -->
 		<set name="icon" val="icon.bereserker_scroll_i00" />
 		<set name="default_action" val="SKILL_REDUCE" />
-		<set name="immediate_effect" val="true" />
+		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="PAPER" />
 		<set name="is_dropable" val="false" />
 		<set name="is_depositable" val="false" />
 		<set name="is_sellable" val="false" />
+		<set name="is_oly_restricted" val="true" />
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="ItemSkills" />
+		<set name="commissionItemType" val="SCROLL_OTHER" />
+		<set name="reuse_delay" val="60000" />
+		<conditions addName="1" msgId="113">
+			<player flyMounted="false" />
+		</conditions>
 		<skills>
 			<skill id="40651" level="1" /> <!-- Berserker's Scroll -->
 		</skills>
@@ -1050,13 +1056,19 @@
 		<!-- Applies a buff when used. <Buff effect>. STR/ INT +1. Atk. Spd./ Casting Spd. +100. Speed +5. Skill Power +5%. Max HP/ MP +5%. Acquired XP/ SP +30%. Paralysis/ Silence/ Fear Resistance +15%. Duration: 20 min. Cooldown: 1 min. The effect remains after death. -->
 		<set name="icon" val="icon.bereserker_scroll_i00" />
 		<set name="default_action" val="SKILL_REDUCE" />
-		<set name="immediate_effect" val="true" />
+		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="PAPER" />
 		<set name="is_tradable" val="false" />
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
+		<set name="is_oly_restricted" val="true" />
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="ItemSkills" />
+		<set name="commissionItemType" val="SCROLL_OTHER" />
+		<set name="reuse_delay" val="60000" />
+		<conditions addName="1" msgId="113">
+			<player flyMounted="false" />
+		</conditions>
 		<skills>
 			<skill id="40653" level="1" /> <!-- Berserker's Scroll (Time-limited) -->
 		</skills>
@@ -1065,13 +1077,19 @@
 		<!-- Applies a buff when used. <Buff effect>. STR/ INT +1. Atk. Spd./ Casting Spd. +100. Speed +5. Skill Power +5%. Max HP/ MP +5%. Acquired XP/ SP +30%. Paralysis/ Silence/ Fear Resistance +15%. Duration: 20 min. Cooldown: 1 min. The effect remains after death. -->
 		<set name="icon" val="icon.bereserker_scroll_i00" />
 		<set name="default_action" val="SKILL_REDUCE" />
-		<set name="immediate_effect" val="true" />
+		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="PAPER" />
 		<set name="is_tradable" val="false" />
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
+		<set name="is_oly_restricted" val="true" />
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="ItemSkills" />
+		<set name="commissionItemType" val="SCROLL_OTHER" />
+		<set name="reuse_delay" val="60000" />
+		<conditions addName="1" msgId="113">
+			<player flyMounted="false" />
+		</conditions>
 		<skills>
 			<skill id="40654" level="1" /> <!-- Berserker's Scroll (Time-limited) -->
 		</skills>
@@ -1080,13 +1098,19 @@
 		<!-- Applies a buff when used. <Buff effect>. STR/ INT +1. Atk. Spd./ Casting Spd. +100. Speed +5. Skill Power +5%. Max HP/ MP +5%. Acquired XP/ SP +30%. Paralysis/ Silence/ Fear Resistance +15%. Duration: 20 min. Cooldown: 1 min. The effect remains after death. -->
 		<set name="icon" val="icon.bereserker_scroll_i00" />
 		<set name="default_action" val="SKILL_REDUCE" />
-		<set name="immediate_effect" val="true" />
+		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="PAPER" />
 		<set name="is_tradable" val="false" />
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
+		<set name="is_oly_restricted" val="true" />
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="ItemSkills" />
+		<set name="commissionItemType" val="SCROLL_OTHER" />
+		<set name="reuse_delay" val="60000" />
+		<conditions addName="1" msgId="113">
+			<player flyMounted="false" />
+		</conditions>
 		<skills>
 			<skill id="40655" level="1" /> <!-- Berserker's Scroll (Time-limited) -->
 		</skills>
@@ -1095,13 +1119,19 @@
 		<!-- Applies a buff when used. <Buff effect>. STR/ INT +1. Atk. Spd./ Casting Spd. +100. Speed +5. Skill Power +5%. Max HP/ MP +5%. Acquired XP/ SP +30%. Paralysis/ Silence/ Fear Resistance +15%. Duration: 20 min. Cooldown: 1 min. The effect remains after death. -->
 		<set name="icon" val="icon.bereserker_scroll_i00" />
 		<set name="default_action" val="SKILL_REDUCE" />
-		<set name="immediate_effect" val="true" />
+		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="PAPER" />
 		<set name="is_tradable" val="false" />
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
+		<set name="is_oly_restricted" val="true" />
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="ItemSkills" />
+		<set name="commissionItemType" val="SCROLL_OTHER" />
+		<set name="reuse_delay" val="60000" />
+		<conditions addName="1" msgId="113">
+			<player flyMounted="false" />
+		</conditions>
 		<skills>
 			<skill id="40656" level="1" /> <!-- Berserker's Scroll (Time-limited) -->
 		</skills>
@@ -1110,13 +1140,19 @@
 		<!-- Applies a buff when used. <Buff effect>. STR/ INT +1. Atk. Spd./ Casting Spd. +100. Speed +5. Skill Power +5%. Max HP/ MP +5%. Acquired XP/ SP +30%. Paralysis/ Silence/ Fear Resistance +15%. Duration: 20 min. Cooldown: 1 min. The effect remains after death. -->
 		<set name="icon" val="icon.bereserker_scroll_i00" />
 		<set name="default_action" val="SKILL_REDUCE" />
-		<set name="immediate_effect" val="true" />
+		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="PAPER" />
 		<set name="is_tradable" val="false" />
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
+		<set name="is_oly_restricted" val="true" />
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="ItemSkills" />
+		<set name="commissionItemType" val="SCROLL_OTHER" />
+		<set name="reuse_delay" val="60000" />
+		<conditions addName="1" msgId="113">
+			<player flyMounted="false" />
+		</conditions>
 		<skills>
 			<skill id="40657" level="1" /> <!-- Berserker's Scroll (Time-limited) -->
 		</skills>

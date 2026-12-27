@@ -3976,7 +3976,6 @@
 					<value level="5">5</value>
 					<value level="6">6</value>
 					<value level="7">7</value>
-					<value level="8">8</value>
 				</skillLevel>
 			</effect>
 		</pveEffects>
@@ -4007,7 +4006,6 @@
 					<value level="5">5</value>
 					<value level="6">6</value>
 					<value level="7">7</value>
-					<value level="8">8</value>
 				</skillLevel>
 			</effect>
 		</pvpEffects>

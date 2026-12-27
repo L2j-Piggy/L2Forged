@@ -1738,7 +1738,7 @@
 		<!-- Level 8: Makes an empowered attack after a strike with a fire-imbued fist. Critical Rate is <font color="00FF00">very high</font>. Attacks the target. Power 10,172. Ignores Shield Defense. Ignores 10% of the target's defense. Makes an additional attack. Power 13,724. Ignores Shield Defense. Ignores 25% of the target's defense. -->
 		<!-- Level 9: Makes an empowered attack after a strike with a fire-imbued fist. Critical Rate is <font color="00FF00">very high</font>. Attacks the target. Power 10,375. Ignores Shield Defense. Ignores 10% of the target's defense. Makes an additional attack. Power 14,000. Ignores Shield Defense. Ignores 25% of the target's defense. -->
 		<icon>icon.artisan_of_speed</icon>
-		<operateType>A2</operateType>
+		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>

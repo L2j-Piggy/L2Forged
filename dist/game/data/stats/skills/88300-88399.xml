@@ -1611,12 +1611,38 @@
 	<skill id="88343" toLevel="1" name="Shillien's Grail">
 		<!-- Enhances you with Shillien's unholy grail. M. Atk. +5%. M. Skill Power +5%. PvE damage bonus +3%. P. Def. +500. M. Def. +500. When using Divine Beam/ Dark Beam:. Makes <font color="FFBB00">an additional attack</font>. <font color="FFBB00">The additional attack</font> deals increased damage to demons/ undead. -->
 		<icon>icon.s_shilen_grail</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>1200</abnormalTime>
+		<affectScope>SINGLE</affectScope>
 		<coolTime>500</coolTime>
 		<effectPoint>760</effectPoint>
 		<hitTime>1000</hitTime>
 		<mpConsume>150</mpConsume>
 		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveDamageBonus">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88344" toLevel="1" name="Shillien's Grail">
 		<icon>icon.s_shilen_grail</icon>
@@ -1653,12 +1679,38 @@
 	<skill id="88346" toLevel="1" name="Eva's Grail">
 		<!-- Enhances you with Eva's holy grail. M. Atk. +10%. M. Skill Power +10%. PvE damage bonus +3%. Max HP +500. Speed +5. When using Divine Beam/ Sea Beam:. Makes <font color="FFBB00">an additional attack</font>. <font color="FFBB00">The additional attack</font> deals increased damage to demons/ undead. -->
 		<icon>icon.s_evas_grail</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>1200</abnormalTime>
+		<affectScope>SINGLE</affectScope>
 		<coolTime>500</coolTime>
 		<effectPoint>760</effectPoint>
 		<hitTime>1000</hitTime>
 		<mpConsume>150</mpConsume>
 		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveDamageBonus">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MaxHp">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>5</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88347" toLevel="1" name="Eva's Grail">
 		<icon>icon.s_evas_grail</icon>
@@ -1672,6 +1724,66 @@
 		<!-- Level 1 - SubLevel 1003: HP Recovery Rate +5%. M. Atk. <font color="C270F6">+1050</font>. M. Skill Critical Rate <font color="C270F6">+26%</font>. M. Skill Critical Damage <font color="C270F6">+55</font>. Knockback Atk. Rate <font color="C270F6">+20%</font>. PvE damage bonus <font color="C270F6">+15%</font>. Spiritshot damage <font color="C270F6">+10%</font>. <font color="C270F6"><Enchant effect>. Increases M. Atk. Increases M. Skill Critical Rate. Increases M. Skill Critical Damage. Adds Knockback Atk. Rate. Increases PvE damage bonus. Increases Spiritshot damage.</font> -->
 		<icon>icon.s_children_of_eva2</icon>
 		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>1200</abnormalTime>
+		<affectScope>SINGLE</affectScope>
+		<effects>
+			<effect name="HpRegen">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>
+					<value level="1">450</value>
+					<value level="1" fromSubLevel="1001" toSubLevel="1001">650</value>
+					<value level="1" fromSubLevel="1002" toSubLevel="1002">850</value>
+					<value level="1" fromSubLevel="1003" toSubLevel="1003">1050</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicCriticalRate">
+				<amount>
+					<value level="1">5</value>
+					<value level="1" fromSubLevel="1001" toSubLevel="1001">12</value>
+					<value level="1" fromSubLevel="1002" toSubLevel="1002">19</value>
+					<value level="1" fromSubLevel="1003" toSubLevel="1003">26</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalDamage">
+				<amount>
+					<value level="1">40</value>
+					<value level="1" fromSubLevel="1001" toSubLevel="1001">45</value>
+					<value level="1" fromSubLevel="1002" toSubLevel="1002">50</value>
+					<value level="1" fromSubLevel="1003" toSubLevel="1003">55</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PveDamageBonus">
+				<amount>
+					<value level="1">5</value>
+					<value level="1" fromSubLevel="1001" toSubLevel="1001">7</value>
+					<value level="1" fromSubLevel="1002" toSubLevel="1002">10</value>
+					<value level="1" fromSubLevel="1003" toSubLevel="1003">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="1" fromSubLevel="1001" toSubLevel="1001">2</value>
+					<value level="1" fromSubLevel="1002" toSubLevel="1003">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="AttackTrait" fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1003">
+				<KNOCKBACK>
+					<value level="1" fromSubLevel="1002" toSubLevel="1002">10</value>
+					<value level="1" fromSubLevel="1003" toSubLevel="1003">20</value>
+				</KNOCKBACK>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88349" toLevel="1" name="Eva's Nocturne">
 		<icon>icon.s_nocturn_of_eva</icon>

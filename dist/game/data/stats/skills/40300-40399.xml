@@ -600,10 +600,6 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="40362" toLevel="1" name="Scroll of Escape: Ancient Ruins">
-		<icon>icon.skill0000</icon>
-		<operateType>A1</operateType>
-	</skill>
 	<skill id="40363" toLevel="1" name="Capture">
 		<!-- Allows you to quickly catch a pet. -->
 		<icon>icon.pet_super_net</icon>

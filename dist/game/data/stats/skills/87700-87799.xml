@@ -3961,58 +3961,58 @@
 		<effects>
 			<effect name="TriggerSkillBySkill">
 				<castSkillId>87705</castSkillId> <!-- Bright Dance -->
-				<chance>100</chance>
+				<chance>30</chance>
 				<targetType>SELF</targetType>
-				<skillId>26032</skillId> <!-- Brilliant Blessing -->
+				<skillId>87752</skillId> <!-- Brilliant Light -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="TriggerSkillBySkill">
 				<castSkillId>87706</castSkillId> <!-- Bright Dance -->
-				<chance>100</chance>
+				<chance>30</chance>
 				<targetType>SELF</targetType>
-				<skillId>26032</skillId> <!-- Brilliant Blessing -->
+				<skillId>87752</skillId> <!-- Brilliant Light -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="TriggerSkillBySkill">
 				<castSkillId>87707</castSkillId> <!-- Bright Dance -->
-				<chance>100</chance>
+				<chance>30</chance>
 				<targetType>SELF</targetType>
-				<skillId>26032</skillId> <!-- Brilliant Blessing -->
+				<skillId>87752</skillId> <!-- Brilliant Light -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="TriggerSkillBySkill">
 				<castSkillId>87715</castSkillId> <!-- Bright Dance of Light -->
-				<chance>100</chance>
+				<chance>30</chance>
 				<targetType>SELF</targetType>
-				<skillId>26032</skillId> <!-- Brilliant Blessing -->
+				<skillId>87752</skillId> <!-- Brilliant Light -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="TriggerSkillBySkill">
 				<castSkillId>87716</castSkillId> <!-- Bright Dance of Light -->
-				<chance>100</chance>
+				<chance>30</chance>
 				<targetType>SELF</targetType>
-				<skillId>26032</skillId> <!-- Brilliant Blessing -->
+				<skillId>87752</skillId> <!-- Brilliant Light -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="TriggerSkillBySkill">
 				<castSkillId>87717</castSkillId> <!-- Bright Dance of Light -->
-				<chance>100</chance>
+				<chance>30</chance>
 				<targetType>SELF</targetType>
-				<skillId>26032</skillId> <!-- Brilliant Blessing -->
+				<skillId>87752</skillId> <!-- Brilliant Light -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="TriggerSkillBySkill">
 				<castSkillId>87708</castSkillId> <!-- Claidheamh Soluis -->
-				<chance>100</chance>
+				<chance>30</chance>
 				<targetType>SELF</targetType>
-				<skillId>26032</skillId> <!-- Brilliant Blessing -->
+				<skillId>87752</skillId> <!-- Brilliant Light -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="TriggerSkillBySkill">
 				<castSkillId>87718</castSkillId> <!-- Shining Claidheamh Soluis -->
-				<chance>100</chance>
+				<chance>30</chance>
 				<targetType>SELF</targetType>
-				<skillId>26032</skillId> <!-- Brilliant Blessing -->
+				<skillId>87752</skillId> <!-- Brilliant Light -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="HpRegen">

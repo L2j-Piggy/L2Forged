@@ -134,7 +134,7 @@
 			<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">4</value>
 		</abnormalLevel>
 		<abnormalTime>1200</abnormalTime>
-		<abnormalType>BUFF_SPECIAL_ATTACK</abnormalType>
+		<abnormalType>NONE</abnormalType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
 		<hitTime>500</hitTime>
@@ -914,7 +914,7 @@
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>4</abnormalTime>
-		<abnormalType>BUFF_SPECIAL_ATTACK</abnormalType>
+		<abnormalType>NONE</abnormalType>
 		<affectScope>SINGLE</affectScope>
 		<isTriggeredSkill>true</isTriggeredSkill>
 		<reuseDelay>40000</reuseDelay>
@@ -977,7 +977,7 @@
 		<targetType>SELF</targetType>
 		<abnormalLevel><value level="1">1</value><value level="2">2</value></abnormalLevel>
 		<abnormalTime>1200</abnormalTime>
-		<abnormalType>BUFF_SPECIAL_ATTACK</abnormalType>
+		<abnormalType>NONE</abnormalType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
 		<hitTime>1000</hitTime>

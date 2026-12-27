@@ -1408,6 +1408,10 @@
 		<set name="is_freightable" val="true" />
 		<set name="enchant_limit" val="10" />
 		<skills>
+			<skill id="50689" level="2" /> <!-- Blessed Heavenly Talisman -->
+			<skill id="50689" level="4" type="ON_ENCHANT" type_value="1" /> <!-- +1 Blessed Heavenly Talisman -->
+			<skill id="50689" level="6" type="ON_ENCHANT" type_value="2" /> <!-- +2 Blessed Heavenly Talisman -->
+			<skill id="50689" level="8" type="ON_ENCHANT" type_value="3" /> <!-- +3 Blessed Heavenly Talisman -->
 			<skill id="50689" level="10" type="ON_ENCHANT" type_value="4" /> <!-- +4 Blessed Heavenly Talisman -->
 			<skill id="50689" level="12" type="ON_ENCHANT" type_value="5" /> <!-- +5 Blessed Heavenly Talisman -->
 			<skill id="50689" level="14" type="ON_ENCHANT" type_value="6" /> <!-- +6 Blessed Heavenly Talisman -->
@@ -1415,9 +1419,6 @@
 			<skill id="50689" level="18" type="ON_ENCHANT" type_value="8" /> <!-- +8 Blessed Heavenly Talisman -->
 			<skill id="50689" level="20" type="ON_ENCHANT" type_value="9" /> <!-- +9 Blessed Heavenly Talisman -->
 			<skill id="50689" level="22" type="ON_ENCHANT" type_value="10" /> <!-- +10 Blessed Heavenly Talisman -->
-			<skill id="50689" level="4" type="ON_ENCHANT" type_value="1" /> <!-- +1 Blessed Heavenly Talisman -->
-			<skill id="50689" level="6" type="ON_ENCHANT" type_value="2" /> <!-- +2 Blessed Heavenly Talisman -->
-			<skill id="50689" level="8" type="ON_ENCHANT" type_value="3" /> <!-- +3 Blessed Heavenly Talisman -->
 		</skills>
 	</item>
 	<item id="105988" name="Package: +4 Blessed Heavenly Talisman" additionalName="Sealed" type="EtcItem">

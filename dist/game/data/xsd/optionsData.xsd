@@ -20,6 +20,8 @@
 													<xs:element type="xs:string" name="slot" minOccurs="0" maxOccurs="1" />
 													<xs:element type="xs:string" name="type" minOccurs="0" />
 													<xs:element type="xs:float" name="BOW" minOccurs="0" />
+													<xs:element type="xs:float" name="CROSSBOW" minOccurs="0" />
+													<xs:element type="xs:float" name="TWOHANDCROSSBOW" minOccurs="0" />
 													<xs:element type="xs:float" name="SWORD" minOccurs="0" />
 													<xs:element type="xs:float" name="DUAL" minOccurs="0" />
 													<xs:element type="xs:float" name="POLE" minOccurs="0" />

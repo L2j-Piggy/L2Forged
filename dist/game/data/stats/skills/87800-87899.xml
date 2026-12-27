@@ -1201,89 +1201,6 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="87819" toLevel="2" name="Light Punishment">
-		<!-- Level 1: On the Divine Templar's basic or unique attack, triggers an additional hit with a 20% chance. Power 9000. -->
-		<!-- Level 2: On the Divine Templar's basic or unique attack, triggers an additional hit with a 30% chance. Power 12,000. -->
-		<icon>icon.s_st_sacrosanctity</icon>
-		<operateType>A2</operateType>
-		<targetType>SELF</targetType>
-		<abnormalLevel>
-			<value level="1">1</value>
-			<value level="2">2</value>
-		</abnormalLevel>
-		<abnormalTime>20</abnormalTime>
-		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
-		<coolTime>500</coolTime>
-		<hitTime>1000</hitTime>
-		<isMagic>0</isMagic>
-		<isTriggeredSkill>true</isTriggeredSkill>
-		<reuseDelay>10000</reuseDelay>
-		<effects>
-			<effect name="TriggerSkillByDamageDealt">
-				<attackerType>Creature</attackerType>
-				<minDamage>1</minDamage>
-				<chance>
-					<value level="1">20</value>
-					<value level="2">30</value>
-				</chance>
-				<targetType>ENEMY</targetType>
-				<isCritical>false</isCritical>
-				<allowNormalAttack>true</allowNormalAttack>
-				<allowSkillAttack>true</allowSkillAttack>
-				<allowWeapons>ALL</allowWeapons>
-				<skillId>87820</skillId> <!-- Light Punishment -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-				</skillLevel>
-			</effect>
-			<effect name="TriggerSkillByDamageDealt">
-				<attackerType>Creature</attackerType>
-				<minDamage>1</minDamage>
-				<chance>
-					<value level="1">20</value>
-					<value level="2">30</value>
-				</chance>
-				<targetType>ENEMY</targetType>
-				<isCritical>true</isCritical>
-				<allowNormalAttack>true</allowNormalAttack>
-				<allowSkillAttack>true</allowSkillAttack>
-				<allowWeapons>ALL</allowWeapons>
-				<skillId>87820</skillId> <!-- Light Punishment -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-				</skillLevel>
-			</effect>
-		</effects>
-	</skill>
-	<skill id="87820" toLevel="2" name="Light Punishment">
-		<!-- Level 1: Attacks the target. Power 9000. Ignores 10% of the target's defense. -->
-		<!-- Level 2: Attacks the target. Power 12,000. Ignores 10% of the target's defense. -->
-		<icon>icon.s_st_sacrosanctity</icon>
-		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
-		<basicProperty>PHYSICAL</basicProperty>
-		<castRange>700</castRange>
-		<coolTime>500</coolTime>
-		<effectPoint>-990</effectPoint>
-		<effectRange>900</effectRange>
-		<hitTime>1500</hitTime>
-		<isMagic>0</isMagic>
-		<isTriggeredSkill>true</isTriggeredSkill>
-		<reuseDelay>1000</reuseDelay>
-		<effects>
-			<effect name="PhysicalDamage">
-				<power>
-					<value level="1">9000</value>
-					<value level="2">12000</value>
-				</power>
-				<pDefMod>0.9</pDefMod>
-			</effect>
-		</effects>
-	</skill>
 	<skill id="87821" toLevel="8" name="Flying Leap">
 		<!-- Level 1: <<font color="FF8000">Rush/ Knockdown skill</font>>. Encouraged by the power of light, leaps to the target. Attacks the target and nearby enemies. Power 4514. With a certain chance, the enemies' P. Def. -30%. With a certain chance, knocks the enemies down. Ignores 10% of the target's defense. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. After learning the <font color="FED7A0">Divine Guardian</font> skill:. Grants Light points on using the skill on an enemy. Grants 50 Light points regardless of your combat power. -->
 		<!-- Level 2: <<font color="FF8000">Rush/ Knockdown skill</font>>. Encouraged by the power of light, leaps to the target. Attacks the target and nearby enemies. Power 4701. With a certain chance, the enemies' P. Def. -30%. With a certain chance, knocks the enemies down. Ignores 10% of the target's defense. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. After learning the <font color="FED7A0">Divine Guardian</font> skill:. Grants Light points on using the skill on an enemy. Grants 50 Light points regardless of your combat power. -->
@@ -3304,6 +3221,18 @@
 		<!-- <font color="FF8000">Note!</font>. The effect is only enabled if you have Divine Guardian learned. Max Light points: 100,000. Light points are granted for using attack skills. Their acquired amount is shown in the skills' tooltips. -->
 		<icon>icon.s_st_sacred_light</icon>
 		<operateType>P</operateType>
+		<effects>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>100</chance>
+				<targetType>SELF</targetType>
+				<allowNormalAttack>false</allowNormalAttack>
+				<allowSkillAttack>true</allowSkillAttack>
+				<skillId>87871</skillId> <!-- Light Points Acquisition -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="87889" toLevel="1" name="Privilege">
 		<!-- When High Elves increase basic stats with hidden power,. some additional stats are also enhanced. <Basic stats>. Max HP/ MP +300. P./ M. Def. +300. P. Skill Critical Rate +3%. <Special stats>. Increases stats based on your STR value. <STR 100-109>. - P. Skill Power +1%. <STR 110-119>. - P. Skill Power +3%. <STR 120+>. - P. Skill Power +7%. Increases stats based on your CON value. <CON 120-129>. - Skill Evasion +10%. <CON 130-139>. - Skill Evasion +15%. <CON 140+>. - Skill Evasion +30% -->

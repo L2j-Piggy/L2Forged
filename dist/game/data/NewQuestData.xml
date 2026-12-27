@@ -4522,7 +4522,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">50</param>
-			<param name="goalString">Tanta Lizardmen</param>
+			<param name="goalString">Monsters from the Plains of the Lizardmen</param>
 		</goals>
 	</quest>
 	<quest id="10353" type="1" name="Stop the Lizardmen - 2">
@@ -4542,7 +4542,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">50</param>
-			<param name="goalString">Tanta Lizardman Warriors</param>
+			<param name="goalString">Monsters from the Plains of the Lizardmen</param>
 		</goals>
 	</quest>
 	<quest id="10354" type="1" name="Stop the Lizardmen - 3">
@@ -4562,7 +4562,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">50</param>
-			<param name="goalString">Tanta Lizardman Berserkers</param>
+			<param name="goalString">Monsters from the Plains of the Lizardmen</param>
 		</goals>
 	</quest>
 	<quest id="10355" type="1" name="Stop the Lizardmen - 4">
@@ -4582,7 +4582,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">50</param>
-			<param name="goalString">Tanta Lizardman Archers</param>
+			<param name="goalString">Monsters from the Plains of the Lizardmen</param>
 		</goals>
 	</quest>
 	<quest id="10356" type="1" name="Stop the Lizardmen - 5" endNpcId="30857">
@@ -4603,7 +4603,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">50</param>
-			<param name="goalString">Tanta Lizardman Summoners</param>
+			<param name="goalString">Monsters from the Plains of the Lizardmen</param>
 		</goals>
 	</quest>
 	<quest id="10357" type="1" name="Reconnaissance in the Western Dragon Valley - 1" startNpcId="30120">
@@ -5003,7 +5003,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Sel Mahum Snipers</param>
+			<param name="goalString">Monsters from the Sel Mahum Base</param>
 		</goals>
 	</quest>
 	<quest id="10378" type="1" name="Stop Sel Mahum's Troops - 2">
@@ -5023,7 +5023,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Sel Mahum Bandits</param>
+			<param name="goalString">Monsters from the Sel Mahum Base</param>
 		</goals>
 	</quest>
 	<quest id="10379" type="1" name="Stop Sel Mahum's Troops - 3">
@@ -5043,7 +5043,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Sel Mahum Berserkers</param>
+			<param name="goalString">Monsters from the Sel Mahum Base</param>
 		</goals>
 	</quest>
 	<quest id="10380" type="1" name="Stop Sel Mahum's Troops - 4">
@@ -5063,7 +5063,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Sel Mahum Mages</param>
+			<param name="goalString">Monsters from the Sel Mahum Base</param>
 		</goals>
 	</quest>
 	<quest id="10381" type="1" name="Stop Sel Mahum's Troops - 5" endNpcId="30289">
@@ -5084,7 +5084,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Sel Mahum Thieves or Elite Sel Mahum Thieves</param>
+			<param name="goalString">Monsters from the Sel Mahum Base</param>
 		</goals>
 	</quest>
 	<quest id="10382" type="1" name="Mutated Giants' Research - 1" startNpcId="30857">
@@ -5106,7 +5106,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Giant Mercenaries</param>
+			<param name="goalString">Monsters at the entrance to the Giant's Cave</param>
 		</goals>
 	</quest>
 	<quest id="10383" type="1" name="Mutated Giants' Research - 2">
@@ -5127,7 +5127,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Mutated Fighters</param>
+			<param name="goalString">Monsters at the entrance to the Giant's Cave</param>
 		</goals>
 	</quest>
 	<quest id="10384" type="1" name="Mutated Giants' Research - 3">
@@ -5148,7 +5148,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Mutated Trackers</param>
+			<param name="goalString">Monsters at the entrance to the Giant's Cave</param>
 		</goals>
 	</quest>
 	<quest id="10385" type="1" name="Mutated Giants' Research - 4">
@@ -5169,7 +5169,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Mutated Archers</param>
+			<param name="goalString">Monsters at the entrance to the Giant's Cave</param>
 		</goals>
 	</quest>
 	<quest id="10386" type="1" name="Mutated Giants' Research - 5" endNpcId="30857">
@@ -5212,7 +5212,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Tailed Warriors</param>
+			<param name="goalString">Monsters in the Hot Springs</param>
 		</goals>
 	</quest>
 	<quest id="10388" type="1" name="Protect Hot Springs Nepenthes - 2">
@@ -5233,7 +5233,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Tailed Hunters</param>
+			<param name="goalString">Monsters in the Hot Springs</param>
 		</goals>
 	</quest>
 	<quest id="10389" type="1" name="Protect Hot Springs Nepenthes - 3">
@@ -5254,7 +5254,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Tailed Berserkers</param>
+			<param name="goalString">Monsters in the Hot Springs</param>
 		</goals>
 	</quest>
 	<quest id="10390" type="1" name="Protect Hot Springs Nepenthes - 4">
@@ -5275,7 +5275,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Tailed Wizards</param>
+			<param name="goalString">Monsters in the Hot Springs</param>
 		</goals>
 	</quest>
 	<quest id="10391" type="1" name="Protect Hot Springs Nepenthes - 5" endNpcId="34319">
@@ -6477,7 +6477,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Sel Mahum Snipers</param>
+			<param name="goalString">Monsters from the Sel Mahum Base</param>
 		</goals>
 	</quest>
 	<quest id="10463" type="1" name="Stop Sel Mahum's Troops - 2">
@@ -6498,7 +6498,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Sel Mahum Bandits</param>
+			<param name="goalString">Monsters from the Sel Mahum Base</param>
 		</goals>
 	</quest>
 	<quest id="10464" type="1" name="Stop Sel Mahum's Troops - 3">
@@ -6519,7 +6519,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Sel Mahum Berserkers</param>
+			<param name="goalString">Monsters from the Sel Mahum Base</param>
 		</goals>
 	</quest>
 	<quest id="10465" type="1" name="Stop Sel Mahum's Troops - 4">
@@ -6540,7 +6540,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Sel Mahum Mages</param>
+			<param name="goalString">Monsters from the Sel Mahum Base</param>
 		</goals>
 	</quest>
 	<quest id="10466" type="1" name="Stop Sel Mahum's Troops - 5" endNpcId="30289">
@@ -6562,7 +6562,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Sel Mahum Thieves or Elite Sel Mahum Thieves</param>
+			<param name="goalString">Monsters from the Sel Mahum Base</param>
 		</goals>
 	</quest>
 	<quest id="10467" type="1" name="Mutated Giants' Research - 1" startNpcId="30857">
@@ -6585,7 +6585,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Giant Mercenaries</param>
+			<param name="goalString">Monsters at the entrance to the Giant's Cave</param>
 		</goals>
 	</quest>
 	<quest id="10468" type="1" name="Mutated Giants' Research - 2">
@@ -6607,7 +6607,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Mutated Fighters</param>
+			<param name="goalString">Monsters at the entrance to the Giant's Cave</param>
 		</goals>
 	</quest>
 	<quest id="10469" type="1" name="Mutated Giants' Research - 3">
@@ -6629,7 +6629,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Mutated Trackers</param>
+			<param name="goalString">Monsters at the entrance to the Giant's Cave</param>
 		</goals>
 	</quest>
 	<quest id="10470" type="1" name="Mutated Giants' Research - 4">
@@ -6651,7 +6651,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Mutated Archers</param>
+			<param name="goalString">Monsters at the entrance to the Giant's Cave</param>
 		</goals>
 	</quest>
 	<quest id="10471" type="1" name="Mutated Giants' Research - 5" endNpcId="30857">
@@ -6696,7 +6696,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Tailed Warriors</param>
+			<param name="goalString">Monsters in the Hot Springs</param>
 		</goals>
 	</quest>
 	<quest id="10473" type="1" name="Protect Hot Springs Nepenthes - 2">
@@ -6718,7 +6718,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Tailed Hunters</param>
+			<param name="goalString">Monsters in the Hot Springs</param>
 		</goals>
 	</quest>
 	<quest id="10474" type="1" name="Protect Hot Springs Nepenthes - 3">
@@ -6740,7 +6740,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Tailed Berserkers</param>
+			<param name="goalString">Monsters in the Hot Springs</param>
 		</goals>
 	</quest>
 	<quest id="10475" type="1" name="Protect Hot Springs Nepenthes - 4">
@@ -6762,7 +6762,7 @@
 		</rewards>
 		<goals>
 			<param name="goalCount">100</param>
-			<param name="goalString">Tailed Wizards</param>
+			<param name="goalString">Monsters in the Hot Springs</param>
 		</goals>
 	</quest>
 	<quest id="10476" type="1" name="Protect Hot Springs Nepenthes - 5" endNpcId="34319">

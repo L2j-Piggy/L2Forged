@@ -43,7 +43,28 @@ public class Q10381_StopSelMahumTroops5 extends Quest
 	private static final int QUEST_ID = 10381;
 	private static final int[] MONSTERS =
 	{
-		22241 // Sel Mahum Thief
+		// Sel Mahum Base
+		22237, // Sel Mahum Sniper
+		22238, // Sel Mahum Bandit
+		22239, // Sel Mahum Berserker
+		22240, // Sel Mahum Wizard
+		22241, // Sel Mahum Thief
+		22242, // Sel Mahum Magus
+		22243, // Sel Mahum Knight
+		22244, // Sel Mahum Footman
+		22245, // Sel Mahum Bowman
+		22253, // Sel Mahum Elder
+		22254, // Sel Mahum Knight Captain
+		22255, // Sel Mahum Footman Captain
+		22256, // Sel Mahum Archer
+		// Elite Sel Mahum Barracks
+		23311, // Elite Sel Mahum Elder
+		23312, // Elite Sel Mahum Knight
+		23313, // Elite Sel Mahum Shooter
+		23314, // Elite Sel Mahum Fighter
+		23315, // Troop Knight
+		23316, // Troop Bowman
+		23319, // Elite Sel Mahum Thief
 	};
 	
 	public Q10381_StopSelMahumTroops5()

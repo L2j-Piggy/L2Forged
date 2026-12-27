@@ -20,9 +20,7 @@
  */
 package handlers.skill.effects;
 
-import org.l2jmobius.gameserver.config.PlayerConfig;
 import org.l2jmobius.gameserver.entity.actor.Creature;
-import org.l2jmobius.gameserver.entity.item.instance.Item;
 import org.l2jmobius.gameserver.mechanics.effects.AbstractEffect;
 import org.l2jmobius.gameserver.mechanics.skill.Skill;
 import org.l2jmobius.gameserver.mechanics.stats.Stat;
@@ -35,58 +33,21 @@ import org.l2jmobius.gameserver.util.StatSet;
  */
 public class ExceedingPhysicalAttackSpeed extends AbstractEffect
 {
-	private final int _percent;
+	private final double _percent;
 	
 	/**
 	 * Creates a new instance of {@code ExceedingPhysicalAttackSpeed}.<br>
-	 * This effect handles physical attack speed limits.<br>
 	 * It initializes the percentage from the provided stats.
 	 * @param params The {@code StatSet} containing the configuration values.
 	 */
 	public ExceedingPhysicalAttackSpeed(StatSet params)
 	{
-		_percent = params.getInt("percent", 100);
+		_percent = params.getDouble("percentage", params.getDouble("percent", 0));
 	}
 	
-	/**
-	 * Checks if the effect occurs instantly.<br>
-	 * This method always returns {@code true}.
-	 * @return {@code true} if the effect is instant.
-	 */
 	@Override
-	public boolean isInstant()
+	public void pump(Creature effected, Skill skill)
 	{
-		return true;
-	}
-	
-	/**
-	 * Applies the effect to a creature immediately.<br>
-	 * This method calculates and updates physical attack speed and power stats.<br>
-	 * It ensures that the final attack speed does not exceed the maximum limit defined in {@code PlayerConfig}.
-	 * @param effector The {@code Creature} receiving the stat changes.
-	 * @param effected The {@code Creature} targeted by the action.
-	 * @param skill The {@code Skill} being used to trigger this effect.
-	 * @param item The {@code Item} associated with the skill execution.
-	 */
-	@Override
-	public void instant(Creature effector, Creature effected, Skill skill, Item item)
-	{
-		final double currentPAtkSpd = effector.getPAtkSpd();
-		final double bonusSpeed = (currentPAtkSpd * _percent) / 100.0;
-		final double newPAtkSpd = currentPAtkSpd + bonusSpeed;
-		if (newPAtkSpd > PlayerConfig.MAX_PATK_SPEED)
-		{
-			final double bonusSpeedToCap = PlayerConfig.MAX_PATK_SPEED - currentPAtkSpd;
-			final double excessBonusSpeed = bonusSpeed - bonusSpeedToCap;
-			effector.getStat().mergeAdd(Stat.PHYSICAL_ATTACK_SPEED, bonusSpeedToCap);
-			
-			final double currentPAtk = effector.getPAtk();
-			final double bonusPAtk = currentPAtk + excessBonusSpeed;
-			effector.getStat().mergeMul(Stat.PHYSICAL_ATTACK, bonusPAtk);
-		}
-		else
-		{
-			effector.getStat().mergeAdd(Stat.PHYSICAL_ATTACK_SPEED, bonusSpeed);
-		}
+		effected.getStat().mergeAdd(Stat.EXCEEDING_PHYSICAL_ATTACK_SPEED, _percent);
 	}
 }

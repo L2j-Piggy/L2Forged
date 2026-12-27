@@ -407,18 +407,6 @@
 		<relic id="146" enchantLevel="0" /> <!-- Common Juriel Doll -->
 		<relic id="152" enchantLevel="0" /> <!-- Common Phiriel Doll -->
 	</relicCollection>
-	<relicCollection id="74" optionId="99930" category="2" completeCount="4" combatPower="1" name="Tower's of Insolence Angels - Enhanced">
-		<relic id="135" enchantLevel="0" /> <!-- Enhanced Anais Doll -->
-		<relic id="141" enchantLevel="0" /> <!-- Enhanced Galaxia Doll -->
-		<relic id="147" enchantLevel="0" /> <!-- Enhanced Juriel Doll -->
-		<relic id="153" enchantLevel="0" /> <!-- Enhanced Phiriel Doll -->
-	</relicCollection>
-	<relicCollection id="74" optionId="99930" category="2" completeCount="4" combatPower="1" name="Tower's of Insolence Angels - Enhanced">
-		<relic id="135" enchantLevel="0" /> <!-- Enhanced Anais Doll -->
-		<relic id="141" enchantLevel="0" /> <!-- Enhanced Galaxia Doll -->
-		<relic id="147" enchantLevel="0" /> <!-- Enhanced Juriel Doll -->
-		<relic id="153" enchantLevel="0" /> <!-- Enhanced Phiriel Doll -->
-	</relicCollection>
 	<relicCollection id="75" optionId="99931" category="2" completeCount="4" combatPower="0" name="Tower of Insolence's Angels - Enhanced">
 		<relic id="135" enchantLevel="0" /> <!-- Enhanced Anais Doll -->
 		<relic id="141" enchantLevel="0" /> <!-- Enhanced Galaxia Doll -->

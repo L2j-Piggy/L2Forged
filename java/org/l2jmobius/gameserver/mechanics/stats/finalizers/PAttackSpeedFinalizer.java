@@ -79,6 +79,44 @@ public class PAttackSpeedFinalizer implements IStatFunction
 	}
 	
 	/**
+	 * Calculates the attack speed exceeding {@code PlayerConfig.MAX_PATK_SPEED} for playable creatures.
+	 * @param creature The {@code Creature} to calculate the excess attack speed for.
+	 * @return The excess attack speed above the cap, or {@code 0} if not exceeding.
+	 */
+	public static double calcExcess(Creature creature)
+	{
+		if (!creature.isPlayable())
+		{
+			return 0;
+		}
+		
+		if (creature.isPlayer() && (creature.asPlayer().getRideAttackSpeed() > 0))
+		{
+			return 0;
+		}
+		
+		if (creature.getStat().getValue(Stat.STATIC_PHYSICAL_ATTACK_SPEED, 0) > 0)
+		{
+			return 0;
+		}
+		
+		double baseValue = Stat.weaponBaseValue(creature, Stat.PHYSICAL_ATTACK_SPEED);
+		if (ChampionMonstersConfig.CHAMPION_ENABLE && creature.isChampion())
+		{
+			baseValue *= ChampionMonstersConfig.CHAMPION_SPD_ATK;
+		}
+		
+		final double dexBonus = creature.getDEX() > 0 ? BaseStat.DEX.calcBonus(creature) : 1;
+		baseValue *= dexBonus;
+		
+		final CreatureStat creatureStat = creature.getStat();
+		final double mul = Math.max(creatureStat.getMul(Stat.PHYSICAL_ATTACK_SPEED), 0.7);
+		final double add = creatureStat.getAdd(Stat.PHYSICAL_ATTACK_SPEED);
+		final double rawValue = (baseValue * mul) + add + creatureStat.getMoveTypeValue(Stat.PHYSICAL_ATTACK_SPEED, creature.getMoveType());
+		return Math.max(0, rawValue - PlayerConfig.MAX_PATK_SPEED);
+	}
+	
+	/**
 	 * Calculates the default value for a specific stat.<br>
 	 * This method applies multipliers and additions from the {@code Creature}.<br>
 	 * It also includes the move type value for the given {@code Stat}.

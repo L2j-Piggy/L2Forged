@@ -79,6 +79,12 @@
 	</option>
 	<option id="39110" name="Col_80">
 		<!-- Lost item recovery fee -1% -->
+		<effects>
+			<effect name="ReduceDropPenalty">
+				<amount>1</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="39111" name="Col_81">
 		<!-- Death XP Penalty -1% -->
@@ -669,7 +675,7 @@
 	<option id="39168" name="Col_138">
 		<!-- Received M. Skill Critical Damage -1% -->
 		<effects>
-			<effect name="DefencePhysicalSkillCriticalDamage">
+			<effect name="DefenceMagicCriticalDamage">
 				<amount>1</amount>
 				<mode>PER</mode>
 			</effect>

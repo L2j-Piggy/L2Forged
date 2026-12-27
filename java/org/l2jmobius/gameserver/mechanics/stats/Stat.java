@@ -176,6 +176,8 @@ public enum Stat
 	ADD_MAX_MAGIC_CRITICAL_RATE("addMaxMagicCritRate"),
 	ADD_MAX_PHYSICAL_CRITICAL_RATE("addMaxPhysicalCritRate"),
 	ADD_MAX_PHYSICAL_SKILL_CRITICAL_RATE("addMaxPhysicalSkillCritRate"),
+	EXCEEDING_PHYSICAL_ATTACK_SPEED("exceedingPAtkSpd"),
+	EXCEEDING_MAGICAL_ATTACK_SPEED("exceedingMAtkSpd"),
 	MAGIC_CRITICAL_RATE("mCritRate", new MCritRateFinalizer()),
 	MAGIC_CRITICAL_RATE_BY_CRITICAL_RATE("mCritRateByRCrit", Stat::defaultValue, MathUtil::add, MathUtil::mul, 0, 0),
 	DEFENCE_CRITICAL_RATE("defCritRate"),

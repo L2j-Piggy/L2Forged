@@ -48,6 +48,13 @@ public class Q10391_ProtectHotSpringsNepenthes5 extends Quest
 		22428, // Tailed Berserker
 		22429, // Tailed Wizard
 		22431, // Morgos' Hot Springs Hunter
+		23340, // Baths Rampike
+		23341, // Baths Lacerator
+		23342, // Baths Centaur Archer
+		23343, // Baths Nepenthes
+		23344, // Baths Dwarf Commander
+		23345, // Baths Dwarf Fighter
+		23360, // Baths Dwarf Ranger
 	};
 	
 	public Q10391_ProtectHotSpringsNepenthes5()

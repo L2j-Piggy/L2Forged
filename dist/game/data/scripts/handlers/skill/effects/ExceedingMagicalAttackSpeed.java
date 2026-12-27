@@ -20,9 +20,7 @@
  */
 package handlers.skill.effects;
 
-import org.l2jmobius.gameserver.config.PlayerConfig;
 import org.l2jmobius.gameserver.entity.actor.Creature;
-import org.l2jmobius.gameserver.entity.item.instance.Item;
 import org.l2jmobius.gameserver.mechanics.effects.AbstractEffect;
 import org.l2jmobius.gameserver.mechanics.skill.Skill;
 import org.l2jmobius.gameserver.mechanics.stats.Stat;
@@ -35,58 +33,21 @@ import org.l2jmobius.gameserver.util.StatSet;
  */
 public class ExceedingMagicalAttackSpeed extends AbstractEffect
 {
-	private final int _percent;
+	private final double _percent;
 	
 	/**
 	 * Creates a new instance of {@code ExceedingMagicalAttackSpeed}.<br>
-	 * This constructor initializes the effect using provided statistics.<br>
 	 * It sets the percentage value from the {@code StatSet}.
 	 * @param params The {@code StatSet} containing the configuration values.
 	 */
 	public ExceedingMagicalAttackSpeed(StatSet params)
 	{
-		_percent = params.getInt("percent", 100);
+		_percent = params.getDouble("percentage", params.getDouble("percent", 0));
 	}
 	
-	/**
-	 * Checks if the effect is triggered instantly.<br>
-	 * This method always returns {@code true}.
-	 * @return {@code true} if the effect is instant.
-	 */
 	@Override
-	public boolean isInstant()
+	public void pump(Creature effected, Skill skill)
 	{
-		return true;
-	}
-	
-	/**
-	 * Applies the magical attack speed effect immediately.<br>
-	 * This method calculates and updates stats for the {@code effector}.<br>
-	 * It handles capping the magic attack speed based on configuration limits.
-	 * @param effector The creature receiving the stat changes.
-	 * @param effected The creature targeted by the skill.
-	 * @param skill The skill being cast.
-	 * @param item The item used to trigger the effect.
-	 */
-	@Override
-	public void instant(Creature effector, Creature effected, Skill skill, Item item)
-	{
-		final double currentMAtkSpd = effector.getMAtkSpd();
-		final double bonusSpeed = (currentMAtkSpd * _percent) / 100.0;
-		final double newMAtkSpd = currentMAtkSpd + bonusSpeed;
-		if (newMAtkSpd > PlayerConfig.MAX_MATK_SPEED)
-		{
-			final double bonusSpeedToCap = PlayerConfig.MAX_MATK_SPEED - currentMAtkSpd;
-			final double excessBonusSpeed = bonusSpeed - bonusSpeedToCap;
-			effector.getStat().mergeAdd(Stat.MAGIC_ATTACK_SPEED, bonusSpeedToCap);
-			
-			final double currentMAtk = effector.getMAtk();
-			final double bonusMAtk = currentMAtk + excessBonusSpeed;
-			effector.getStat().mergeMul(Stat.MAGIC_ATTACK, bonusMAtk);
-		}
-		else
-		{
-			effector.getStat().mergeAdd(Stat.MAGIC_ATTACK_SPEED, bonusSpeed);
-		}
+		effected.getStat().mergeAdd(Stat.EXCEEDING_MAGICAL_ATTACK_SPEED, _percent);
 	}
 }

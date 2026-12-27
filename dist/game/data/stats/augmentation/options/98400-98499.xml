@@ -146,36 +146,120 @@
 	</option>
 	<option id="98426" name="option_id_98426">
 		<!-- Skill MP Consumption -1% -->
+		<effects>
+			<effect name="MagicMpCost">
+				<amount>-1</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="98427" name="option_id_98427">
 		<!-- P./ M. Atk. +100 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="98428" name="option_id_98428">
 		<!-- P./ M. Def. +300 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="98429" name="option_id_98429">
 		<!-- Max MP +5 -->
+		<effects>
+			<effect name="MaxMp">
+				<amount>5</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="98430" name="option_id_98430">
 		<!-- Acquired XP/ SP +1% -->
+		<effects>
+			<effect name="ExpModify">
+				<amount>1</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>1</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="98431" name="option_id_98431">
 		<!-- P. Def. +50 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="98432" name="option_id_98432">
 		<!-- P. Def. +150 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>150</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="98433" name="option_id_98433">
 		<!-- M. Skill Power when hit -1% -->
+		<effects>
+			<effect name="PvpMagicalSkillDefenceBonus">
+				<amount>1</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDefenceBonus">
+				<amount>1</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="98434" name="option_id_98434">
 		<!-- Received M. Skill Critical Rate -0.5% -->
+		<effects>
+			<effect name="DefenceMagicCriticalRate">
+				<amount>0.5</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="98435" name="option_id_98435">
 		<!-- M. Skill Power when hit -0.5% -->
+		<effects>
+			<effect name="PvpMagicalSkillDefenceBonus">
+				<amount>0.5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDefenceBonus">
+				<amount>0.5</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="98436" name="option_id_98436">
 		<!-- Received P. Skill Critical Damage -1.5% -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>1.5</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="98437" name="option_id_98437">
 		<!-- P. Atk. +15 -->

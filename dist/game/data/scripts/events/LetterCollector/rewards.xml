@@ -23,8 +23,8 @@
 	</letters>
 	<!-- client id -->
 	<reward id="0">
-		<!-- split letter with ";" / HOT -->
-		<word>H;O;T</word> <!-- HOT -->
+		<!-- split letter with ";" / STEAM -->
+		<word>S;T;E;A;M</word> <!-- STEAM -->
 		<!-- sumChances - sum item chances cumulatively -->
 		<rewards sumChances="true">
 			<!-- item id; count; chance; enchantLevel; / id="-1" = no reward -->
@@ -32,8 +32,8 @@
 		</rewards>
 	</reward>
 	<reward id="1">
-		<!-- split letter with ";" / SUMMER -->
-		<word>S;U;M;M;E;R</word> <!-- SUMMER -->
+		<!-- split letter with ";" / RELEASE -->
+		<word>R;E;L;E;A;S;E</word> <!-- RELEASE -->
 		<rewards sumChances="true">
 			<item id="104479" count="1" chance="100" /> <!-- Special S.U.M.M.E.R Word Reward Pack (Time-limited) Sealed -->
 		</rewards>

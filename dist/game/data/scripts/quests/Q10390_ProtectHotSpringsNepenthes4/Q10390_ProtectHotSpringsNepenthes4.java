@@ -43,7 +43,18 @@ public class Q10390_ProtectHotSpringsNepenthes4 extends Quest
 	private static final int QUEST_ID = 10390;
 	private static final int[] MONSTERS =
 	{
-		22429 // Tailed Wizard
+		22426, // Tailed Warrior
+		22427, // Tailed Hunter
+		22428, // Tailed Berserker
+		22429, // Tailed Wizard
+		22431, // Morgos' Hot Springs Hunter
+		23340, // Baths Rampike
+		23341, // Baths Lacerator
+		23342, // Baths Centaur Archer
+		23343, // Baths Nepenthes
+		23344, // Baths Dwarf Commander
+		23345, // Baths Dwarf Fighter
+		23360, // Baths Dwarf Ranger
 	};
 	
 	public Q10390_ProtectHotSpringsNepenthes4()
