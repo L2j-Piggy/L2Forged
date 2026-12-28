@@ -46,6 +46,8 @@ public class PopupEventHud extends ServerPacket
 	public static final int FINAL_BLOW_TO_WATERMELON_FANTASY_ISLE = 13;
 	public static final int CATACOMBS = 14;
 	public static final int MONSTER_INVASION_SHIFTING_MIRAGE = 15;
+	public static final int MONSTER_INVASION_ABANDONED_COAL_MINES = 27;
+	public static final int LEGION_OF_DARKNESS_INVASION_ABANDONED_COAL_MINES = 28;
 	
 	private final int _id;
 	private final boolean _enabled;

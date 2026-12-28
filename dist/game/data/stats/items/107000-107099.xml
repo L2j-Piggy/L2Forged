@@ -471,16 +471,18 @@
 		<set name="is_sellable" val="false" />
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="ExtractableItems" />
-		<set name="extractableCountMin" val="2" />
-		<set name="extractableCountMax" val="2" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
 		<capsuled_items>
-			<item id="92314" min="50" max="150" chance="100" />
-			<item id="101531" min="1" max="2" chance="16.6667" />
-			<item id="98040" min="1" max="1" chance="16.6667" />
-			<item id="94328" min="5" max="5" chance="16.6667" />
-			<item id="94208" min="1" max="2" chance="16.6667" />
-			<item id="97339" min="1" max="2" chance="16.6667" />
-			<item id="105834" min="1" max="1" chance="16.6667" />
+			<item id="105271" min="1" max="1" chance="20" /> <!-- Common Spellbook -->
+			<item id="97442" min="1" max="1" chance="6" /> <!-- Blessed Augmenting Stone: Accessory -->
+			<item id="97789" min="1" max="1" chance="6" /> <!-- Blessed Augmenting Stone: Special Equipment -->
+			<item id="97440" min="1" max="1" chance="6" /> <!-- Blessed Augmenting Stone: Armor -->
+			<item id="97439" min="1" max="1" chance="6" /> <!-- Blessed Augmenting Stone: Weapon -->
+			<item id="94423" min="1" max="1" chance="14" /> <!-- Augmenting Stone: Accessory -->
+			<item id="94186" min="1" max="1" chance="14" /> <!-- Augmenting Stone: Weapon -->
+			<item id="94188" min="1" max="1" chance="14" /> <!-- Augmenting Stone: Armor -->
+			<item id="97787" min="1" max="1" chance="14" /> <!-- Augmenting Stone: Special Equipment -->
 		</capsuled_items>
 	</item>
 	<item id="107036" name="Defeated Elite Commander Trophy II" additionalName="Sealed" type="EtcItem">
@@ -493,16 +495,18 @@
 		<set name="is_sellable" val="false" />
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="ExtractableItems" />
-		<set name="extractableCountMin" val="2" />
-		<set name="extractableCountMax" val="2" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
 		<capsuled_items>
-			<item id="92314" min="50" max="150" chance="100" />
-			<item id="101531" min="1" max="2" chance="16.6667" />
-			<item id="98040" min="1" max="1" chance="16.6667" />
-			<item id="94328" min="5" max="5" chance="16.6667" />
-			<item id="94208" min="1" max="2" chance="16.6667" />
-			<item id="97339" min="1" max="2" chance="16.6667" />
-			<item id="105834" min="1" max="1" chance="16.6667" />
+			<item id="105271" min="1" max="1" chance="22" /> <!-- Common Spellbook -->
+			<item id="97439" min="1" max="1" chance="7.5" /> <!-- Blessed Augmenting Stone: Weapon -->
+			<item id="97440" min="1" max="1" chance="7.5" /> <!-- Blessed Augmenting Stone: Armor -->
+			<item id="97789" min="1" max="1" chance="7.5" /> <!-- Blessed Augmenting Stone: Special Equipment -->
+			<item id="97442" min="1" max="1" chance="7.5" /> <!-- Blessed Augmenting Stone: Accessory -->
+			<item id="94188" min="1" max="1" chance="12" /> <!-- Augmenting Stone: Armor -->
+			<item id="94186" min="1" max="1" chance="12" /> <!-- Augmenting Stone: Weapon -->
+			<item id="97787" min="1" max="1" chance="12" /> <!-- Augmenting Stone: Special Equipment -->
+			<item id="94423" min="1" max="1" chance="12" /> <!-- Augmenting Stone: Accessory -->
 		</capsuled_items>
 	</item>
 	<item id="107037" name="Defeated Elite Commander Trophy III" additionalName="Sealed" type="EtcItem">
@@ -515,16 +519,25 @@
 		<set name="is_sellable" val="false" />
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="ExtractableItems" />
-		<set name="extractableCountMin" val="2" />
-		<set name="extractableCountMax" val="2" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
 		<capsuled_items>
-			<item id="92314" min="50" max="150" chance="100" />
-			<item id="101531" min="1" max="2" chance="16.6667" />
-			<item id="98040" min="1" max="1" chance="16.6667" />
-			<item id="94328" min="5" max="5" chance="16.6667" />
-			<item id="94208" min="1" max="2" chance="16.6667" />
-			<item id="97339" min="1" max="2" chance="16.6667" />
-			<item id="105834" min="1" max="1" chance="16.6667" />
+			<item id="105271" min="1" max="1" chance="14" /> <!-- Common Spellbook -->
+			<item id="97442" min="1" max="1" chance="4" /> <!-- Blessed Augmenting Stone: Accessory -->
+			<item id="97789" min="1" max="1" chance="4" /> <!-- Blessed Augmenting Stone: Special Equipment -->
+			<item id="97440" min="1" max="1" chance="4" /> <!-- Blessed Augmenting Stone: Armor -->
+			<item id="97439" min="1" max="1" chance="4" /> <!-- Blessed Augmenting Stone: Weapon -->
+			<item id="94423" min="1" max="1" chance="8" /> <!-- Augmenting Stone: Accessory -->
+			<item id="97787" min="1" max="1" chance="8" /> <!-- Augmenting Stone: Special Equipment -->
+			<item id="94188" min="1" max="1" chance="8" /> <!-- Augmenting Stone: Armor -->
+			<item id="94186" min="1" max="1" chance="8" /> <!-- Augmenting Stone: Weapon -->
+			<item id="98039" min="1" max="1" chance="1" /> <!-- Transcendent Upgrade Stone -->
+			<item id="93255" min="1" max="1" chance="3.5" /> <!-- Improved Scroll: Enchant Weapon -->
+			<item id="93256" min="1" max="1" chance="3.5" /> <!-- Improved Scroll: Enchant Armor -->
+			<item id="93257" min="1" max="1" chance="5" /> <!-- Cursed Scroll: Enchant Weapon -->
+			<item id="93258" min="1" max="1" chance="5" /> <!-- Cursed Scroll: Enchant Armor -->
+			<item id="729" min="1" max="1" chance="10" /> <!-- Scroll: Enchant Weapon -->
+			<item id="730" min="1" max="1" chance="10" /> <!-- Scroll: Enchant Armor -->
 		</capsuled_items>
 	</item>
 	<item id="107038" name="Defeated Awakened Head Trophy I" additionalName="Sealed" type="EtcItem">
@@ -537,16 +550,27 @@
 		<set name="is_sellable" val="false" />
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="ExtractableItems" />
-		<set name="extractableCountMin" val="2" />
-		<set name="extractableCountMax" val="2" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
 		<capsuled_items>
-			<item id="92314" min="50" max="150" chance="100" />
-			<item id="101531" min="1" max="2" chance="16.6667" />
-			<item id="98040" min="1" max="1" chance="16.6667" />
-			<item id="94328" min="5" max="5" chance="16.6667" />
-			<item id="94208" min="1" max="2" chance="16.6667" />
-			<item id="97339" min="1" max="2" chance="16.6667" />
-			<item id="105834" min="1" max="1" chance="16.6667" />
+			<item id="105271" min="1" max="1" chance="14" /> <!-- Common Spellbook -->
+			<item id="97442" min="1" max="1" chance="3.5" /> <!-- Blessed Augmenting Stone: Accessory -->
+			<item id="97789" min="1" max="1" chance="3.5" /> <!-- Blessed Augmenting Stone: Special Equipment -->
+			<item id="97440" min="1" max="1" chance="3.5" /> <!-- Blessed Augmenting Stone: Armor -->
+			<item id="97439" min="1" max="1" chance="3.5" /> <!-- Blessed Augmenting Stone: Weapon -->
+			<item id="94423" min="1" max="1" chance="7" /> <!-- Augmenting Stone: Accessory -->
+			<item id="97787" min="1" max="1" chance="7" /> <!-- Augmenting Stone: Special Equipment -->
+			<item id="94188" min="1" max="1" chance="7" /> <!-- Augmenting Stone: Armor -->
+			<item id="94186" min="1" max="1" chance="7" /> <!-- Augmenting Stone: Weapon -->
+			<item id="98039" min="1" max="1" chance="1.5" /> <!-- Transcendent Upgrade Stone -->
+			<item id="93255" min="1" max="1" chance="3" /> <!-- Improved Scroll: Enchant Weapon -->
+			<item id="93256" min="1" max="1" chance="3" /> <!-- Improved Scroll: Enchant Armor -->
+			<item id="93257" min="1" max="1" chance="4.5" /> <!-- Cursed Scroll: Enchant Weapon -->
+			<item id="93258" min="1" max="1" chance="4.5" /> <!-- Cursed Scroll: Enchant Armor -->
+			<item id="729" min="1" max="1" chance="8.5" /> <!-- Scroll: Enchant Weapon -->
+			<item id="730" min="1" max="1" chance="8.5" /> <!-- Scroll: Enchant Armor -->
+			<item id="95783" min="1" max="1" chance="5.25" /> <!-- Aden's Soul Crystal Lv. 1 - Weapon -->
+			<item id="96901" min="1" max="1" chance="5.25" /> <!-- Aden's Soul Crystal Lv. 1 - Armor -->
 		</capsuled_items>
 	</item>
 	<item id="107039" name="Defeated Awakened Head Trophy II" additionalName="Sealed" type="EtcItem">
@@ -559,16 +583,28 @@
 		<set name="is_sellable" val="false" />
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="ExtractableItems" />
-		<set name="extractableCountMin" val="2" />
-		<set name="extractableCountMax" val="2" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
 		<capsuled_items>
-			<item id="92314" min="50" max="150" chance="100" />
-			<item id="101531" min="1" max="2" chance="16.6667" />
-			<item id="98040" min="1" max="1" chance="16.6667" />
-			<item id="94328" min="5" max="5" chance="16.6667" />
-			<item id="94208" min="1" max="2" chance="16.6667" />
-			<item id="97339" min="1" max="2" chance="16.6667" />
-			<item id="105834" min="1" max="1" chance="16.6667" />
+			<item id="105275" min="1" max="1" chance="6" /> <!-- Enhanced Spellbook -->
+			<item id="105271" min="1" max="1" chance="12" /> <!-- Common Spellbook -->
+			<item id="97442" min="1" max="1" chance="3.5" /> <!-- Blessed Augmenting Stone: Accessory -->
+			<item id="97789" min="1" max="1" chance="3.5" /> <!-- Blessed Augmenting Stone: Special Equipment -->
+			<item id="97440" min="1" max="1" chance="3.5" /> <!-- Blessed Augmenting Stone: Armor -->
+			<item id="97439" min="1" max="1" chance="3.5" /> <!-- Blessed Augmenting Stone: Weapon -->
+			<item id="94423" min="1" max="1" chance="6.5" /> <!-- Augmenting Stone: Accessory -->
+			<item id="97787" min="1" max="1" chance="6.5" /> <!-- Augmenting Stone: Special Equipment -->
+			<item id="94188" min="1" max="1" chance="6.5" /> <!-- Augmenting Stone: Armor -->
+			<item id="94186" min="1" max="1" chance="6.5" /> <!-- Augmenting Stone: Weapon -->
+			<item id="98039" min="1" max="1" chance="1.5" /> <!-- Transcendent Upgrade Stone -->
+			<item id="93255" min="1" max="1" chance="3" /> <!-- Improved Scroll: Enchant Weapon -->
+			<item id="93256" min="1" max="1" chance="3" /> <!-- Improved Scroll: Enchant Armor -->
+			<item id="93257" min="1" max="1" chance="4" /> <!-- Cursed Scroll: Enchant Weapon -->
+			<item id="93258" min="1" max="1" chance="4" /> <!-- Cursed Scroll: Enchant Armor -->
+			<item id="729" min="1" max="1" chance="8" /> <!-- Scroll: Enchant Weapon -->
+			<item id="730" min="1" max="1" chance="8" /> <!-- Scroll: Enchant Armor -->
+			<item id="95783" min="1" max="1" chance="5.25" /> <!-- Aden's Soul Crystal Lv. 1 - Weapon -->
+			<item id="96901" min="1" max="1" chance="5.25" /> <!-- Aden's Soul Crystal Lv. 1 - Armor -->
 		</capsuled_items>
 	</item>
 	<item id="107040" name="Defeated Awakened Head Trophy III" additionalName="Sealed" type="EtcItem">
@@ -581,16 +617,29 @@
 		<set name="is_sellable" val="false" />
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="ExtractableItems" />
-		<set name="extractableCountMin" val="2" />
-		<set name="extractableCountMax" val="2" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
 		<capsuled_items>
-			<item id="92314" min="50" max="150" chance="100" />
-			<item id="101531" min="1" max="2" chance="16.6667" />
-			<item id="98040" min="1" max="1" chance="16.6667" />
-			<item id="94328" min="5" max="5" chance="16.6667" />
-			<item id="94208" min="1" max="2" chance="16.6667" />
-			<item id="97339" min="1" max="2" chance="16.6667" />
-			<item id="105834" min="1" max="1" chance="16.6667" />
+			<item id="105279" min="1" max="1" chance="2.5" /> <!-- Superior Spellbook -->
+			<item id="105275" min="1" max="1" chance="6" /> <!-- Enhanced Spellbook -->
+			<item id="105271" min="1" max="1" chance="11" /> <!-- Common Spellbook -->
+			<item id="97442" min="1" max="1" chance="3.5" /> <!-- Blessed Augmenting Stone: Accessory -->
+			<item id="97789" min="1" max="1" chance="3.5" /> <!-- Blessed Augmenting Stone: Special Equipment -->
+			<item id="97440" min="1" max="1" chance="3.5" /> <!-- Blessed Augmenting Stone: Armor -->
+			<item id="97439" min="1" max="1" chance="3.5" /> <!-- Blessed Augmenting Stone: Weapon -->
+			<item id="94423" min="1" max="1" chance="6.5" /> <!-- Augmenting Stone: Accessory -->
+			<item id="97787" min="1" max="1" chance="6.5" /> <!-- Augmenting Stone: Special Equipment -->
+			<item id="94188" min="1" max="1" chance="6.5" /> <!-- Augmenting Stone: Armor -->
+			<item id="94186" min="1" max="1" chance="6.5" /> <!-- Augmenting Stone: Weapon -->
+			<item id="98039" min="1" max="1" chance="2" /> <!-- Transcendent Upgrade Stone -->
+			<item id="93255" min="1" max="1" chance="3" /> <!-- Improved Scroll: Enchant Weapon -->
+			<item id="93256" min="1" max="1" chance="3" /> <!-- Improved Scroll: Enchant Armor -->
+			<item id="93257" min="1" max="1" chance="4" /> <!-- Cursed Scroll: Enchant Weapon -->
+			<item id="93258" min="1" max="1" chance="4" /> <!-- Cursed Scroll: Enchant Armor -->
+			<item id="729" min="1" max="1" chance="7.25" /> <!-- Scroll: Enchant Weapon -->
+			<item id="730" min="1" max="1" chance="7.25" /> <!-- Scroll: Enchant Armor -->
+			<item id="95783" min="2" max="2" chance="5" /> <!-- Aden's Soul Crystal Lv. 1 - Weapon -->
+			<item id="96901" min="2" max="2" chance="5" /> <!-- Aden's Soul Crystal Lv. 1 - Armor -->
 		</capsuled_items>
 	</item>
 	<item id="107041" name="Defeated Awakened Head Trophy IV" additionalName="Sealed" type="EtcItem">
@@ -603,16 +652,30 @@
 		<set name="is_sellable" val="false" />
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="ExtractableItems" />
-		<set name="extractableCountMin" val="2" />
-		<set name="extractableCountMax" val="2" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
 		<capsuled_items>
-			<item id="92314" min="50" max="150" chance="100" />
-			<item id="101531" min="1" max="2" chance="16.6667" />
-			<item id="98040" min="1" max="1" chance="16.6667" />
-			<item id="94328" min="5" max="5" chance="16.6667" />
-			<item id="94208" min="1" max="2" chance="16.6667" />
-			<item id="97339" min="1" max="2" chance="16.6667" />
-			<item id="105834" min="1" max="1" chance="16.6667" />
+			<item id="105283" min="1" max="1" chance="1" /> <!-- Rare Spellbook -->
+			<item id="105279" min="1" max="1" chance="3" /> <!-- Superior Spellbook -->
+			<item id="105275" min="1" max="1" chance="6.5" /> <!-- Enhanced Spellbook -->
+			<item id="105271" min="1" max="1" chance="10.5" /> <!-- Common Spellbook -->
+			<item id="97442" min="1" max="1" chance="3.5" /> <!-- Blessed Augmenting Stone: Accessory -->
+			<item id="97789" min="1" max="1" chance="3.5" /> <!-- Blessed Augmenting Stone: Special Equipment -->
+			<item id="97440" min="1" max="1" chance="3.5" /> <!-- Blessed Augmenting Stone: Armor -->
+			<item id="97439" min="1" max="1" chance="3.5" /> <!-- Blessed Augmenting Stone: Weapon -->
+			<item id="94423" min="1" max="1" chance="6" /> <!-- Augmenting Stone: Accessory -->
+			<item id="97787" min="1" max="1" chance="6" /> <!-- Augmenting Stone: Special Equipment -->
+			<item id="94188" min="1" max="1" chance="6" /> <!-- Augmenting Stone: Armor -->
+			<item id="94186" min="1" max="1" chance="6" /> <!-- Augmenting Stone: Weapon -->
+			<item id="98039" min="1" max="1" chance="2.5" /> <!-- Transcendent Upgrade Stone -->
+			<item id="93255" min="1" max="1" chance="3" /> <!-- Improved Scroll: Enchant Weapon -->
+			<item id="93256" min="1" max="1" chance="3" /> <!-- Improved Scroll: Enchant Armor -->
+			<item id="93257" min="1" max="1" chance="4" /> <!-- Cursed Scroll: Enchant Weapon -->
+			<item id="93258" min="1" max="1" chance="4" /> <!-- Cursed Scroll: Enchant Armor -->
+			<item id="729" min="1" max="1" chance="7.25" /> <!-- Scroll: Enchant Weapon -->
+			<item id="730" min="1" max="1" chance="7.25" /> <!-- Scroll: Enchant Armor -->
+			<item id="95783" min="2" max="2" chance="5" /> <!-- Aden's Soul Crystal Lv. 1 - Weapon -->
+			<item id="96901" min="2" max="2" chance="5" /> <!-- Aden's Soul Crystal Lv. 1 - Armor -->
 		</capsuled_items>
 	</item>
 	<item id="107042" name="Defeated Awakened Head Trophy V" additionalName="Sealed" type="EtcItem">
@@ -625,16 +688,30 @@
 		<set name="is_sellable" val="false" />
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="ExtractableItems" />
-		<set name="extractableCountMin" val="2" />
-		<set name="extractableCountMax" val="2" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
 		<capsuled_items>
-			<item id="92314" min="50" max="150" chance="100" />
-			<item id="101531" min="1" max="2" chance="16.6667" />
-			<item id="98040" min="1" max="1" chance="16.6667" />
-			<item id="94328" min="5" max="5" chance="16.6667" />
-			<item id="94208" min="1" max="2" chance="16.6667" />
-			<item id="97339" min="1" max="2" chance="16.6667" />
-			<item id="105834" min="1" max="1" chance="16.6667" />
+			<item id="105283" min="1" max="1" chance="1.5" /> <!-- Rare Spellbook -->
+			<item id="105279" min="1" max="1" chance="3.5" /> <!-- Superior Spellbook -->
+			<item id="105275" min="1" max="1" chance="7" /> <!-- Enhanced Spellbook -->
+			<item id="105271" min="1" max="1" chance="10" /> <!-- Common Spellbook -->
+			<item id="97442" min="1" max="1" chance="4" /> <!-- Blessed Augmenting Stone: Accessory -->
+			<item id="97789" min="1" max="1" chance="4" /> <!-- Blessed Augmenting Stone: Special Equipment -->
+			<item id="97440" min="1" max="1" chance="4" /> <!-- Blessed Augmenting Stone: Armor -->
+			<item id="97439" min="1" max="1" chance="4" /> <!-- Blessed Augmenting Stone: Weapon -->
+			<item id="94423" min="1" max="1" chance="5.5" /> <!-- Augmenting Stone: Accessory -->
+			<item id="97787" min="1" max="1" chance="5.5" /> <!-- Augmenting Stone: Special Equipment -->
+			<item id="94188" min="1" max="1" chance="5.5" /> <!-- Augmenting Stone: Armor -->
+			<item id="94186" min="1" max="1" chance="5.5" /> <!-- Augmenting Stone: Weapon -->
+			<item id="98039" min="1" max="1" chance="3" /> <!-- Transcendent Upgrade Stone -->
+			<item id="93255" min="1" max="1" chance="3.25" /> <!-- Improved Scroll: Enchant Weapon -->
+			<item id="93256" min="1" max="1" chance="3.25" /> <!-- Improved Scroll: Enchant Armor -->
+			<item id="93257" min="1" max="1" chance="4" /> <!-- Cursed Scroll: Enchant Weapon -->
+			<item id="93258" min="1" max="1" chance="4" /> <!-- Cursed Scroll: Enchant Armor -->
+			<item id="729" min="1" max="1" chance="6.25" /> <!-- Scroll: Enchant Weapon -->
+			<item id="730" min="1" max="1" chance="6.25" /> <!-- Scroll: Enchant Armor -->
+			<item id="95783" min="3" max="3" chance="5" /> <!-- Aden's Soul Crystal Lv. 1 - Weapon -->
+			<item id="96901" min="3" max="3" chance="5" /> <!-- Aden's Soul Crystal Lv. 1 - Armor -->
 		</capsuled_items>
 	</item>
 	<item id="107043" name="Defeated Awakened Head Trophy VI" additionalName="Sealed" type="EtcItem">
@@ -647,16 +724,30 @@
 		<set name="is_sellable" val="false" />
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="ExtractableItems" />
-		<set name="extractableCountMin" val="2" />
-		<set name="extractableCountMax" val="2" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
 		<capsuled_items>
-			<item id="92314" min="50" max="150" chance="100" />
-			<item id="101531" min="1" max="2" chance="16.6667" />
-			<item id="98040" min="1" max="1" chance="16.6667" />
-			<item id="94328" min="5" max="5" chance="16.6667" />
-			<item id="94208" min="1" max="2" chance="16.6667" />
-			<item id="97339" min="1" max="2" chance="16.6667" />
-			<item id="105834" min="1" max="1" chance="16.6667" />
+			<item id="105283" min="1" max="1" chance="2" /> <!-- Rare Spellbook -->
+			<item id="105279" min="1" max="1" chance="4" /> <!-- Superior Spellbook -->
+			<item id="105275" min="1" max="1" chance="7.5" /> <!-- Enhanced Spellbook -->
+			<item id="105271" min="1" max="1" chance="9.5" /> <!-- Common Spellbook -->
+			<item id="97442" min="1" max="1" chance="4.5" /> <!-- Blessed Augmenting Stone: Accessory -->
+			<item id="97789" min="1" max="1" chance="4.5" /> <!-- Blessed Augmenting Stone: Special Equipment -->
+			<item id="97440" min="1" max="1" chance="4.5" /> <!-- Blessed Augmenting Stone: Armor -->
+			<item id="97439" min="1" max="1" chance="4.5" /> <!-- Blessed Augmenting Stone: Weapon -->
+			<item id="94423" min="1" max="1" chance="5" /> <!-- Augmenting Stone: Accessory -->
+			<item id="97787" min="1" max="1" chance="5" /> <!-- Augmenting Stone: Special Equipment -->
+			<item id="94188" min="1" max="1" chance="5" /> <!-- Augmenting Stone: Armor -->
+			<item id="94186" min="1" max="1" chance="5" /> <!-- Augmenting Stone: Weapon -->
+			<item id="98039" min="1" max="1" chance="3.5" /> <!-- Transcendent Upgrade Stone -->
+			<item id="93255" min="1" max="1" chance="3.5" /> <!-- Improved Scroll: Enchant Weapon -->
+			<item id="93256" min="1" max="1" chance="3.5" /> <!-- Improved Scroll: Enchant Armor -->
+			<item id="93257" min="1" max="1" chance="4" /> <!-- Cursed Scroll: Enchant Weapon -->
+			<item id="93258" min="1" max="1" chance="4" /> <!-- Cursed Scroll: Enchant Armor -->
+			<item id="729" min="1" max="1" chance="5.25" /> <!-- Scroll: Enchant Weapon -->
+			<item id="730" min="1" max="1" chance="5.25" /> <!-- Scroll: Enchant Armor -->
+			<item id="95783" min="3" max="3" chance="5" /> <!-- Aden's Soul Crystal Lv. 1 - Weapon -->
+			<item id="96901" min="3" max="3" chance="5" /> <!-- Aden's Soul Crystal Lv. 1 - Armor -->
 		</capsuled_items>
 	</item>
 	<item id="107044" name="Lucky Sack: Dragon Doll (Enhanced - Rare) (Time-limited)" additionalName="Sealed" type="EtcItem">

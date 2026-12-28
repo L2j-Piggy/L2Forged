@@ -40679,6 +40679,15 @@ public class NpcStringId
 	@ClientString(id = 1806417, message = "Ruined Sanctuary")
 	public static NpcStringId RUINED_SANCTUARY;
 	
+	@ClientString(id = 1806427, message = "Broken Hammer's Vanguard")
+	public static NpcStringId BROKEN_HAMMER_S_VANGUARD;
+	
+	@ClientString(id = 1806428, message = "Broken Hammer's Vanguard has invaded the Abandoned Coal Mines.")
+	public static NpcStringId BROKEN_HAMMER_S_VANGUARD_HAS_INVADED_THE_ABANDONED_COAL_MINES;
+	
+	@ClientString(id = 1806429, message = "The Legion of Darkness has appeared in the Abandoned Coal Mines.")
+	public static NpcStringId THE_LEGION_OF_DARKNESS_HAS_APPEARED_IN_THE_ABANDONED_COAL_MINES;
+	
 	@ClientString(id = 1810363, message = "You are too far from the corpse.")
 	public static NpcStringId YOU_ARE_TOO_FAR_FROM_THE_CORPSE;
 	

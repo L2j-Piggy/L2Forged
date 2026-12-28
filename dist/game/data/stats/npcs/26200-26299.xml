@@ -304,6 +304,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="55000" sp="550" attributeExp="2500" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="8849758.25204919" hpRegen="10.2" mp="23928" mpRegen="3.6" />
 			<attack physical="6668" magical="4552" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -328,6 +329,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="55000" sp="550" attributeExp="2500" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="8849758.25204919" hpRegen="10.2" mp="23928" mpRegen="3.6" />
 			<attack physical="6668" magical="4552" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -353,6 +355,7 @@
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
 		<equipment rhand="15302" /> <!-- Transparent Bow (NPC) - Not Available -->
+		<acquire exp="55000" sp="550" attributeExp="2500" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="8849758.25204919" hpRegen="10.2" mp="23928" mpRegen="3.6" />
 			<attack physical="6668" magical="4552" random="5" critical="8" accuracy="0" attackSpeed="253" type="BOW" range="1100" distance="10" width="0" />
@@ -377,6 +380,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="2200000" sp="22000" attributeExp="22000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="141596132.032787" hpRegen="10.2" mp="23928" mpRegen="3.6" />
 			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -401,6 +405,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="2200000" sp="22000" attributeExp="22000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="141596132.032787" hpRegen="10.2" mp="23928" mpRegen="3.6" />
 			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -425,6 +430,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="2200000" sp="22000" attributeExp="22000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="246184184.102459" hpRegen="10.2" mp="25074" mpRegen="3.6" />
 			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -449,10 +455,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="2600000" sp="26000" attributeExp="26000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="347554142.262295" hpRegen="10.2" mp="25848" mpRegen="3.6" />
-			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="9532" magical="418" />
+			<attack physical="14444" magical="9860" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="4180" />
 			<speed>
 				<walk ground="190" />
 				<run ground="450" />
@@ -473,10 +480,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="3100000" sp="31000" attributeExp="31000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="536348984.972678" hpRegen="10.2" mp="25848" mpRegen="3.6" />
 			<attack physical="15552" magical="10616" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="1064" magical="4432" />
+			<defence physical="10640" magical="4432" />
 			<speed>
 				<walk ground="190" />
 				<run ground="450" />
@@ -497,6 +505,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="2200000" sp="22000" attributeExp="22000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="246184184.102459" hpRegen="10.2" mp="25074" mpRegen="3.6" />
 			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -521,10 +530,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="2600000" sp="26000" attributeExp="26000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="347554142.262295" hpRegen="10.2" mp="25848" mpRegen="3.6" />
-			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="9532" magical="418" />
+			<attack physical="14444" magical="9860" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="4180" />
 			<speed>
 				<walk ground="60" />
 				<run ground="120" />
@@ -545,10 +555,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="3100000" sp="31000" attributeExp="31000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="536348984.972678" hpRegen="10.2" mp="25848" mpRegen="3.6" />
 			<attack physical="15552" magical="10616" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="1064" magical="4432" />
+			<defence physical="10640" magical="4432" />
 			<speed>
 				<walk ground="60" />
 				<run ground="120" />
@@ -569,6 +580,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="55000" sp="550" attributeExp="2500" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="4474242.82898457" hpRegen="10.2" mp="23928" mpRegen="3.6" />
 			<attack physical="6668" magical="4552" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -593,6 +605,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="55000" sp="550" attributeExp="2500" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="4474242.82898457" hpRegen="10.2" mp="23928" mpRegen="3.6" />
 			<attack physical="6668" magical="4552" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -618,6 +631,7 @@
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
 		<equipment rhand="15302" /> <!-- Transparent Bow (NPC) - Not Available -->
+		<acquire exp="55000" sp="550" attributeExp="2500" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="4474242.82898457" hpRegen="10.2" mp="23928" mpRegen="3.6" />
 			<attack physical="6668" magical="4552" random="5" critical="8" accuracy="0" attackSpeed="253" type="BOW" range="1100" distance="10" width="0" />
@@ -642,6 +656,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="2200000" sp="22000" attributeExp="22000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="27282666.8288646" hpRegen="10.2" mp="23928" mpRegen="3.6" />
 			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -666,6 +681,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="2200000" sp="22000" attributeExp="22000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="27282666.8288646" hpRegen="10.2" mp="23928" mpRegen="3.6" />
 			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -690,6 +706,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="2200000" sp="22000" attributeExp="22000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="49472569.1830079" hpRegen="10.2" mp="25074" mpRegen="3.6" />
 			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -714,10 +731,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="2600000" sp="26000" attributeExp="26000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="59525818.5357047" hpRegen="10.2" mp="25848" mpRegen="3.6" />
-			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="9532" magical="418" />
+			<attack physical="14444" magical="9860" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="4180" />
 			<speed>
 				<walk ground="190" />
 				<run ground="450" />
@@ -738,10 +756,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="3100000" sp="31000" attributeExp="31000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="82757422.7142227" hpRegen="10.2" mp="25848" mpRegen="3.6" />
 			<attack physical="15552" magical="10616" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="1064" magical="4432" />
+			<defence physical="10640" magical="4432" />
 			<speed>
 				<walk ground="190" />
 				<run ground="450" />
@@ -762,6 +781,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="2200000" sp="22000" attributeExp="22000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="49472569.1830079" hpRegen="10.2" mp="25074" mpRegen="3.6" />
 			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -786,10 +806,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="2600000" sp="26000" attributeExp="26000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="59525818.5357047" hpRegen="10.2" mp="25848" mpRegen="3.6" />
-			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="9532" magical="418" />
+			<attack physical="14444" magical="9860" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="4180" />
 			<speed>
 				<walk ground="60" />
 				<run ground="120" />
@@ -810,10 +831,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="3100000" sp="31000" attributeExp="31000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="82757422.7142227" hpRegen="10.2" mp="25848" mpRegen="3.6" />
 			<attack physical="15552" magical="10616" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="1064" magical="4432" />
+			<defence physical="10640" magical="4432" />
 			<speed>
 				<walk ground="60" />
 				<run ground="120" />
@@ -1064,10 +1086,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="3100000" sp="31000" attributeExp="31000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="295166667.061626" hpRegen="10.2" mp="25074" mpRegen="3.6" />
 			<attack physical="15552" magical="10616" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="1064" magical="4432" />
+			<defence physical="10640" magical="4432" />
 			<speed>
 				<walk ground="82" />
 				<run ground="140" />
@@ -1089,10 +1112,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="3100000" sp="31000" attributeExp="31000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="295166667.061626" hpRegen="10.2" mp="25074" mpRegen="3.6" />
 			<attack physical="15552" magical="10616" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="1064" magical="4432" />
+			<defence physical="10640" magical="4432" />
 			<speed>
 				<walk ground="100" />
 				<run ground="290" />
@@ -1114,10 +1138,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="3100000" sp="31000" attributeExp="31000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="295166667.061626" hpRegen="10.2" mp="25074" mpRegen="3.6" />
 			<attack physical="15552" magical="10616" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="1064" magical="4432" />
+			<defence physical="10640" magical="4432" />
 			<speed>
 				<walk ground="190" />
 				<run ground="450" />
@@ -1139,10 +1164,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="3100000" sp="31000" attributeExp="31000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="295166667.061626" hpRegen="10.2" mp="25074" mpRegen="3.6" />
 			<attack physical="15552" magical="10616" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="1064" magical="4432" />
+			<defence physical="10640" magical="4432" />
 			<speed>
 				<walk ground="190" />
 				<run ground="450" />
@@ -1164,9 +1190,10 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="3800000" sp="38000" attributeExp="38000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="1166666666.67757" hpRegen="10.2" mp="25074" mpRegen="3.6" />
-			<attack physical="1666" magical="11372" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<attack physical="16660" magical="11372" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
 			<defence physical="11748" magical="4684" />
 			<speed>
 				<walk ground="60" />
@@ -1289,10 +1316,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="65000" sp="650" attributeExp="3000" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="1640224.27856627" hpRegen="10.2" mp="2023.8" mpRegen="3.6" />
-			<attack physical="7222" magical="493" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="4766" magical="209" />
+			<attack physical="7222" magical="4930" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="4766" magical="2090" />
 			<speed>
 				<walk ground="55" />
 				<run ground="150" />
@@ -1313,10 +1341,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="65000" sp="650" attributeExp="3000" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="1640224.27856627" hpRegen="10.2" mp="2023.8" mpRegen="3.6" />
-			<attack physical="7222" magical="493" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="4766" magical="209" />
+			<attack physical="7222" magical="4930" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="4766" magical="2090" />
 			<speed>
 				<walk ground="55" />
 				<run ground="150" />
@@ -1338,10 +1367,11 @@
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
 		<equipment rhand="15302" /> <!-- Transparent Bow (NPC) - Not Available -->
+		<acquire exp="65000" sp="650" attributeExp="3000" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="1640224.27856627" hpRegen="10.2" mp="2023.8" mpRegen="3.6" />
-			<attack physical="7222" magical="493" random="5" critical="8" accuracy="0" attackSpeed="253" type="BOW" range="1100" distance="10" width="0" />
-			<defence physical="4766" magical="209" />
+			<attack physical="7222" magical="4930" random="5" critical="8" accuracy="0" attackSpeed="253" type="BOW" range="1100" distance="10" width="0" />
+			<defence physical="4766" magical="2090" />
 			<speed>
 				<walk ground="55" />
 				<run ground="120" />
@@ -1362,6 +1392,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>BUG</race>
 		<sex>MALE</sex>
+		<acquire exp="2400000" sp="24000" attributeExp="24000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="244444446.710774" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -1389,6 +1420,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="2400000" sp="24000" attributeExp="24000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="258024691.764868" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -1416,10 +1448,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
+		<acquire exp="2800000" sp="28000" attributeExp="28000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="271604943.814971" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
-			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="9532" magical="418" />
+			<attack physical="14444" magical="9860" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="4180" />
 			<speed>
 				<walk ground="55" />
 				<run ground="330" />
@@ -1443,10 +1476,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>BEAST</race>
 		<sex>MALE</sex>
+		<acquire exp="2800000" sp="28000" attributeExp="28000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="285185188.753959" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
-			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="9532" magical="418" />
+			<attack physical="14444" magical="9860" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="4180" />
 			<speed>
 				<walk ground="28" />
 				<run ground="210" />
@@ -1470,10 +1504,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>ELEMENTAL</race>
 		<sex>MALE</sex>
+		<acquire exp="2800000" sp="28000" attributeExp="28000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="298765434.043486" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
-			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="9532" magical="418" />
+			<attack physical="14444" magical="9860" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="4180" />
 			<speed>
 				<walk ground="60" />
 				<run ground="230" />
@@ -1497,10 +1532,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>HUMAN</race>
 		<sex>MALE</sex>
+		<acquire exp="3200000" sp="32000" attributeExp="32000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="312345679.57879" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="15552" magical="10616" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="1064" magical="4432" />
+			<defence physical="10640" magical="4432" />
 			<speed>
 				<walk ground="60" />
 				<run ground="230" />
@@ -1524,10 +1560,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>ANIMAL</race>
 		<sex>MALE</sex>
+		<acquire exp="3200000" sp="32000" attributeExp="32000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="325925926.516998" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="15552" magical="10616" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="1064" magical="4432" />
+			<defence physical="10640" magical="4432" />
 			<speed>
 				<walk ground="80" />
 				<run ground="230" />
@@ -1551,10 +1588,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>BEAST</race>
 		<sex>MALE</sex>
+		<acquire exp="3200000" sp="32000" attributeExp="32000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="339506173.455207" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="15552" magical="10616" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="1064" magical="4432" />
+			<defence physical="10640" magical="4432" />
 			<speed>
 				<walk ground="60" />
 				<run ground="230" />
@@ -1578,6 +1616,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>BUG</race>
 		<sex>MALE</sex>
+		<acquire exp="1600000" sp="16000" attributeExp="16000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="80000000.0844689" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
 			<attack physical="12228" magical="8348" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -1605,6 +1644,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>UNDEAD</race>
 		<sex>MALE</sex>
+		<acquire exp="1600000" sp="16000" attributeExp="16000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="89999999.4025145" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
 			<attack physical="12228" magical="8348" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -1632,6 +1672,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
+		<acquire exp="1900000" sp="19000" attributeExp="19000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="100000001.219418" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
 			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -1659,6 +1700,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>BEAST</race>
 		<sex>MALE</sex>
+		<acquire exp="1900000" sp="19000" attributeExp="19000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="110000000.472823" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
 			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -1686,6 +1728,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>ELEMENTAL</race>
 		<sex>MALE</sex>
+		<acquire exp="1900000" sp="19000" attributeExp="19000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="119999999.795244" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
 			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -1713,10 +1756,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>HUMAN</race>
 		<sex>MALE</sex>
+		<acquire exp="2200000" sp="22000" attributeExp="22000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="129999999.167744" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
-			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="9532" magical="418" />
+			<attack physical="14444" magical="9860" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="4180" />
 			<speed>
 				<walk ground="60" />
 				<run ground="230" />
@@ -1740,10 +1784,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>ANIMAL</race>
 		<sex>MALE</sex>
+		<acquire exp="2200000" sp="22000" attributeExp="22000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="139999999.103724" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
-			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="9532" magical="418" />
+			<attack physical="14444" magical="9860" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="4180" />
 			<speed>
 				<walk ground="80" />
 				<run ground="230" />
@@ -1767,10 +1812,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>BEAST</race>
 		<sex>MALE</sex>
+		<acquire exp="2200000" sp="22000" attributeExp="22000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="149999999.039704" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
-			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="9532" magical="418" />
+			<attack physical="14444" magical="9860" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="4180" />
 			<speed>
 				<walk ground="60" />
 				<run ground="230" />
@@ -1794,10 +1840,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>BUG</race>
 		<sex>MALE</sex>
+		<acquire exp="48000" sp="480" attributeExp="2400" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="1456750.32955542" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="5006" magical="3418" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="255" magical="1586" />
+			<defence physical="2550" magical="1586" />
 			<speed>
 				<walk ground="72" />
 				<run ground="200" />
@@ -1820,10 +1867,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>BUG</race>
 		<sex>MALE</sex>
+		<acquire exp="48000" sp="480" attributeExp="2400" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="1456750.32955542" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="5006" magical="3418" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="255" magical="1586" />
+			<defence physical="2550" magical="1586" />
 			<speed>
 				<walk ground="140" />
 				<run ground="200" />
@@ -1846,10 +1894,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>BUG</race>
 		<sex>MALE</sex>
+		<acquire exp="48000" sp="480" attributeExp="2400" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="1602425.36251096" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="5006" magical="3418" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="255" magical="1586" />
+			<defence physical="2550" magical="1586" />
 			<speed>
 				<walk ground="37" />
 				<run ground="200" />
@@ -1872,10 +1921,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>DEMONIC</race>
 		<sex>MALE</sex>
+		<acquire exp="48000" sp="480" attributeExp="2400" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="1602425.36251096" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="5006" magical="3418" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="255" magical="1586" />
+			<defence physical="2550" magical="1586" />
 			<speed>
 				<walk ground="50" />
 				<run ground="200" />
@@ -1898,10 +1948,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
+		<acquire exp="48000" sp="480" attributeExp="2400" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="1602425.36251096" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="5006" magical="3418" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="255" magical="1586" />
+			<defence physical="2550" magical="1586" />
 			<speed>
 				<walk ground="38" />
 				<run ground="200" />
@@ -1925,10 +1976,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="38446" /> <!-- Monster Only: Centaur Throwing Blade - Not Available -->
+		<acquire exp="48000" sp="480" attributeExp="2400" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="1602425.36251096" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="5006" magical="3418" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="255" magical="1586" />
+			<defence physical="2550" magical="1586" />
 			<speed>
 				<walk ground="40" />
 				<run ground="200" />
@@ -1951,9 +2003,10 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>BUG</race>
 		<sex>MALE</sex>
+		<acquire exp="56000" sp="560" attributeExp="2800" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="1893775.42842205" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
-			<attack physical="556" magical="3796" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<attack physical="5560" magical="3796" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
 			<defence physical="3104" magical="1712" />
 			<speed>
 				<walk ground="25" />
@@ -1977,9 +2030,10 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>PLANT</race>
 		<sex>MALE</sex>
+		<acquire exp="56000" sp="560" attributeExp="2800" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="1893775.42842205" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
-			<attack physical="556" magical="3796" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<attack physical="5560" magical="3796" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
 			<defence physical="3104" magical="1712" />
 			<speed>
 				<walk ground="30" />
@@ -2003,9 +2057,10 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>ELEMENTAL</race>
 		<sex>MALE</sex>
+		<acquire exp="56000" sp="560" attributeExp="2800" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="1893775.42842205" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
-			<attack physical="556" magical="3796" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<attack physical="5560" magical="3796" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
 			<defence physical="3104" magical="1712" />
 			<speed>
 				<walk ground="60" />
@@ -2029,6 +2084,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>ANIMAL</race>
 		<sex>MALE</sex>
+		<acquire exp="68000" sp="680" attributeExp="3200" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="2039450.46137759" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="6114" magical="4174" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -2055,6 +2111,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>BEAST</race>
 		<sex>MALE</sex>
+		<acquire exp="68000" sp="680" attributeExp="3200" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="2039450.46137759" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="6114" magical="4174" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />

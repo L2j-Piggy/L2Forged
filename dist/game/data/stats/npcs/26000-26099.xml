@@ -2091,10 +2091,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="77" /> <!-- Tsurugi -->
+		<acquire exp="1800000" sp="18000" attributeExp="18000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="11918866.3327262" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
-			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="8424" magical="3928" />
+			<vitals hp="23837732.67" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
+			<attack physical="20004" magical="13656" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="12636" magical="5892" />
 			<speed>
 				<walk ground="150" />
 				<run ground="320" />
@@ -2117,10 +2118,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="75" /> <!-- Caliburs -->
+		<acquire exp="1800000" sp="18000" attributeExp="18000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="15017771.579235" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
-			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="8424" magical="3928" />
+			<vitals hp="30035543.16" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
+			<attack physical="20004" magical="13656" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="12636" magical="5892" />
 			<speed>
 				<walk ground="150" />
 				<run ground="320" />
@@ -2143,10 +2145,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="186" /> <!-- Staff of Magic -->
+		<acquire exp="2100000" sp="21000" attributeExp="21000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="18355054.1523983" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
-			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="9532" magical="418" />
+			<vitals hp="36710108.30" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
+			<attack physical="21666" magical="14790" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="14298" magical="6270" />
 			<speed>
 				<walk ground="150" />
 				<run ground="330" />
@@ -2169,10 +2172,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="71" /> <!-- Flamberge -->
+		<acquire exp="2100000" sp="21000" attributeExp="21000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="21930714.0522162" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
-			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="9532" magical="418" />
+			<vitals hp="43861428.10" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
+			<attack physical="21666" magical="14790" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="14298" magical="6270" />
 			<speed>
 				<walk ground="150" />
 				<run ground="390" />
@@ -2195,10 +2199,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="72" /> <!-- Stormbringer -->
+		<acquire exp="2500000" sp="25000" attributeExp="25000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="25744751.2786886" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
-			<attack physical="15552" magical="10616" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="1064" magical="4432" />
+			<vitals hp="51489502.56" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
+			<attack physical="23328" magical="15924" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="15960" magical="6648" />
 			<speed>
 				<walk ground="150" />
 				<run ground="390" />
@@ -2220,10 +2225,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
+		<acquire exp="2500000" sp="25000" attributeExp="25000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="29797165.8318155" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
-			<attack physical="15552" magical="10616" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="1064" magical="4432" />
+			<vitals hp="59594331.66" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
+			<attack physical="23328" magical="15924" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="15960" magical="6648" />
 			<speed>
 				<walk ground="190" />
 				<run ground="350" />
@@ -2246,10 +2252,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="77" /> <!-- Tsurugi -->
+		<acquire exp="1500000" sp="15000" attributeExp="15000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="9535093.06618095" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
-			<attack physical="12228" magical="8348" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="7316" magical="3676" />
+			<vitals hp="19070186.13" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
+			<attack physical="18342" magical="12522" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="10974" magical="5514" />
 			<speed>
 				<walk ground="50" />
 				<run ground="120" />
@@ -2272,10 +2279,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="273" /> <!-- Compound Bow -->
+		<acquire exp="1800000" sp="18000" attributeExp="18000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="16090469.5491803" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
-			<attack physical="13336" magical="9104" random="5" critical="8" accuracy="0" attackSpeed="253" type="BOW" range="1100" distance="10" width="0" />
-			<defence physical="8424" magical="3928" />
+			<vitals hp="32180939.10" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
+			<attack physical="20004" magical="13656" random="5" critical="8" accuracy="0" attackSpeed="253" type="BOW" range="1100" distance="10" width="0" />
+			<defence physical="12636" magical="5892" />
 			<speed>
 				<walk ground="50" />
 				<run ground="170" />
@@ -2298,10 +2306,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="69" /> <!-- Bastard Sword -->
+		<acquire exp="2100000" sp="21000" attributeExp="21000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="23837732.6654524" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
-			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="9532" magical="418" />
+			<vitals hp="47675465.33" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
+			<attack physical="21666" magical="14790" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="14298" magical="6270" />
 			<speed>
 				<walk ground="50" />
 				<run ground="170" />
@@ -2324,10 +2333,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="75" /> <!-- Caliburs -->
+		<acquire exp="2500000" sp="25000" attributeExp="25000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="23837732.6654524" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
-			<attack physical="15552" magical="10616" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="1064" magical="4432" />
+			<vitals hp="47675465.33" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
+			<attack physical="23328" magical="15924" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="15960" magical="6648" />
 			<speed>
 				<walk ground="50" />
 				<run ground="170" />
@@ -2350,10 +2360,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="71" /> <!-- Flamberge -->
+		<acquire exp="1500000" sp="15000" attributeExp="15000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="9535093.06618095" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
-			<attack physical="12228" magical="8348" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="7316" magical="3676" />
+			<vitals hp="19070186.13" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
+			<attack physical="18342" magical="12522" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="10974" magical="5514" />
 			<speed>
 				<walk ground="70" />
 				<run ground="170" />
@@ -2376,10 +2387,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="186" /> <!-- Staff of Magic -->
+		<acquire exp="1800000" sp="18000" attributeExp="18000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="16090469.5491803" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
-			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="8424" magical="3928" />
+			<vitals hp="32180939.10" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
+			<attack physical="20004" magical="13656" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="12636" magical="5892" />
 			<speed>
 				<walk ground="70" />
 				<run ground="180" />
@@ -2402,10 +2414,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="121" /> <!-- Sword of Watershadow -->
+		<acquire exp="2100000" sp="21000" attributeExp="21000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="23837732.6654524" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
-			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="9532" magical="418" />
+			<vitals hp="47675465.33" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
+			<attack physical="21666" magical="14790" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="14298" magical="6270" />
 			<speed>
 				<walk ground="70" />
 				<run ground="190" />
@@ -2428,10 +2441,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="128" /> <!-- Knight's Sword -->
+		<acquire exp="2500000" sp="25000" attributeExp="25000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="23837732.6654524" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
-			<attack physical="15552" magical="10616" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="1064" magical="4432" />
+			<vitals hp="47675465.33" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
+			<attack physical="23328" magical="15924" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="15960" magical="6648" />
 			<speed>
 				<walk ground="67" />
 				<run ground="170" />
@@ -2453,10 +2467,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
+		<acquire exp="1500000" sp="15000" attributeExp="15000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="9535093.06618095" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
-			<attack physical="12228" magical="8348" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="7316" magical="3676" />
+			<vitals hp="19070186.13" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
+			<attack physical="18342" magical="12522" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="10974" magical="5514" />
 			<speed>
 				<walk ground="60" />
 				<run ground="174" />
@@ -2478,10 +2493,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
+		<acquire exp="1800000" sp="18000" attributeExp="18000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="16090469.5491803" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
-			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="8424" magical="3928" />
+			<vitals hp="32180939.10" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
+			<attack physical="20004" magical="13656" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="12636" magical="5892" />
 			<speed>
 				<walk ground="49" />
 				<run ground="174" />
@@ -2504,10 +2520,11 @@
 		<race>DIVINE</race>
 		<sex>MALE</sex>
 		<equipment rhand="148" /> <!-- Sword of Valhalla -->
+		<acquire exp="2100000" sp="21000" attributeExp="21000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="23837732.6654524" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
-			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="9532" magical="418" />
+			<vitals hp="47675465.33" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
+			<attack physical="21666" magical="14790" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="14298" magical="6270" />
 			<speed>
 				<walk ground="50" />
 				<run ground="174" />
@@ -2529,10 +2546,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
+		<acquire exp="2500000" sp="25000" attributeExp="25000" />
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="23837732.6654524" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
-			<attack physical="15552" magical="10616" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="1064" magical="4432" />
+			<vitals hp="47675465.33" hpRegen="10.2" mp="1411.35" mpRegen="3.6" />
+			<attack physical="23328" magical="15924" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="15960" magical="6648" />
 			<speed>
 				<walk ground="60" />
 				<run ground="174" />
@@ -2555,10 +2573,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="9" /> <!-- Cedar Staff -->
+		<acquire exp="45000" sp="450" attributeExp="2000" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="2622150.59319976" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
-			<attack physical="7222" magical="493" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="4766" magical="209" />
+			<attack physical="7222" magical="4930" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="4766" magical="2090" />
 			<speed>
 				<walk ground="70" />
 				<run ground="170" />
@@ -2580,10 +2599,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="79" /> <!-- Damascus Sword -->
+		<acquire exp="45000" sp="450" attributeExp="2000" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="2622150.59319976" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
-			<attack physical="7222" magical="493" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="4766" magical="209" />
+			<attack physical="7222" magical="4930" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="4766" magical="2090" />
 			<speed>
 				<walk ground="70" />
 				<run ground="190" />
@@ -2605,6 +2625,7 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="273" /> <!-- Compound Bow -->
+		<acquire exp="40000" sp="400" attributeExp="1800" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="2383773.26654524" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="6668" magical="4552" random="5" critical="8" accuracy="0" attackSpeed="253" type="BOW" range="1100" distance="10" width="0" />
@@ -2630,6 +2651,7 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="69" /> <!-- Bastard Sword -->
+		<acquire exp="40000" sp="400" attributeExp="1800" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="2383773.26654524" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="6668" magical="4552" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -2655,6 +2677,7 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="77" /> <!-- Tsurugi -->
+		<acquire exp="40000" sp="400" attributeExp="1800" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="2383773.26654524" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="6668" magical="4552" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -2679,10 +2702,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
+		<acquire exp="52000" sp="520" attributeExp="2300" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="3098905.24650881" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="7776" magical="5308" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="532" magical="2216" />
+			<defence physical="5320" magical="2216" />
 			<speed>
 				<walk ground="60" />
 				<run ground="174" />
@@ -2703,10 +2727,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
+		<acquire exp="52000" sp="520" attributeExp="2300" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="3098905.24650881" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="7776" magical="5308" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="532" magical="2216" />
+			<defence physical="5320" magical="2216" />
 			<speed>
 				<walk ground="60" />
 				<run ground="174" />
@@ -2728,6 +2753,7 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="77" /> <!-- Tsurugi -->
+		<acquire exp="35000" sp="350" attributeExp="1500" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="2383773.26654524" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="6114" magical="4174" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -2753,6 +2779,7 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="273" /> <!-- Compound Bow -->
+		<acquire exp="40000" sp="400" attributeExp="1800" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="2622150.59319976" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="6668" magical="4552" random="5" critical="8" accuracy="0" attackSpeed="253" type="BOW" range="1100" distance="10" width="0" />
@@ -2778,10 +2805,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="69" /> <!-- Bastard Sword -->
+		<acquire exp="45000" sp="450" attributeExp="2000" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="3098905.24650881" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
-			<attack physical="7222" magical="493" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="4766" magical="209" />
+			<attack physical="7222" magical="4930" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="4766" magical="2090" />
 			<speed>
 				<walk ground="50" />
 				<run ground="170" />
@@ -2803,10 +2831,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="75" /> <!-- Caliburs -->
+		<acquire exp="52000" sp="520" attributeExp="2300" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="3337282.57316333" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="7776" magical="5308" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="532" magical="2216" />
+			<defence physical="5320" magical="2216" />
 			<speed>
 				<walk ground="50" />
 				<run ground="170" />
@@ -2828,6 +2857,7 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="71" /> <!-- Flamberge -->
+		<acquire exp="35000" sp="350" attributeExp="1500" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="2383773.26654524" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="6114" magical="4174" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -2853,6 +2883,7 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="186" /> <!-- Staff of Magic -->
+		<acquire exp="40000" sp="400" attributeExp="1800" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="2622150.59319976" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="6668" magical="4552" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -2878,10 +2909,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="121" /> <!-- Sword of Watershadow -->
+		<acquire exp="45000" sp="450" attributeExp="2000" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="3098905.24650881" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
-			<attack physical="7222" magical="493" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="4766" magical="209" />
+			<attack physical="7222" magical="4930" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="4766" magical="2090" />
 			<speed>
 				<walk ground="70" />
 				<run ground="190" />
@@ -2903,10 +2935,11 @@
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="128" /> <!-- Knight's Sword -->
+		<acquire exp="52000" sp="520" attributeExp="2300" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="3337282.57316333" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="7776" magical="5308" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="532" magical="2216" />
+			<defence physical="5320" magical="2216" />
 			<speed>
 				<walk ground="67" />
 				<run ground="170" />
@@ -2929,6 +2962,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
+		<acquire exp="40000" sp="400" attributeExp="1800" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="2383773.26654524" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="6668" magical="4552" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -2953,6 +2987,7 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
+		<acquire exp="40000" sp="400" attributeExp="1800" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="2622150.59319976" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="6668" magical="4552" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -2978,10 +3013,11 @@
 		<race>DIVINE</race>
 		<sex>MALE</sex>
 		<equipment rhand="148" /> <!-- Sword of Valhalla -->
+		<acquire exp="52000" sp="520" attributeExp="2300" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="3098905.24650881" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="7776" magical="5308" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="532" magical="2216" />
+			<defence physical="5320" magical="2216" />
 			<speed>
 				<walk ground="50" />
 				<run ground="174" />
@@ -3002,10 +3038,11 @@
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
+		<acquire exp="52000" sp="520" attributeExp="2300" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="3337282.57316333" hpRegen="10.2" mp="1881.8" mpRegen="3.6" />
 			<attack physical="7776" magical="5308" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="532" magical="2216" />
+			<defence physical="5320" magical="2216" />
 			<speed>
 				<walk ground="60" />
 				<run ground="174" />
