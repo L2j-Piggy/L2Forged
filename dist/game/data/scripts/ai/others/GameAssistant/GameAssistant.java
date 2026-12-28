@@ -37,6 +37,7 @@ import org.l2jmobius.gameserver.mechanics.events.annotations.RegisterType;
 import org.l2jmobius.gameserver.mechanics.events.holders.actor.player.OnPlayerBypass;
 import org.l2jmobius.gameserver.mechanics.script.Script;
 import org.l2jmobius.gameserver.network.SystemMessageId;
+import org.l2jmobius.gameserver.network.serverpackets.ExGetPremiumItemList;
 import org.l2jmobius.gameserver.network.serverpackets.ExPremiumManagerShowHtml;
 import org.l2jmobius.gameserver.network.serverpackets.NpcHtmlMessage;
 import org.l2jmobius.gameserver.network.serverpackets.PackageToList;
@@ -216,7 +217,16 @@ public class GameAssistant extends Script
 			}
 			case "Chat_Redeem":
 			{
-				player.sendMessage("There are no more dimensional items to be found.");
+				// The launcher shop adds rows while the player is online.
+				player.getPremiumItemList().restore();
+				if (player.getPremiumItemList().getItems().isEmpty())
+				{
+					player.sendPacket(SystemMessageId.THERE_ARE_NO_MORE_DIMENSIONAL_ITEMS_TO_BE_FOUND);
+				}
+				else
+				{
+					player.sendPacket(new ExGetPremiumItemList(player));
+				}
 				break;
 			}
 			case "Chat_Weapons":

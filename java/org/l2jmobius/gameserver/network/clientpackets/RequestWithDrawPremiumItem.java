@@ -16,12 +16,11 @@
  */
 package org.l2jmobius.gameserver.network.clientpackets;
 
-import org.l2jmobius.gameserver.config.GeneralConfig;
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.actor.holders.player.PremiumItemList;
 import org.l2jmobius.gameserver.entity.item.enums.ItemProcessType;
 import org.l2jmobius.gameserver.entity.item.holders.PremiumItem;
-import org.l2jmobius.gameserver.managers.PunishmentManager;
+import org.l2jmobius.gameserver.network.PacketLogger;
 import org.l2jmobius.gameserver.network.SystemMessageId;
 import org.l2jmobius.gameserver.network.serverpackets.ExGetPremiumItemList;
 
@@ -33,14 +32,13 @@ import org.l2jmobius.gameserver.network.serverpackets.ExGetPremiumItemList;
 public class RequestWithDrawPremiumItem extends ClientPacket
 {
 	private int _itemNum;
-	private int _charId;
 	private long _itemCount;
 	
 	@Override
 	protected void readImpl()
 	{
-		_itemNum = readInt();
-		_charId = readInt();
+		// Seen from the 591 client: 16 bytes, with no character id.
+		_itemNum = (int) readLong(); // The number sent by ExGetPremiumItemList.
 		_itemCount = readLong();
 	}
 	
@@ -56,14 +54,10 @@ public class RequestWithDrawPremiumItem extends ClientPacket
 		{
 			return;
 		}
-		else if (player.getObjectId() != _charId)
-		{
-			PunishmentManager.handleIllegalPlayerAction(player, "[RequestWithDrawPremiumItem] Incorrect owner, Player: " + player.getName(), GeneralConfig.DEFAULT_PUNISH);
-			return;
-		}
 		else if (player.getPremiumItemList().getItems().isEmpty())
 		{
-			PunishmentManager.handleIllegalPlayerAction(player, "[RequestWithDrawPremiumItem] Player: " + player.getName() + " try to get item with empty list!", GeneralConfig.DEFAULT_PUNISH);
+			// A second click on the last item.
+			player.sendPacket(SystemMessageId.THERE_ARE_NO_MORE_DIMENSIONAL_ITEMS_TO_BE_FOUND);
 			return;
 		}
 		else if ((player.getWeightPenalty() >= 3) || !player.isInventoryUnder90(false))
@@ -81,6 +75,7 @@ public class RequestWithDrawPremiumItem extends ClientPacket
 		final PremiumItem item = premiumItemList.getItems().get(_itemNum);
 		if (item == null)
 		{
+			PacketLogger.warning("RequestWithDrawPremiumItem: Player " + player.getName() + " asked for item number " + _itemNum + ", which is not in the list " + premiumItemList.getItems().keySet() + ".");
 			return;
 		}
 		else if (item.getCount() < _itemCount)

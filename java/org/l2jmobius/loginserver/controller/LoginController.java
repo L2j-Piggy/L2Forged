@@ -33,6 +33,7 @@ import java.util.ArrayList;
 import java.util.Base64;
 import java.util.Collection;
 import java.util.HashMap;
+import java.util.HexFormat;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
@@ -71,6 +72,9 @@ public class LoginController
 	private static final String ACCOUNT_IPS_UPDATE = "UPDATE accounts SET pcIp = ?, hop1 = ?, hop2 = ?, hop3 = ?, hop4 = ? WHERE login = ?";
 	private static final String ACCOUNT_IPAUTH_SELECT = "SELECT * FROM accounts_ipauth WHERE login = ?";
 	private static final String DELETE_EXPIRED_BAN = "DELETE FROM account_data WHERE account_name=? AND var='ban_temp' AND CAST(value AS UNSIGNED) <= CAST(? AS UNSIGNED)";
+	
+	private static final String TICKET_TAKE = "DELETE FROM launcher_tickets WHERE ticket=? AND login=? AND expires>?";
+	private static final String TICKET_PURGE = "DELETE FROM launcher_tickets WHERE expires<=?";
 	
 	/** Time before kicking the client if he didn't logged yet */
 	public static final int LOGIN_TIMEOUT = 5 * 60 * 1000; // 5 minutes.
@@ -212,6 +216,67 @@ public class LoginController
 	public AccountInfo retriveAccountInfo(String clientAddr, String login, String password)
 	{
 		return retriveAccountInfo(clientAddr, login, password, true);
+	}
+	
+	/**
+	 * Retrieves account information for a client opened by the launcher.<br>
+	 * The launcher service stores the SHA-256 of a single use ticket in {@code launcher_tickets}. Deleting the row is what spends it, so the same ticket can never enter twice.
+	 * @param clientAddr the connecting client IP address
+	 * @param login the account login name
+	 * @param ticket the single use ticket, sent in place of the password
+	 * @return the {@code AccountInfo} if the ticket was valid, or {@code null} otherwise
+	 */
+	public AccountInfo retriveAccountInfoByTicket(String clientAddr, String login, String ticket)
+	{
+		if (login.isEmpty() || ticket.isEmpty())
+		{
+			recordFailedLoginAttemp(clientAddr);
+			return null;
+		}
+		
+		try (Connection con = DatabaseFactory.getConnection())
+		{
+			final long currentTime = System.currentTimeMillis();
+			try (PreparedStatement ps = con.prepareStatement(TICKET_PURGE))
+			{
+				ps.setLong(1, currentTime);
+				ps.executeUpdate();
+			}
+			
+			final MessageDigest md = MessageDigest.getInstance("SHA-256");
+			final String hash = HexFormat.of().formatHex(md.digest(ticket.getBytes(StandardCharsets.UTF_8)));
+			try (PreparedStatement ps = con.prepareStatement(TICKET_TAKE))
+			{
+				ps.setString(1, hash);
+				ps.setString(2, login);
+				ps.setLong(3, currentTime);
+				if (ps.executeUpdate() != 1)
+				{
+					recordFailedLoginAttemp(clientAddr);
+					return null;
+				}
+			}
+			
+			try (PreparedStatement ps = con.prepareStatement(USER_INFO_SELECT))
+			{
+				ps.setString(1, Long.toString(currentTime));
+				ps.setString(2, login);
+				try (ResultSet rset = ps.executeQuery())
+				{
+					if (rset.next())
+					{
+						clearFailedLoginAttemps(clientAddr);
+						return new AccountInfo(rset.getString("login"), rset.getString("password"), rset.getInt("accessLevel"), rset.getInt("lastServer"));
+					}
+				}
+			}
+		}
+		catch (Exception e)
+		{
+			LOGGER.log(Level.WARNING, "Exception while checking launcher ticket for '" + login + "'!", e);
+		}
+		
+		return null;
 	}
 	
 	/**
