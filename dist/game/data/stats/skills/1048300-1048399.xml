@@ -423,7 +423,22 @@
 	<skill id="1048329" toLevel="1" name="Invincibility - Vallian">
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
+		<abnormalTime>30</abnormalTime>
+		<abnormalType>INVINCIBILITY_SPECIAL</abnormalType>
+		<abnormalVisualEffect>ULTIMATE_DEFENCE</abnormalVisualEffect>
+		<affectScope>SINGLE</affectScope>
+		<canBeDispelled>false</canBeDispelled>
+		<effectPoint>100</effectPoint>
 		<isMagic>1</isMagic>
+		<effects>
+			<effect name="DamageBlock">
+				<type>BLOCK_HP</type>
+			</effect>
+			<effect name="DamageBlock">
+				<type>BLOCK_MP</type>
+			</effect>
+			<effect name="DebuffBlock" />
+		</effects>
 	</skill>
 	<skill id="1048330" toLevel="2000" name="(Passive) NPC's Inflicted Damage Bonus">
 		<operateType>P</operateType>

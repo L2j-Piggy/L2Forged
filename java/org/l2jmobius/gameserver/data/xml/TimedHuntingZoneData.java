@@ -110,6 +110,8 @@ public class TimedHuntingZoneData implements IXmlReader
 							int entryFee = 10000;
 							int minLevel = 1;
 							int maxLevel = 999;
+							int minCombatPower = 0;
+							int maxCombatPower = Integer.MAX_VALUE;
 							int remainRefillTime = 3600;
 							int refillTimeMax = 3600;
 							boolean pvpZone = false;
@@ -174,6 +176,16 @@ public class TimedHuntingZoneData implements IXmlReader
 									case "maxLevel":
 									{
 										maxLevel = Integer.parseInt(zoneNode.getTextContent());
+										break;
+									}
+									case "minCombatPower":
+									{
+										minCombatPower = Integer.parseInt(zoneNode.getTextContent());
+										break;
+									}
+									case "maxCombatPower":
+									{
+										maxCombatPower = Integer.parseInt(zoneNode.getTextContent());
 										break;
 									}
 									case "remainRefillTime":
@@ -245,7 +257,7 @@ public class TimedHuntingZoneData implements IXmlReader
 								}
 							}
 							
-							_timedHuntingZoneData.put(id, new TimedHuntingZoneHolder(id, name, initialTime, maxAddedTime, resetDelay, entryItemId, entryFee, minLevel, maxLevel, remainRefillTime, refillTimeMax, pvpZone, noPvpZone, instanceId, soloInstance, weekly, useWorldPrefix, zonePremiumUserOnly, enterLocation, exitLocation, isEvenWeek, isSwapWeek, startTime, endTime));
+							_timedHuntingZoneData.put(id, new TimedHuntingZoneHolder(id, name, initialTime, maxAddedTime, resetDelay, entryItemId, entryFee, minLevel, maxLevel, minCombatPower, maxCombatPower, remainRefillTime, refillTimeMax, pvpZone, noPvpZone, instanceId, soloInstance, weekly, useWorldPrefix, zonePremiumUserOnly, enterLocation, exitLocation, isEvenWeek, isSwapWeek, startTime, endTime));
 						}
 					}
 				}

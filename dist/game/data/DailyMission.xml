@@ -951,6 +951,20 @@
 			<item id="103330" count="3" /> <!-- Golden Key (Time-limited) - Sealed -->
 		</items>
 	</reward>
+	<reward id="1558" reward_id="1558" name="Ruined Sanctuary Purification" requiredCompletion="1" dailyReset="true" duration="DAY" isOneTime="false" isMainClassOnly="false" isPerAccount="true">
+		<!-- Daily mission per account. A reward is given for defeating Ruined Sanctuary Overlord Vallian in the Ruined Sanctuary. -->
+		<handler name="monster">
+			<param name="minLevel">88</param>
+			<param name="maxLevel">99</param>
+			<param name="minPlayerLevel">88</param>
+			<param name="ids">26312,26313,26314,26315</param>
+		</handler>
+		<items>
+			<item id="97415" count="10" /> <!-- Red Lantern (Time-limited) - Sealed -->
+			<item id="106794" count="1" /> <!-- Ruined Sanctuary's Treasure Chest - Sealed -->
+			<item id="106880" count="1" /> <!-- Giran Warrior's Trophies (Time-limited) - Sealed -->
+		</items>
+	</reward>
 	<!--
 	<reward id="1536" reward_id="1536" name="Eliminate Invading Monsters" requiredCompletion="150" isOneTime="false">
 		Daily mission (once per account). A reward is given for teleporting to a monster-invaded hunting zone and killing 150 monsters there.

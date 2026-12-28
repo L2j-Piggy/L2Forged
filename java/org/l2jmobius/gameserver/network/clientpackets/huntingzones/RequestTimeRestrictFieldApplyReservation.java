@@ -142,6 +142,12 @@ public class RequestTimeRestrictFieldApplyReservation extends ClientPacket
 			player.sendPacket(new ExTimeRestrictFieldApplyReservation(_fieldId, false));
 			return;
 		}
+		if (!holder.matchesCombatPower(player))
+		{
+			player.sendMessage("Your Combat Power does not match this hunting zone tier.");
+			player.sendPacket(new ExTimeRestrictFieldApplyReservation(_fieldId, false));
+			return;
+		}
 		
 		final long currentTime = System.currentTimeMillis();
 		final int instanceId = holder.getInstanceId();

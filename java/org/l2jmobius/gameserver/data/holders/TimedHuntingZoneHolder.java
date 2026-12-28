@@ -26,6 +26,7 @@ import java.util.List;
 
 import org.l2jmobius.gameserver.config.custom.InstanceSchedulesConfig;
 import org.l2jmobius.gameserver.entity.Location;
+import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.item.holders.ItemHolder;
 
 /**
@@ -43,6 +44,8 @@ public class TimedHuntingZoneHolder
 	private final int _entryFee;
 	private final int _minLevel;
 	private final int _maxLevel;
+	private final int _minCombatPower;
+	private final int _maxCombatPower;
 	private final int _remainRefillTime;
 	private final int _refillTimeMax;
 	private final boolean _pvpZone;
@@ -88,6 +91,14 @@ public class TimedHuntingZoneHolder
 	 */
 	public TimedHuntingZoneHolder(int id, String name, int initialTime, int maximumAddedTime, int resetDelay, int entryItemId, int entryFee, int minLevel, int maxLevel, int remainRefillTime, int refillTimeMax, boolean pvpZone, boolean noPvpZone, int instanceId, boolean soloInstance, boolean weekly, boolean useWorldPrefix, boolean zonePremiumUserOnly, Location enterLocation, Location exitLocation, boolean isEvenWeek, boolean isSwapWeek, LocalTime startTime, LocalTime endTime)
 	{
+		this(id, name, initialTime, maximumAddedTime, resetDelay, entryItemId, entryFee, minLevel, maxLevel, 0, Integer.MAX_VALUE, remainRefillTime, refillTimeMax, pvpZone, noPvpZone, instanceId, soloInstance, weekly, useWorldPrefix, zonePremiumUserOnly, enterLocation, exitLocation, isEvenWeek, isSwapWeek, startTime, endTime);
+	}
+	
+	/**
+	 * Creates a {@code TimedHuntingZoneHolder} from the given configuration with Combat Power bounds.
+	 */
+	public TimedHuntingZoneHolder(int id, String name, int initialTime, int maximumAddedTime, int resetDelay, int entryItemId, int entryFee, int minLevel, int maxLevel, int minCombatPower, int maxCombatPower, int remainRefillTime, int refillTimeMax, boolean pvpZone, boolean noPvpZone, int instanceId, boolean soloInstance, boolean weekly, boolean useWorldPrefix, boolean zonePremiumUserOnly, Location enterLocation, Location exitLocation, boolean isEvenWeek, boolean isSwapWeek, LocalTime startTime, LocalTime endTime)
+	{
 		_id = id;
 		_name = name;
 		_initialTime = initialTime;
@@ -97,6 +108,8 @@ public class TimedHuntingZoneHolder
 		_entryFee = entryFee;
 		_minLevel = minLevel;
 		_maxLevel = maxLevel;
+		_minCombatPower = minCombatPower;
+		_maxCombatPower = maxCombatPower;
 		_remainRefillTime = remainRefillTime;
 		_refillTimeMax = refillTimeMax;
 		_pvpZone = pvpZone;
@@ -194,6 +207,39 @@ public class TimedHuntingZoneHolder
 	public int getMaxLevel()
 	{
 		return _maxLevel;
+	}
+	
+	/**
+	 * Retrieves the minimum total Combat Power required for this hunting zone.
+	 * @return The minimum Combat Power as an {@code int}.
+	 */
+	public int getMinCombatPower()
+	{
+		return _minCombatPower;
+	}
+	
+	/**
+	 * Retrieves the maximum total Combat Power allowed for this hunting zone.
+	 * @return The maximum Combat Power as an {@code int}.
+	 */
+	public int getMaxCombatPower()
+	{
+		return _maxCombatPower;
+	}
+	
+	/**
+	 * Checks if the player's total Combat Power falls within this hunting zone's tier range.
+	 * @param player The {@code Player} to check.
+	 * @return {@code true} if the player matches the Combat Power range, {@code false} otherwise.
+	 */
+	public boolean matchesCombatPower(Player player)
+	{
+		if ((player == null) || ((_minCombatPower <= 0) && (_maxCombatPower >= 999999)))
+		{
+			return true;
+		}
+		final int cp = (player.getCombatPower() != null) ? player.getCombatPower().getTotalCombatPower() : 0;
+		return (cp >= _minCombatPower) && (cp <= _maxCombatPower);
 	}
 	
 	/**

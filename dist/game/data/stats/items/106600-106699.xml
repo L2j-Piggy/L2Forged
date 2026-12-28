@@ -1128,6 +1128,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="is_stackable" val="true" />
+		<set name="handler" val="RelicSummonCoupon" />
 	</item>
 	<item id="106687" name="Summon Coupon: Doll (Common - Heroic) - 11-time" additionalName="Sealed" type="EtcItem">
 		<!-- Double-click to summon 11 dolls from <font color=DDDDDD>common</font> to <font color=FF6666>heroic</font> grade. -->

@@ -132,6 +132,11 @@ public class ExTimedHuntingZoneEnter extends ClientPacket
 			player.sendMessage("Your level does not correspond the zone equivalent.");
 			return;
 		}
+		if (!holder.matchesCombatPower(player))
+		{
+			player.sendMessage("Your Combat Power does not match this hunting zone tier.");
+			return;
+		}
 		
 		// TODO: Move shared instance cooldown to XML.
 		final long currentTime = System.currentTimeMillis();

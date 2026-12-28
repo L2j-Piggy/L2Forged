@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<instance id="2053" name="Ruined Sanctuary" maxWorlds="20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/instance.xsd">
+	<time duration="30" empty="5" />
+	<misc allowPlayerSummon="false" isPvP="false" />
+	<locations>
+		<enter type="FIXED">
+			<location x="-43200" y="-16240" z="-12217" heading="32768" />
+		</enter>
+		<exit type="ORIGIN" />
+	</locations>
+	<conditions>
+		<condition type="Level">
+			<param name="min" value="88" />
+			<param name="max" value="99" />
+		</condition>
+		<condition type="Reenter" />
+	</conditions>
+	<reenter apply="ON_ENTER">
+		<reset day="MONDAY" hour="6" minute="30" />
+		<reset day="TUESDAY" hour="6" minute="30" />
+		<reset day="WEDNESDAY" hour="6" minute="30" />
+		<reset day="THURSDAY" hour="6" minute="30" />
+		<reset day="FRIDAY" hour="6" minute="30" />
+		<reset day="SATURDAY" hour="6" minute="30" />
+		<reset day="SUNDAY" hour="6" minute="30" />
+	</reenter>
+	<doorlist>
+		<door id="18170002">
+			<openStatus default="close" />
+		</door>
+		<door id="18170004">
+			<openStatus default="close" />
+		</door>
+		<door id="18170006">
+			<openStatus default="close" />
+		</door>
+		<door id="18170008">
+			<openStatus default="close" />
+		</door>
+	</doorlist>
+</instance>

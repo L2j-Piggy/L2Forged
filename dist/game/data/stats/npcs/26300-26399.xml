@@ -568,13 +568,56 @@
 		</stats>
 		<status attackable="true" />
 		<skillList>
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4072" level="12" /> <!-- Stun -->
+			<skill id="4101" level="12" /> <!-- Vortex -->
+			<skill id="1048329" level="1" /> <!-- Invincibility - Vallian -->
 		</skillList>
 		<collision>
 			<radius normal="40.0" />
 			<height normal="95.0" />
 		</collision>
+		<ai aggroRange="450" clanHelpRange="500" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
+		<dropLists>
+			<drop>
+				<group chance="100">
+					<item id="91767" min="1" max="1" chance="14.2857" /> <!-- Enchant Kit: Talisman of Aden - Sealed -->
+					<item id="94168" min="1" max="1" chance="14.2857" /> <!-- Enchant Kit: Circlet of Hero - Sealed -->
+					<item id="92020" min="1" max="1" chance="14.2857" /> <!-- Enchant Kit: Talisman of Eva - Sealed -->
+					<item id="100589" min="1" max="1" chance="14.2857" /> <!-- Enchant Kit: Phantom Mask - Sealed -->
+					<item id="93685" min="1" max="1" chance="14.2857" /> <!-- Enchant Kit: Talisman of Speed - Sealed -->
+					<item id="93303" min="1" max="1" chance="14.2857" /> <!-- Package: Cloak of Protection - Sealed -->
+					<item id="93330" min="1" max="1" chance="14.2858" /> <!-- Enchant Kit: Talisman of Authority - Sealed -->
+				</group>
+				<group chance="15">
+					<item id="101567" min="1" max="1" chance="100" /> <!-- Aden's Exploration Report - Sealed -->
+				</group>
+				<group chance="25">
+					<item id="93255" min="1" max="1" chance="25" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="25" /> <!-- Improved Scroll: Enchant Armor -->
+					<item id="93257" min="1" max="1" chance="25" /> <!-- Cursed Scroll: Enchant Weapon -->
+					<item id="93258" min="1" max="1" chance="25" /> <!-- Cursed Scroll: Enchant Armor -->
+				</group>
+				<group chance="8">
+					<item id="104150" min="1" max="1" chance="14" /> <!-- Selection Coupon: +5 Hunter's Armor (Sealed) - Sealed -->
+					<item id="104151" min="1" max="1" chance="8" /> <!-- Selection Coupon: +6 Hunter's Armor (Sealed) - Sealed -->
+					<item id="104152" min="1" max="1" chance="3" /> <!-- Selection Coupon: +7 Hunter's Armor (Sealed) - Sealed -->
+					<item id="103891" min="1" max="1" chance="30" /> <!-- Enchant Scroll - Sealed -->
+					<item id="103255" min="1" max="1" chance="15" /> <!-- Sea Boots -->
+					<item id="100214" min="1" max="1" chance="15" /> <!-- Wild Wind Helmet -->
+					<item id="100780" min="1" max="1" chance="15" /> <!-- Red Flame Gauntlets -->
+				</group>
+			</drop>
+		</dropLists>
 	</npc>
 	<npc id="26315" level="94" type="RaidBoss" name="Vallian" title="Ruined Sanctuary Overlord" element="FIRE">
 		<race>HUMANOID</race>
@@ -593,13 +636,56 @@
 		</stats>
 		<status attackable="true" />
 		<skillList>
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4072" level="12" /> <!-- Stun -->
+			<skill id="4101" level="12" /> <!-- Vortex -->
+			<skill id="1048329" level="1" /> <!-- Invincibility - Vallian -->
 		</skillList>
 		<collision>
 			<radius normal="40.0" />
 			<height normal="95.0" />
 		</collision>
+		<ai aggroRange="450" clanHelpRange="500" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
+		<dropLists>
+			<drop>
+				<group chance="100">
+					<item id="91767" min="1" max="3" chance="14.2857" /> <!-- Enchant Kit: Talisman of Aden - Sealed -->
+					<item id="94168" min="1" max="3" chance="14.2857" /> <!-- Enchant Kit: Circlet of Hero - Sealed -->
+					<item id="92020" min="1" max="3" chance="14.2857" /> <!-- Enchant Kit: Talisman of Eva - Sealed -->
+					<item id="100589" min="1" max="3" chance="14.2857" /> <!-- Enchant Kit: Phantom Mask - Sealed -->
+					<item id="93685" min="1" max="3" chance="14.2857" /> <!-- Enchant Kit: Talisman of Speed - Sealed -->
+					<item id="93303" min="1" max="3" chance="14.2857" /> <!-- Package: Cloak of Protection - Sealed -->
+					<item id="93330" min="1" max="3" chance="14.2858" /> <!-- Enchant Kit: Talisman of Authority - Sealed -->
+				</group>
+				<group chance="25">
+					<item id="101567" min="1" max="1" chance="100" /> <!-- Aden's Exploration Report - Sealed -->
+				</group>
+				<group chance="40">
+					<item id="93255" min="1" max="1" chance="25" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="25" /> <!-- Improved Scroll: Enchant Armor -->
+					<item id="93257" min="1" max="1" chance="25" /> <!-- Cursed Scroll: Enchant Weapon -->
+					<item id="93258" min="1" max="1" chance="25" /> <!-- Cursed Scroll: Enchant Armor -->
+				</group>
+				<group chance="15">
+					<item id="104150" min="1" max="1" chance="14" /> <!-- Selection Coupon: +5 Hunter's Armor (Sealed) - Sealed -->
+					<item id="104151" min="1" max="1" chance="8" /> <!-- Selection Coupon: +6 Hunter's Armor (Sealed) - Sealed -->
+					<item id="104152" min="1" max="1" chance="3" /> <!-- Selection Coupon: +7 Hunter's Armor (Sealed) - Sealed -->
+					<item id="103891" min="1" max="1" chance="30" /> <!-- Enchant Scroll - Sealed -->
+					<item id="103255" min="1" max="1" chance="15" /> <!-- Sea Boots -->
+					<item id="100214" min="1" max="1" chance="15" /> <!-- Wild Wind Helmet -->
+					<item id="100780" min="1" max="1" chance="15" /> <!-- Red Flame Gauntlets -->
+				</group>
+			</drop>
+		</dropLists>
 	</npc>
 	<npc id="26316" level="94" type="RaidBoss" name="Giant Grima" title="Dweller of Depths" element="EARTH">
 		<race>BUG</race>

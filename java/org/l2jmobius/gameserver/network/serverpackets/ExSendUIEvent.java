@@ -45,14 +45,18 @@ public class ExSendUIEvent extends ServerPacket
 	public static final int TYPE_DRACO_INCUBATION_1 = 6;
 	public static final int TYPE_DRACO_INCUBATION_2 = 7;
 	public static final int TYPE_CLAN_PROGRESS_BAR = 8;
+	public static final int TYPE_RUINED_SANCTUARY = 14;
+	public static final int TYPE_RUINED_SANCTUARY_TIMER = 15;
 	
 	private final int _objectId;
 	private final int _type;
-	private final int _countUp;
-	private final int _startTime;
-	private final int _startTime2;
-	private final int _endTime;
-	private final int _endTime2;
+	private final int _ask;
+	private final int _reply;
+	private final String _param1;
+	private final String _param2;
+	private final String _param3;
+	private final String _param4;
+	private final String _param5;
 	private final int _npcstringId;
 	private List<String> _params = null;
 	
@@ -128,15 +132,41 @@ public class ExSendUIEvent extends ServerPacket
 	 */
 	public ExSendUIEvent(Player player, int type, int countUp, int startTime, int startTime2, int endTime, int endTime2, int npcstringId, String... params)
 	{
+		this(player, type, 0, 0, String.valueOf(countUp), String.valueOf(startTime), String.valueOf(startTime2), String.valueOf(endTime), String.valueOf(endTime2), npcstringId, params);
+	}
+	
+	/**
+	 * Creates a custom UI event packet with raw Ask/Reply and string parameters.
+	 */
+	public ExSendUIEvent(Player player, int type, int ask, int reply, String param1, String param2, String param3, String param4, String param5, int npcstringId, String... params)
+	{
 		_objectId = player.getObjectId();
 		_type = type;
-		_countUp = countUp;
-		_startTime = startTime;
-		_startTime2 = startTime2;
-		_endTime = endTime;
-		_endTime2 = endTime2;
+		_ask = ask;
+		_reply = reply;
+		_param1 = param1;
+		_param2 = param2;
+		_param3 = param3;
+		_param4 = param4;
+		_param5 = param5;
 		_npcstringId = npcstringId;
 		_params = Arrays.asList(params);
+	}
+	
+	/**
+	 * Builds a Ruined Sanctuary purification gauge update packet ({@code DestroyedSanctuaryGauge}).
+	 * @param player The recipient player.
+	 * @param showTimer {@code true} to include remaining time in the gauge header (EventID 15).
+	 * @param remainingSeconds Remaining seconds displayed when {@code showTimer} is {@code true}.
+	 * @param currentPoints Current purification gauge value.
+	 * @param maxPoints Maximum purification gauge value.
+	 * @param titleNpcStringId NpcStringId for the gauge title (e.g., 1806417 or 1806416).
+	 * @return A configured {@code ExSendUIEvent} packet.
+	 */
+	public static ExSendUIEvent destroyedSanctuaryGauge(Player player, boolean showTimer, int remainingSeconds, int currentPoints, int maxPoints, int titleNpcStringId)
+	{
+		final int eventId = showTimer ? TYPE_RUINED_SANCTUARY_TIMER : TYPE_RUINED_SANCTUARY;
+		return new ExSendUIEvent(player, eventId, Math.max(0, remainingSeconds), 0, "0", String.valueOf(Math.max(0, currentPoints)), "0", String.valueOf(Math.max(1, maxPoints)), "#" + titleNpcStringId, -1);
 	}
 	
 	@Override
@@ -145,13 +175,13 @@ public class ExSendUIEvent extends ServerPacket
 		ServerPackets.EX_SEND_UI_EVENT.writeId(this, buffer);
 		buffer.writeInt(_objectId);
 		buffer.writeInt(_type); // 0 = show, 1 = hide (there is 2 = pause and 3 = resume also but they don't work well you can only pause count down and you cannot resume it because resume hides the counter).
-		buffer.writeInt(0); // unknown
-		buffer.writeInt(0); // unknown
-		buffer.writeString(String.valueOf(_countUp)); // 0 = count down, 1 = count up timer always disappears 10 seconds before end
-		buffer.writeString(String.valueOf(_startTime));
-		buffer.writeString(String.valueOf(_startTime2));
-		buffer.writeString(String.valueOf(_endTime));
-		buffer.writeString(String.valueOf(_endTime2));
+		buffer.writeInt(_ask);
+		buffer.writeInt(_reply);
+		buffer.writeString(_param1); // 0 = count down, 1 = count up timer always disappears 10 seconds before end
+		buffer.writeString(_param2);
+		buffer.writeString(_param3);
+		buffer.writeString(_param4);
+		buffer.writeString(_param5);
 		buffer.writeInt(_npcstringId);
 		if (_params != null)
 		{

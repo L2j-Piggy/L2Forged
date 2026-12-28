@@ -16,6 +16,8 @@
 							<xs:element type="xs:int" name="entryFee" />
 							<xs:element type="xs:short" name="minLevel" />
 							<xs:element type="xs:short" name="maxLevel" />
+							<xs:element type="xs:int" name="minCombatPower" minOccurs="0" />
+							<xs:element type="xs:int" name="maxCombatPower" minOccurs="0" />
 							<xs:element type="xs:int" name="instanceId" minOccurs="0" />
 							<xs:element type="xs:boolean" name="soloInstance" minOccurs="0" />
 							<xs:element type="xs:boolean" name="pvpZone" minOccurs="0" />

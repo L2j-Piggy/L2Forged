@@ -2870,11 +2870,17 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- HUMANOID -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
 		</skillList>
 		<collision>
 			<radius normal="8.0" />
 			<height normal="19.0" />
 		</collision>
+		<ai aggroRange="450" clanHelpRange="400" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
 		<dropLists>
 			<drop>
 				<group chance="70">
@@ -2911,11 +2917,18 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- HUMANOID -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4072" level="12" /> <!-- Stun -->
 		</skillList>
 		<collision>
 			<radius normal="10.0" />
 			<height normal="24.0" />
 		</collision>
+		<ai aggroRange="450" clanHelpRange="400" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
 		<dropLists>
 			<drop>
 				<group chance="70">
@@ -2952,11 +2965,17 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- UNDEAD -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4101" level="12" /> <!-- Vortex -->
 		</skillList>
 		<collision>
 			<radius normal="26.4" />
 			<height normal="50.6" />
 		</collision>
+		<ai aggroRange="450" clanHelpRange="400" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
 		<dropLists>
 			<drop>
 				<group chance="70">
@@ -2993,11 +3012,19 @@
 		<skillList>
 			<skill id="4416" level="11" /> <!-- GIANT -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4072" level="12" /> <!-- Stun -->
+			<skill id="4101" level="12" /> <!-- Vortex -->
 		</skillList>
 		<collision>
 			<radius normal="36.0" />
 			<height normal="94.0" />
 		</collision>
+		<ai aggroRange="450" clanHelpRange="400" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
 		<dropLists>
 			<drop>
 				<group chance="70">
@@ -3034,11 +3061,19 @@
 		<skillList>
 			<skill id="4416" level="8" /> <!-- DIVINE -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4072" level="12" /> <!-- Stun -->
+			<skill id="4101" level="12" /> <!-- Vortex -->
 		</skillList>
 		<collision>
 			<radius normal="28.0" />
 			<height normal="69.0" />
 		</collision>
+		<ai aggroRange="450" clanHelpRange="400" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
 		<dropLists>
 			<drop>
 				<group chance="70">
@@ -3075,11 +3110,18 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- HUMANOID -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4072" level="12" /> <!-- Stun -->
 		</skillList>
 		<collision>
 			<radius normal="24.0" />
 			<height normal="55.0" />
 		</collision>
+		<ai aggroRange="600" clanHelpRange="400" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
 		<dropLists>
 			<drop>
 				<group chance="70">
@@ -3116,11 +3158,18 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- HUMANOID -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4101" level="12" /> <!-- Vortex -->
+			<skill id="4072" level="12" /> <!-- Stun -->
 		</skillList>
 		<collision>
 			<radius normal="24.0" />
 			<height normal="55.0" />
 		</collision>
+		<ai aggroRange="600" clanHelpRange="400" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
 		<dropLists>
 			<drop>
 				<group chance="70">
@@ -3157,11 +3206,17 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- HUMANOID -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
 		</skillList>
 		<collision>
 			<radius normal="8.0" />
 			<height normal="19.0" />
 		</collision>
+		<ai aggroRange="450" clanHelpRange="400" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
 		<dropLists>
 			<drop>
 				<group chance="70">
@@ -3198,11 +3253,18 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- HUMANOID -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4072" level="12" /> <!-- Stun -->
 		</skillList>
 		<collision>
 			<radius normal="10.0" />
 			<height normal="24.0" />
 		</collision>
+		<ai aggroRange="450" clanHelpRange="400" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
 		<dropLists>
 			<drop>
 				<group chance="70">
@@ -3239,11 +3301,17 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- UNDEAD -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4101" level="12" /> <!-- Vortex -->
 		</skillList>
 		<collision>
 			<radius normal="26.4" />
 			<height normal="50.6" />
 		</collision>
+		<ai aggroRange="450" clanHelpRange="400" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
 		<dropLists>
 			<drop>
 				<group chance="70">
@@ -3280,11 +3348,19 @@
 		<skillList>
 			<skill id="4416" level="11" /> <!-- GIANT -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4072" level="12" /> <!-- Stun -->
+			<skill id="4101" level="12" /> <!-- Vortex -->
 		</skillList>
 		<collision>
 			<radius normal="36.0" />
 			<height normal="94.0" />
 		</collision>
+		<ai aggroRange="450" clanHelpRange="400" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
 		<dropLists>
 			<drop>
 				<group chance="70">
@@ -3321,11 +3397,19 @@
 		<skillList>
 			<skill id="4416" level="8" /> <!-- DIVINE -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4072" level="12" /> <!-- Stun -->
+			<skill id="4101" level="12" /> <!-- Vortex -->
 		</skillList>
 		<collision>
 			<radius normal="28.0" />
 			<height normal="69.0" />
 		</collision>
+		<ai aggroRange="450" clanHelpRange="400" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
 		<dropLists>
 			<drop>
 				<group chance="70">
@@ -3362,11 +3446,18 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- HUMANOID -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4072" level="12" /> <!-- Stun -->
 		</skillList>
 		<collision>
 			<radius normal="24.0" />
 			<height normal="55.0" />
 		</collision>
+		<ai aggroRange="600" clanHelpRange="400" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
 		<dropLists>
 			<drop>
 				<group chance="70">
@@ -3403,11 +3494,18 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- HUMANOID -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4101" level="12" /> <!-- Vortex -->
+			<skill id="4072" level="12" /> <!-- Stun -->
 		</skillList>
 		<collision>
 			<radius normal="24.0" />
 			<height normal="55.0" />
 		</collision>
+		<ai aggroRange="600" clanHelpRange="400" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
 		<dropLists>
 			<drop>
 				<group chance="70">
@@ -3444,11 +3542,19 @@
 		<skillList>
 			<skill id="4416" level="11" /> <!-- GIANT -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4072" level="12" /> <!-- Stun -->
+			<skill id="4101" level="12" /> <!-- Vortex -->
 		</skillList>
 		<collision>
 			<radius normal="36.0" />
 			<height normal="94.0" />
 		</collision>
+		<ai aggroRange="450" clanHelpRange="400" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
 		<dropLists>
 			<drop>
 				<group chance="70">
@@ -3485,11 +3591,19 @@
 		<skillList>
 			<skill id="4416" level="8" /> <!-- DIVINE -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4072" level="12" /> <!-- Stun -->
+			<skill id="4101" level="12" /> <!-- Vortex -->
 		</skillList>
 		<collision>
 			<radius normal="28.0" />
 			<height normal="69.0" />
 		</collision>
+		<ai aggroRange="450" clanHelpRange="400" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
 		<dropLists>
 			<drop>
 				<group chance="70">
@@ -3526,11 +3640,19 @@
 		<skillList>
 			<skill id="4416" level="11" /> <!-- GIANT -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4072" level="12" /> <!-- Stun -->
+			<skill id="4101" level="12" /> <!-- Vortex -->
 		</skillList>
 		<collision>
 			<radius normal="36.0" />
 			<height normal="94.0" />
 		</collision>
+		<ai aggroRange="450" clanHelpRange="400" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
 		<dropLists>
 			<drop>
 				<group chance="70">
@@ -3567,11 +3689,19 @@
 		<skillList>
 			<skill id="4416" level="8" /> <!-- DIVINE -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4072" level="12" /> <!-- Stun -->
+			<skill id="4101" level="12" /> <!-- Vortex -->
 		</skillList>
 		<collision>
 			<radius normal="28.0" />
 			<height normal="69.0" />
 		</collision>
+		<ai aggroRange="450" clanHelpRange="400" isAggressive="true">
+			<clanList>
+				<clan>RUINED_SANCTUARY</clan>
+			</clanList>
+		</ai>
 		<dropLists>
 			<drop>
 				<group chance="70">

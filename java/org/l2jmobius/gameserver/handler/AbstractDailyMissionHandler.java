@@ -34,6 +34,7 @@ import java.util.logging.Logger;
 
 import org.l2jmobius.commons.database.DatabaseFactory;
 import org.l2jmobius.commons.threads.ThreadPool;
+import org.l2jmobius.gameserver.entity.World;
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.actor.enums.player.DailyMissionStatus;
 import org.l2jmobius.gameserver.entity.actor.holders.player.DailyMissionDataHolder;
@@ -44,6 +45,7 @@ import org.l2jmobius.gameserver.entity.clan.Clan;
 import org.l2jmobius.gameserver.entity.item.enums.ItemProcessType;
 import org.l2jmobius.gameserver.entity.item.holders.ItemHolder;
 import org.l2jmobius.gameserver.mechanics.events.ListenersContainer;
+import org.l2jmobius.gameserver.mechanics.variables.AccountVariables;
 import org.l2jmobius.gameserver.network.SystemMessageId;
 import org.l2jmobius.gameserver.network.serverpackets.SystemMessage;
 
@@ -81,9 +83,12 @@ public abstract class AbstractDailyMissionHandler extends ListenersContainer
 		ThreadPool.scheduleAtFixedRate(AbstractDailyMissionHandler::flushPendingEntries, FLUSH_DELAY, FLUSH_DELAY);
 	}
 	
+	private static final String ACCOUNT_VAR_PREFIX = "DAILY_MISSION_";
+	
 	protected Logger LOGGER = Logger.getLogger(getClass().getName());
 	
 	private final Map<Integer, DailyMissionPlayerEntry> _entries = new ConcurrentHashMap<>();
+	private final Map<String, DailyMissionPlayerEntry> _accountEntries = new ConcurrentHashMap<>();
 	private final DailyMissionDataHolder _holder;
 	
 	/**
@@ -121,7 +126,7 @@ public abstract class AbstractDailyMissionHandler extends ListenersContainer
 	 */
 	public int getStatus(Player player)
 	{
-		final DailyMissionPlayerEntry entry = getPlayerEntry(player.getObjectId(), false);
+		final DailyMissionPlayerEntry entry = getEntry(player, false);
 		return entry != null ? entry.getStatus().getClientId() : DailyMissionStatus.NOT_AVAILABLE.getClientId();
 	}
 	
@@ -134,7 +139,7 @@ public abstract class AbstractDailyMissionHandler extends ListenersContainer
 	 */
 	public int getProgress(Player player)
 	{
-		final DailyMissionPlayerEntry entry = getPlayerEntry(player.getObjectId(), false);
+		final DailyMissionPlayerEntry entry = getEntry(player, false);
 		return entry != null ? entry.getProgress() : 0;
 	}
 	
@@ -147,7 +152,7 @@ public abstract class AbstractDailyMissionHandler extends ListenersContainer
 	 */
 	public boolean isRecentlyCompleted(Player player)
 	{
-		final DailyMissionPlayerEntry entry = getPlayerEntry(player.getObjectId(), false);
+		final DailyMissionPlayerEntry entry = getEntry(player, false);
 		return (entry != null) && entry.isRecentlyCompleted();
 	}
 	
@@ -169,6 +174,28 @@ public abstract class AbstractDailyMissionHandler extends ListenersContainer
 			ps.setInt(1, _holder.getId());
 			ps.setInt(2, DailyMissionStatus.COMPLETED.getClientId());
 			ps.execute();
+			
+			if (_holder.isPerAccount())
+			{
+				final String accountVar = ACCOUNT_VAR_PREFIX + _holder.getId();
+				try (PreparedStatement accPs = con.prepareStatement("DELETE FROM account_gsdata WHERE var = ? AND value LIKE ?"))
+				{
+					accPs.setString(1, accountVar);
+					accPs.setString(2, DailyMissionStatus.COMPLETED.getClientId() + ";%");
+					accPs.execute();
+				}
+				for (Player onlinePlayer : World.getPlayers())
+				{
+					if ((onlinePlayer != null) && (onlinePlayer.getAccountVariables() != null))
+					{
+						final String raw = onlinePlayer.getAccountVariables().getString(accountVar, null);
+						if ((raw != null) && raw.startsWith(DailyMissionStatus.COMPLETED.getClientId() + ";"))
+						{
+							onlinePlayer.getAccountVariables().remove(accountVar);
+						}
+					}
+				}
+			}
 		}
 		catch (SQLException e)
 		{
@@ -178,6 +205,7 @@ public abstract class AbstractDailyMissionHandler extends ListenersContainer
 		{
 			PENDING_ENTRIES.removeAll(_entries.values());
 			_entries.clear();
+			_accountEntries.clear();
 		}
 	}
 	
@@ -193,11 +221,11 @@ public abstract class AbstractDailyMissionHandler extends ListenersContainer
 		{
 			giveRewards(player);
 			
-			final DailyMissionPlayerEntry entry = getPlayerEntry(player.getObjectId(), true);
+			final DailyMissionPlayerEntry entry = getEntry(player, true);
 			entry.setStatus(DailyMissionStatus.COMPLETED);
 			entry.setLastCompleted(System.currentTimeMillis());
 			entry.setRecentlyCompleted(true);
-			storePlayerEntry(entry);
+			storeEntry(player, entry);
 			
 			if (_holder.dailyReset())
 			{
@@ -347,6 +375,95 @@ public abstract class AbstractDailyMissionHandler extends ListenersContainer
 			// The write is idempotent, so the queue takes the entries back for another try.
 			PENDING_ENTRIES.addAll(entries);
 			BATCH_LOGGER.log(Level.WARNING, "Error while saving queued daily mission entries in database: ", e);
+		}
+	}
+	
+	protected DailyMissionPlayerEntry getEntry(Player player, boolean createIfNone)
+	{
+		if (!_holder.isPerAccount() || (player.getAccountVariables() == null))
+		{
+			return getPlayerEntry(player.getObjectId(), createIfNone);
+		}
+		return getAccountEntry(player, createIfNone);
+	}
+	
+	private DailyMissionPlayerEntry getAccountEntry(Player player, boolean createIfNone)
+	{
+		final String accountName = player.getAccountName();
+		if ((accountName == null) || accountName.isEmpty())
+		{
+			return getPlayerEntry(player.getObjectId(), createIfNone);
+		}
+		
+		DailyMissionPlayerEntry entry = _accountEntries.get(accountName);
+		if (entry != null)
+		{
+			return entry;
+		}
+		
+		final AccountVariables accVars = player.getAccountVariables();
+		final String varName = ACCOUNT_VAR_PREFIX + _holder.getId();
+		final String raw = accVars.getString(varName, null);
+		if ((raw != null) && !raw.isEmpty())
+		{
+			try
+			{
+				final String[] parts = raw.split(";");
+				if (parts.length >= 3)
+				{
+					entry = new DailyMissionPlayerEntry(player.getObjectId(), _holder.getId(), Integer.parseInt(parts[0]), Integer.parseInt(parts[1]), Long.parseLong(parts[2]));
+					_accountEntries.put(accountName, entry);
+					return entry;
+				}
+			}
+			catch (Exception e)
+			{
+				LOGGER.log(Level.WARNING, "Error parsing account daily mission variable " + varName + " for account " + accountName, e);
+			}
+		}
+		
+		if (createIfNone)
+		{
+			entry = new DailyMissionPlayerEntry(player.getObjectId(), _holder.getId());
+			_accountEntries.put(accountName, entry);
+		}
+		
+		return entry;
+	}
+	
+	protected void storeEntry(Player player, DailyMissionPlayerEntry entry)
+	{
+		if (!_holder.isPerAccount() || (player.getAccountVariables() == null))
+		{
+			storePlayerEntry(entry);
+			return;
+		}
+		
+		final String accountName = player.getAccountName();
+		final AccountVariables accVars = player.getAccountVariables();
+		accVars.set(ACCOUNT_VAR_PREFIX + _holder.getId(), entry.getStatus().getClientId() + ";" + entry.getProgress() + ";" + entry.getLastCompleted());
+		accVars.saveNow();
+		if ((accountName != null) && !accountName.isEmpty())
+		{
+			_accountEntries.put(accountName, entry);
+		}
+	}
+	
+	protected void storeEntryAsync(Player player, DailyMissionPlayerEntry entry)
+	{
+		if (!_holder.isPerAccount() || (player.getAccountVariables() == null))
+		{
+			storePlayerEntryAsync(entry);
+			return;
+		}
+		
+		final String accountName = player.getAccountName();
+		final AccountVariables accVars = player.getAccountVariables();
+		accVars.set(ACCOUNT_VAR_PREFIX + _holder.getId(), entry.getStatus().getClientId() + ";" + entry.getProgress() + ";" + entry.getLastCompleted());
+		accVars.storeMe();
+		if ((accountName != null) && !accountName.isEmpty())
+		{
+			_accountEntries.put(accountName, entry);
 		}
 	}
 	

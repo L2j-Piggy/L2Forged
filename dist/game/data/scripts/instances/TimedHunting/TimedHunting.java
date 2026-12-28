@@ -31,6 +31,7 @@ import org.l2jmobius.commons.threads.ThreadPool;
 import org.l2jmobius.gameserver.ai.AttackableAI;
 import org.l2jmobius.gameserver.cache.HtmCache;
 import org.l2jmobius.gameserver.config.HuntPassConfig;
+import org.l2jmobius.gameserver.config.custom.RuinedSanctuaryConfig;
 import org.l2jmobius.gameserver.data.holders.TimedHuntingZoneHolder;
 import org.l2jmobius.gameserver.data.xml.ClassListData;
 import org.l2jmobius.gameserver.data.xml.TimedHuntingZoneData;
@@ -41,6 +42,7 @@ import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.actor.enums.creature.Race;
 import org.l2jmobius.gameserver.entity.actor.holders.creature.EffectList;
 import org.l2jmobius.gameserver.entity.actor.holders.player.HuntPass;
+import org.l2jmobius.gameserver.entity.groups.Party;
 import org.l2jmobius.gameserver.entity.instancezone.Instance;
 import org.l2jmobius.gameserver.entity.item.enums.ItemProcessType;
 import org.l2jmobius.gameserver.managers.InstanceManager;
@@ -241,18 +243,58 @@ public class TimedHunting extends InstanceScript
 			else
 			{
 				Instance world = null;
-				for (Instance instance : InstanceManager.getInstance().getInstances())
+				if ((zoneId == 130) || (zoneId == 131))
 				{
-					if ((instance.getTemplateId() == instanceId) && ((zoneId != 119) || (!instance.getParameters().getBoolean("MAFIA_FINISHED", false) && (instance.getPlayersCount() < 12))))
+					final int tier = (zoneId == 131) ? 2 : 1;
+					final Party party = player.getParty();
+					if (party != null)
 					{
-						world = instance;
-						break;
+						for (Player member : party.getMembers())
+						{
+							if (member == null)
+							{
+								continue;
+							}
+							final Instance memberWorld = member.getInstanceWorld();
+							if ((memberWorld != null) && (memberWorld.getTemplateId() == instanceId) && (memberWorld.getParameters().getInt("RUINED_TIER", 1) == tier) && !memberWorld.getParameters().getBoolean("RUINED_FINISHED", false) && (memberWorld.getPlayersCount() < RuinedSanctuaryConfig.MAX_GROUP_SIZE))
+							{
+								world = memberWorld;
+								break;
+							}
+						}
+					}
+					if (world == null)
+					{
+						for (Instance instance : InstanceManager.getInstance().getInstances())
+						{
+							if ((instance.getTemplateId() == instanceId) && (instance.getParameters().getInt("RUINED_TIER", 1) == tier) && !instance.getParameters().getBoolean("RUINED_FINISHED", false) && (instance.getPlayersCount() < RuinedSanctuaryConfig.MAX_GROUP_SIZE))
+							{
+								world = instance;
+								break;
+							}
+						}
+					}
+					if (world == null)
+					{
+						world = InstanceManager.getInstance().createInstance(instanceId, player);
+						world.getParameters().set("RUINED_TIER", tier);
 					}
 				}
-				
-				if (world == null)
+				else
 				{
-					world = InstanceManager.getInstance().createInstance(instanceId, player);
+					for (Instance instance : InstanceManager.getInstance().getInstances())
+					{
+						if ((instance.getTemplateId() == instanceId) && ((zoneId != 119) || (!instance.getParameters().getBoolean("MAFIA_FINISHED", false) && (instance.getPlayersCount() < 12))))
+						{
+							world = instance;
+							break;
+						}
+					}
+					
+					if (world == null)
+					{
+						world = InstanceManager.getInstance().createInstance(instanceId, player);
+					}
 				}
 				
 				final Location enterLoc = ((zoneId == 119) && (world != null) && !world.getEnterLocations().isEmpty()) ? world.getEnterLocation() : huntingZone.getEnterLocation();

@@ -56,7 +56,7 @@ public class TimedHuntingZoneList extends ServerPacket
 		_player = player;
 		_isInTimedHuntingZone = player.isInsideZone(ZoneId.TIMED_HUNTING);
 		final boolean serverEvenWeek = GlobalVariablesManager.getInstance().getBoolean(GlobalVariablesManager.IS_EVEN_WEEK, true);
-		_timedHuntingZoneList = TimedHuntingZoneData.getInstance().getAllHuntingZones().stream().parallel().filter(t -> !InstanceSchedulesConfig.shouldHideSwapWeekZone(t.getZoneId(), t.isSwapWeek(), t.isEvenWeek(), serverEvenWeek) && t.isVisible()).toList();
+		_timedHuntingZoneList = TimedHuntingZoneData.getInstance().getAllHuntingZones().stream().parallel().filter(t -> !InstanceSchedulesConfig.shouldHideSwapWeekZone(t.getZoneId(), t.isSwapWeek(), t.isEvenWeek(), serverEvenWeek) && t.isVisible() && t.matchesCombatPower(player)).toList();
 	}
 	
 	@Override

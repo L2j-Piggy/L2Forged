@@ -2053,8 +2053,7 @@
 			<height normal="23.5" />
 		</collision>
 	</npc>
-	<npc id="34690" level="75" type="Folk" name="Kekropus" title="Victory Forerunner">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+	<npc id="34690" level="75" type="Folk" name="Kekropus" title="Sanctuary Keeper">
 		<sex>FEMALE</sex>
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="1982.6666666666667" hpRegen="10.2" mp="1507.8" mpRegen="3.6" />

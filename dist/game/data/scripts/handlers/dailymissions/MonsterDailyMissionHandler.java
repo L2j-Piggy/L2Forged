@@ -52,6 +52,7 @@ public class MonsterDailyMissionHandler extends AbstractDailyMissionHandler
 	private final int _amount;
 	private final int _minLevel;
 	private final int _maxLevel;
+	private final int _minPlayerLevel;
 	private final Set<Integer> _ids = new HashSet<>();
 	private final String _startHour;
 	private final String _endHour;
@@ -67,6 +68,7 @@ public class MonsterDailyMissionHandler extends AbstractDailyMissionHandler
 		_amount = holder.getRequiredCompletions();
 		_minLevel = holder.getParams().getInt("minLevel", 0);
 		_maxLevel = holder.getParams().getInt("maxLevel", Integer.MAX_VALUE);
+		_minPlayerLevel = holder.getParams().getInt("minPlayerLevel", 0);
 		final String ids = holder.getParams().getString("ids", "");
 		if (!ids.isEmpty())
 		{
@@ -104,7 +106,7 @@ public class MonsterDailyMissionHandler extends AbstractDailyMissionHandler
 	@Override
 	public boolean isAvailable(Player player)
 	{
-		final DailyMissionPlayerEntry entry = getPlayerEntry(player.getObjectId(), false);
+		final DailyMissionPlayerEntry entry = getEntry(player, false);
 		if (entry != null)
 		{
 			switch (entry.getStatus())
@@ -114,7 +116,7 @@ public class MonsterDailyMissionHandler extends AbstractDailyMissionHandler
 					if (entry.getProgress() >= _amount)
 					{
 						entry.setStatus(DailyMissionStatus.AVAILABLE);
-						storePlayerEntry(entry);
+						storeEntry(player, entry);
 					}
 					break;
 				}
@@ -148,6 +150,10 @@ public class MonsterDailyMissionHandler extends AbstractDailyMissionHandler
 		{
 			return;
 		}
+		if ((_minPlayerLevel > 0) && (player.getLevel() < _minPlayerLevel))
+		{
+			return;
+		}
 		
 		if (checkTimeInterval() || (_startHour.isEmpty() && _endHour.isEmpty()))
 		{
@@ -158,7 +164,8 @@ public class MonsterDailyMissionHandler extends AbstractDailyMissionHandler
 				final List<Player> members = channel != null ? channel.getMembers() : party.getMembers();
 				for (Player member : members)
 				{
-					if ((member.getLevel() >= (monsterLevel - 5)) && (member.calculateDistance3D(monster) <= PlayerConfig.ALT_PARTY_RANGE))
+					final boolean levelOk = (_minPlayerLevel > 0) ? (member.getLevel() >= _minPlayerLevel) : (member.getLevel() >= (monsterLevel - 5));
+					if (levelOk && (member.calculateDistance3D(monster) <= PlayerConfig.ALT_PARTY_RANGE))
 					{
 						processPlayerProgress(member);
 					}
@@ -179,18 +186,18 @@ public class MonsterDailyMissionHandler extends AbstractDailyMissionHandler
 	 */
 	private void processPlayerProgress(Player player)
 	{
-		final DailyMissionPlayerEntry entry = getPlayerEntry(player.getObjectId(), true);
+		final DailyMissionPlayerEntry entry = getEntry(player, true);
 		if (entry.getStatus() == DailyMissionStatus.NOT_AVAILABLE)
 		{
 			if (entry.increaseProgress() >= _amount)
 			{
 				entry.setStatus(DailyMissionStatus.AVAILABLE);
-				storePlayerEntry(entry);
+				storeEntry(player, entry);
 			}
 			else
 			{
 				// A kill only moves a counter, so it can wait for the batch write.
-				storePlayerEntryAsync(entry);
+				storeEntryAsync(player, entry);
 			}
 		}
 	}

@@ -20,6 +20,7 @@ import java.util.Calendar;
 import java.util.List;
 import java.util.function.Function;
 
+import org.l2jmobius.gameserver.config.custom.RuinedSanctuaryConfig;
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.actor.enums.player.DailyMissionStatus;
 import org.l2jmobius.gameserver.entity.actor.enums.player.MissionResetType;
@@ -47,6 +48,7 @@ public class DailyMissionDataHolder
 	private final boolean _isMainClassOnly;
 	private final boolean _isDualClassOnly;
 	private final boolean _isDisplayedWhenNotAvailable;
+	private final boolean _isPerAccount;
 	private final AbstractDailyMissionHandler _handler;
 	private final MissionResetType _missionResetSlot;
 	
@@ -69,6 +71,7 @@ public class DailyMissionDataHolder
 		_isMainClassOnly = set.getBoolean("isMainClassOnly", true);
 		_isDualClassOnly = set.getBoolean("isDualClassOnly", false);
 		_isDisplayedWhenNotAvailable = set.getBoolean("isDisplayedWhenNotAvailable", true);
+		_isPerAccount = set.getBoolean("isPerAccount", false);
 		_handler = handler != null ? handler.apply(this) : null;
 		_missionResetSlot = set.getObject("duration", MissionResetType.class, MissionResetType.DAY);
 	}
@@ -178,6 +181,15 @@ public class DailyMissionDataHolder
 	}
 	
 	/**
+	 * Indicates whether progress and reward claim for this mission are shared across the account.
+	 * @return {@code true} if per-account, {@code false} if per-character.
+	 */
+	public boolean isPerAccount()
+	{
+		return _isPerAccount;
+	}
+	
+	/**
 	 * Checks if the mission can be shown to a specific player.<br>
 	 * It verifies if the mission is not completed or is repeatable.<br>
 	 * It also checks if the player's class meets the requirements.
@@ -186,6 +198,12 @@ public class DailyMissionDataHolder
 	 */
 	public boolean isDisplayable(Player player)
 	{
+		// Hide Ruined Sanctuary Purification (1558) outside its configured active state / date window.
+		if ((_id == 1558) && !RuinedSanctuaryConfig.isMissionActiveNow())
+		{
+			return false;
+		}
+		
 		// Swap normal missions (1500, 1511, 1512, 1525) with Christmas event variants (9500, 9511, 9512, 9525).
 		final boolean christmasActive = AbstractDailyMissionHandler.isChristmasGoldenKeyEnabled();
 		if (christmasActive && ((_id == 1500) || (_id == 1511) || (_id == 1512) || (_id == 1525)))

@@ -133,8 +133,14 @@ public class MatchingTimedHuntingZoneTaskManager
 	{
 		final ExMatchingInZoneNotifyHudInfo packet = state ? buildHudInfoPacket(zone, state) : new ExMatchingInZoneNotifyHudInfo(zone.getZoneId(), 0, 0, 0);
 		
-		// Broadcast globally to all players.
-		World.getPlayers().forEach(p -> p.sendPacket(packet));
+		// Broadcast globally to matching players.
+		World.getPlayers().forEach(p ->
+		{
+			if ((p != null) && (!state || zone.matchesCombatPower(p)))
+			{
+				p.sendPacket(packet);
+			}
+		});
 		
 		LOGGER.info("MatchingTimedHuntingZoneTaskManager: Zone " + zone.getZoneName() + " (" + zone.getZoneId() + ") HUD is now " + (state ? "OPEN" : "CLOSED") + ".");
 	}
@@ -149,7 +155,7 @@ public class MatchingTimedHuntingZoneTaskManager
 	{
 		for (TimedHuntingZoneHolder zone : TimedHuntingZoneData.getInstance().getAllHuntingZones())
 		{
-			if (!InstanceSchedulesConfig.isMatchingZoneContinuousOpen(zone.getZoneId()) && zone.isMatchingZone() && zone.isMatchingZoneOpen())
+			if (!InstanceSchedulesConfig.isMatchingZoneContinuousOpen(zone.getZoneId()) && zone.isMatchingZone() && zone.isMatchingZoneOpen() && zone.matchesCombatPower(player))
 			{
 				player.sendPacket(buildHudInfoPacket(zone, true));
 			}

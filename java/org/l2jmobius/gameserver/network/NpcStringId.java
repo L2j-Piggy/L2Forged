@@ -40640,6 +40640,45 @@ public class NpcStringId
 	@ClientString(id = 1806394, message = "I sentence you to death!")
 	public static NpcStringId I_SENTENCE_YOU_TO_DEATH;
 	
+	@ClientString(id = 1806404, message = "Protect Maguen and kill monsters.")
+	public static NpcStringId PROTECT_MAGUEN_AND_KILL_MONSTERS;
+	
+	@ClientString(id = 1806405, message = "First of all, kill Heretic Priest.")
+	public static NpcStringId FIRST_OF_ALL_KILL_HERETIC_PRIEST;
+	
+	@ClientString(id = 1806406, message = "Maguen must survive. Be careful.")
+	public static NpcStringId MAGUEN_MUST_SURVIVE_BE_CAREFUL;
+	
+	@ClientString(id = 1806407, message = "To speed up the purification, you must kill Heretic Priest first.")
+	public static NpcStringId TO_SPEED_UP_THE_PURIFICATION_YOU_MUST_KILL_HERETIC_PRIEST_FIRST;
+	
+	@ClientString(id = 1806408, message = "Defeat the Life Binder enemies as soon as possible.")
+	public static NpcStringId DEFEAT_THE_LIFE_BINDER_ENEMIES_AS_SOON_AS_POSSIBLE;
+	
+	@ClientString(id = 1806409, message = "Maguen had died. You have failed to protect him.")
+	public static NpcStringId MAGUEN_HAD_DIED_YOU_HAVE_FAILED_TO_PROTECT_HIM;
+	
+	@ClientString(id = 1806410, message = "Defeat Heretic Sentry with your name. Dealing damage to other targets recovers your HP.")
+	public static NpcStringId DEFEAT_HERETIC_SENTRY_WITH_YOUR_NAME_DEALING_DAMAGE_TO_OTHER_TARGETS_RECOVERS_YOUR_HP;
+	
+	@ClientString(id = 1806411, message = "Defeat all Life Binders at the same time.")
+	public static NpcStringId DEFEAT_ALL_LIFE_BINDERS_AT_THE_SAME_TIME;
+	
+	@ClientString(id = 1806412, message = "Maguen is your ally. Try not to hit him.")
+	public static NpcStringId MAGUEN_IS_YOUR_ALLY_TRY_NOT_TO_HIT_HIM;
+	
+	@ClientString(id = 1806413, message = "Heretic Foreseer and Sentry recover their health when hit by another target. Be careful.")
+	public static NpcStringId HERETIC_FORESEER_AND_SENTRY_RECOVER_THEIR_HEALTH_WHEN_HIT_BY_ANOTHER_TARGET_BE_CAREFUL;
+	
+	@ClientString(id = 1806414, message = "Heretic Foreseer and Sentry only react to a specific target. Other characters must avoid hitting them.")
+	public static NpcStringId HERETIC_FORESEER_AND_SENTRY_ONLY_REACT_TO_A_SPECIFIC_TARGET_OTHER_CHARACTERS_MUST_AVOID_HITTING_THEM;
+	
+	@ClientString(id = 1806416, message = "Ruined Sanctuary - Elite")
+	public static NpcStringId RUINED_SANCTUARY_ELITE;
+	
+	@ClientString(id = 1806417, message = "Ruined Sanctuary")
+	public static NpcStringId RUINED_SANCTUARY;
+	
 	@ClientString(id = 1810363, message = "You are too far from the corpse.")
 	public static NpcStringId YOU_ARE_TOO_FAR_FROM_THE_CORPSE;
 	

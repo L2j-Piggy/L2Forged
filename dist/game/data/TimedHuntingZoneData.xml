@@ -249,4 +249,42 @@
 		<startTime>21:00</startTime>
 		<endTime>21:05</endTime>
 	</zone>
+	<zone id="130" name="Ruined Sanctuary">
+		<enterLocation>-43200,-16240,-12217</enterLocation>
+		<exitLocation>82604,148281,-3472</exitLocation>
+		<initialTime>1800</initialTime>
+		<resetDelay>86400</resetDelay>
+		<maxAddedTime>0</maxAddedTime>
+		<remainRefillTime>0</remainRefillTime>
+		<refillTimeMax>0</refillTimeMax>
+		<entryFee>0</entryFee>
+		<minLevel>88</minLevel>
+		<maxLevel>99</maxLevel>
+		<minCombatPower>0</minCombatPower>
+		<maxCombatPower>1399</maxCombatPower>
+		<instanceId>2053</instanceId>
+		<soloInstance>false</soloInstance>
+		<useWorldPrefix>false</useWorldPrefix>
+		<startTime>20:30</startTime>
+		<endTime>20:35</endTime>
+	</zone>
+	<zone id="131" name="Ruined Sanctuary">
+		<enterLocation>-43200,-16240,-12217</enterLocation>
+		<exitLocation>82604,148281,-3472</exitLocation>
+		<initialTime>1800</initialTime>
+		<resetDelay>86400</resetDelay>
+		<maxAddedTime>0</maxAddedTime>
+		<remainRefillTime>0</remainRefillTime>
+		<refillTimeMax>0</refillTimeMax>
+		<entryFee>0</entryFee>
+		<minLevel>88</minLevel>
+		<maxLevel>99</maxLevel>
+		<minCombatPower>1400</minCombatPower>
+		<maxCombatPower>999999</maxCombatPower>
+		<instanceId>2053</instanceId>
+		<soloInstance>false</soloInstance>
+		<useWorldPrefix>false</useWorldPrefix>
+		<startTime>20:30</startTime>
+		<endTime>20:35</endTime>
+	</zone>
 </list>
