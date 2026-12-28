@@ -178,20 +178,20 @@ public class LimitBarrier extends Script
 					npc.stopSkillEffects(SkillFinishType.REMOVED, LIMIT_BARRIER.getSkillId());
 					RAIDBOSS_HITS.put(npc, 0);
 				}
-				else if (hits > HIT_COUNT)
+				else
 				{
 					if (player != null)
 					{
 						npc.broadcastPacket(new ExShowScreenMessage(NpcStringId.YOU_HAVE_DESTROYED_THE_LIMIT_BARRIER, 2, 5000, true));
 					}
-					
+
 					npc.stopSkillEffects(SkillFinishType.REMOVED, LIMIT_BARRIER.getSkillId());
 					RAIDBOSS_HITS.put(npc, 0);
 				}
 				break;
 			}
 		}
-		
+
 		return super.onEvent(event, npc, player);
 	}
 	

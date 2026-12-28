@@ -1279,6 +1279,9 @@
 			<skill id="48370" level="1" /> <!-- Tiron's Enhancement -->
 			<skill id="4416" level="7" /> <!-- Spirits -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1348,6 +1351,7 @@
 			<skill id="4279" level="1" /> <!-- Fire Vulnerability -->
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
 		</skillList>
 		<exCrtEffect>false</exCrtEffect>
 		<dropLists>
@@ -1444,6 +1448,7 @@
 			<skill id="4279" level="1" /> <!-- Fire Vulnerability -->
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1540,6 +1545,7 @@
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1677,6 +1683,7 @@
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2730,6 +2737,17 @@
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="48523" level="1" /> <!-- Balok -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48525" level="1" /> <!-- Balok's Hand -->
+			<skill id="48527" level="1" /> <!-- Balok's Swing -->
+			<skill id="48529" level="1" /> <!-- Balok's Wave -->
+			<skill id="48531" level="1" /> <!-- Balok's Hell -->
+			<skill id="48532" level="1" /> <!-- Balok's Sphere -->
+			<skill id="48537" level="1" /> <!-- Balok's Armor -->
+			<skill id="48540" level="1" /> <!-- Balok's Strike -->
+			<skill id="48541" level="1" /> <!-- Balok's Bomb -->
 		</skillList>
 	</npc>
 	<npc id="29158" level="83" type="RaidBoss" name="Balok">
@@ -2830,6 +2848,17 @@
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="48523" level="1" /> <!-- Balok -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48525" level="1" /> <!-- Balok's Hand -->
+			<skill id="48527" level="1" /> <!-- Balok's Swing -->
+			<skill id="48529" level="1" /> <!-- Balok's Wave -->
+			<skill id="48531" level="1" /> <!-- Balok's Hell -->
+			<skill id="48532" level="1" /> <!-- Balok's Sphere -->
+			<skill id="48537" level="1" /> <!-- Balok's Armor -->
+			<skill id="48540" level="1" /> <!-- Balok's Strike -->
+			<skill id="48541" level="1" /> <!-- Balok's Bomb -->
 		</skillList>
 	</npc>
 	<npc id="29162" level="83" type="RaidBoss" name="Balok">
@@ -2930,6 +2959,17 @@
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="48523" level="1" /> <!-- Balok -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48525" level="1" /> <!-- Balok's Hand -->
+			<skill id="48527" level="1" /> <!-- Balok's Swing -->
+			<skill id="48529" level="1" /> <!-- Balok's Wave -->
+			<skill id="48531" level="1" /> <!-- Balok's Hell -->
+			<skill id="48532" level="1" /> <!-- Balok's Sphere -->
+			<skill id="48537" level="1" /> <!-- Balok's Armor -->
+			<skill id="48540" level="1" /> <!-- Balok's Strike -->
+			<skill id="48541" level="1" /> <!-- Balok's Bomb -->
 		</skillList>
 	</npc>
 	<npc id="29166" level="83" type="RaidBoss" name="Balok">
@@ -3030,6 +3070,19 @@
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="48524" level="1" /> <!-- Lord Balok -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48525" level="1" /> <!-- Balok's Hand -->
+			<skill id="48527" level="1" /> <!-- Balok's Swing -->
+			<skill id="48529" level="1" /> <!-- Balok's Wave -->
+			<skill id="48531" level="1" /> <!-- Balok's Hell -->
+			<skill id="48532" level="1" /> <!-- Balok's Sphere -->
+			<skill id="48534" level="1" /> <!-- Balok's Game -->
+			<skill id="48536" level="1" /> <!-- Aerial Yoke -->
+			<skill id="48537" level="1" /> <!-- Balok's Armor -->
+			<skill id="48540" level="1" /> <!-- Balok's Strike -->
+			<skill id="48541" level="1" /> <!-- Balok's Bomb -->
 		</skillList>
 	</npc>
 	<npc id="29170" level="87" type="RaidBoss" name="Chaotic Core" title="Cruma Control Device">
@@ -3053,6 +3106,14 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="19" /> <!-- Others -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48258" level="1" /> <!-- Core's Plasmic Shock -->
+			<skill id="48234" level="1" /> <!-- Core Plasma -->
+			<skill id="48237" level="1" /> <!-- Core Plasma -->
+			<skill id="48515" level="1" /> <!-- Chaotic Core's Curse -->
+			<skill id="48514" level="1" /> <!-- Chaotic Core's Rage -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3138,6 +3199,15 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="13" /> <!-- Fairies -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48111" level="1" /> <!-- Orfen's Poisonous Sound -->
+			<skill id="48112" level="1" /> <!-- Orfen's Ashen Strike -->
+			<skill id="48257" level="1" /> <!-- Orfen's Poison Storm -->
+			<skill id="48517" level="1" /> <!-- Chaotic Orfen's Curse -->
+			<skill id="48516" level="1" /> <!-- Chaotic Orfen's Rage -->
+			<skill id="4516" level="1" /> <!-- Orfen Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3223,6 +3293,14 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="12" /> <!-- Insects -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48109" level="1" /> <!-- Queen Ant's Earthquake -->
+			<skill id="48110" level="1" /> <!-- Queen Ant's Rain of Stones -->
+			<skill id="48254" level="1" /> <!-- Queen Ant's Rain of Stones -->
+			<skill id="48519" level="1" /> <!-- Chaotic Queen Ant's Curse -->
+			<skill id="48518" level="1" /> <!-- Chaotic Queen Ant's Rage -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3309,6 +3387,16 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48115" level="1" /> <!-- Zaken Dancing Swords -->
+			<skill id="48116" level="1" /> <!-- Zaken's Bloody Tornado -->
+			<skill id="48256" level="1" /> <!-- Zaken's Blood Prison -->
+			<skill id="48521" level="1" /> <!-- Chaotic Zaken's Curse -->
+			<skill id="48520" level="1" /> <!-- Chaotic Zaken's Rage -->
+			<skill id="4218" level="1" /> <!-- Drain -->
+			<skill id="4219" level="1" /> <!-- Hold -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3554,6 +3642,13 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4178" level="10" /> <!-- Flame Strike -->
+			<skill id="4191" level="10" /> <!-- Storm Strike -->
+			<skill id="4196" level="10" /> <!-- Decrease Speed -->
+			<skill id="4197" level="10" /> <!-- Hold -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3617,6 +3712,13 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4178" level="10" /> <!-- Flame Strike -->
+			<skill id="4191" level="10" /> <!-- Storm Strike -->
+			<skill id="4196" level="10" /> <!-- Decrease Speed -->
+			<skill id="4197" level="10" /> <!-- Hold -->
 		</skillList>
 		<dropLists>
 			<drop>

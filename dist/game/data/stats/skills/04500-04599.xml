@@ -309,6 +309,12 @@
 		<magicLevel>76</magicLevel>
 		<reuseDelay>10000</reuseDelay>
 		<specialLevel>-1</specialLevel>
+		<effects>
+			<effect name="PhysicalEvasion">
+				<amount>-15</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="4525" toLevel="1" name="Shield">
 		<icon>icon.skill0000</icon>

@@ -1026,14 +1026,36 @@ public class Instance
 	}
 	
 	/**
+	 * Sets the re-entry restriction for a single player using the template's re-entry schedule.
+	 * @param player the {@code Player} to apply the restriction to
+	 */
+	public void setReenterTime(Player player)
+	{
+		if (player != null)
+		{
+			applyReenterTime(Collections.singletonList(player.getObjectId()), _template.calculateReenterTime());
+		}
+	}
+	
+	/**
 	 * Persists and applies the re-entry restriction and notifies allowed players.
 	 * @param time the timestamp when re-entry is allowed
 	 */
 	public void setReenterTime(long time)
 	{
+		applyReenterTime(_allowed, time);
+	}
+	
+	/**
+	 * Saves and notifies re-entry restrictions for the supplied player IDs.
+	 * @param playerIds the player IDs to restrict
+	 * @param time the timestamp when re-entry is allowed
+	 */
+	private void applyReenterTime(Collection<Integer> playerIds, long time)
+	{
 		// Cannot store reenter data for instance without template id.
 		final int templateId = _template.getId();
-		if ((templateId == -1) && (time > 0))
+		if (((templateId == -1) && (time > 0)) || playerIds.isEmpty())
 		{
 			return;
 		}
@@ -1042,7 +1064,7 @@ public class Instance
 			PreparedStatement ps = con.prepareStatement("INSERT IGNORE INTO character_instance_time (charId,instanceId,time) VALUES (?,?,?)"))
 		{
 			// Save to database
-			for (Integer playerId : _allowed)
+			for (Integer playerId : playerIds)
 			{
 				ps.setInt(1, playerId);
 				ps.setInt(2, templateId);
@@ -1064,7 +1086,7 @@ public class Instance
 				msg.addString(_template.getName());
 			}
 			
-			_allowed.forEach(playerId ->
+			playerIds.forEach(playerId ->
 			{
 				InstanceManager.getInstance().setReenterPenalty(playerId, templateIdLocal, time);
 				final Player player = World.getPlayer(playerId);

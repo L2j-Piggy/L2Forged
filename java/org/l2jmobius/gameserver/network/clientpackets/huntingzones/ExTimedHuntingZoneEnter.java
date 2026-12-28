@@ -142,36 +142,44 @@ public class ExTimedHuntingZoneEnter extends ClientPacket
 			return;
 		}
 		
-		if ((instanceId > 0) && holder.isSoloInstance())
+		if (instanceId > 0)
 		{
-			if (instanceId == 228) // Cooldown for Training Zone instance.
+			if (holder.isSoloInstance())
 			{
-				if (InstanceManager.getInstance().getInstanceTime(player, instanceId) > currentTime)
+				if (instanceId == 228) // Cooldown for Training Zone instance.
 				{
-					player.sendMessage("The training zone has not reset yet.");
-					return;
-				}
-			}
-			else // Shared cooldown for all Transcendent instances.
-			{
-				for (int instId : new int[]
-				{
-					208,
-					209,
-					210,
-					211,
-					212,
-					213,
-					215,
-					229
-				})
-				{
-					if (InstanceManager.getInstance().getInstanceTime(player, instId) > currentTime)
+					if (InstanceManager.getInstance().getInstanceTime(player, instanceId) > currentTime)
 					{
-						player.sendMessage("The transcendent instance has not reset yet.");
+						player.sendMessage("The training zone has not reset yet.");
 						return;
 					}
 				}
+				else // Shared cooldown for all Transcendent instances.
+				{
+					for (int instId : new int[]
+					{
+						208,
+						209,
+						210,
+						211,
+						212,
+						213,
+						215,
+						229
+					})
+					{
+						if (InstanceManager.getInstance().getInstanceTime(player, instId) > currentTime)
+						{
+							player.sendMessage("The transcendent instance has not reset yet.");
+							return;
+						}
+					}
+				}
+			}
+			else if (InstanceManager.getInstance().getInstanceTime(player, instanceId) > currentTime)
+			{
+				player.sendMessage("This instance has not reset yet.");
+				return;
 			}
 		}
 		

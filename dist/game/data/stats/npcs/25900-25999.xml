@@ -231,7 +231,7 @@
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
 		</skillList>
 	</npc>
-	<npc id="25909" level="85" type="Monster" name="Carcs" title="Elite">
+	<npc id="25909" level="85" type="RaidBoss" name="Carcs" title="Elite">
 		<race>HUMANOID</race>
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="635386.812192" hpRegen="1" mp="3693.6" mpRegen="6" />
@@ -258,13 +258,18 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
+			<skill id="4178" level="9" /> <!-- Flame Strike -->
+			<skill id="4180" level="9" /> <!-- Stun -->
+			<skill id="4173" level="9" /> <!-- Might -->
 		</skillList>
 		<collision>
 			<radius normal="11" grown="16" />
 			<height normal="38.5" grown="46.2" />
 		</collision>
 	</npc>
-	<npc id="25910" level="85" type="Monster" name="Drak" title="Elite">
+	<npc id="25910" level="85" type="RaidBoss" name="Drak" title="Elite">
 		<race>HUMANOID</race>
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="635386.812192" hpRegen="1" mp="3693.6" mpRegen="6" />
@@ -291,13 +296,18 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
+			<skill id="4178" level="9" /> <!-- Flame Strike -->
+			<skill id="4180" level="9" /> <!-- Stun -->
+			<skill id="4173" level="9" /> <!-- Might -->
 		</skillList>
 		<collision>
 			<radius normal="15" />
 			<height normal="33" />
 		</collision>
 	</npc>
-	<npc id="25911" level="85" type="Monster" name="Ourick" title="Elite">
+	<npc id="25911" level="85" type="RaidBoss" name="Ourick" title="Elite">
 		<race>HUMANOID</race>
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
 			<vitals hp="635386.812192" hpRegen="1" mp="3693.6" mpRegen="6" />
@@ -324,6 +334,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
+			<skill id="4178" level="9" /> <!-- Flame Strike -->
+			<skill id="4180" level="9" /> <!-- Stun -->
+			<skill id="4173" level="9" /> <!-- Might -->
 		</skillList>
 		<collision>
 			<radius normal="20.8" />
@@ -983,6 +998,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4178" level="10" /> <!-- Flame Strike -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 		<collision>
 			<radius normal="39" />
@@ -1014,7 +1034,7 @@
 			</drop>
 		</dropLists>
 	</npc>
-	<npc id="25926" level="90" type="Monster" name="Kuka" title="Jisra's Prefect">
+	<npc id="25926" level="90" type="RaidBoss" name="Kuka" title="Jisra's Prefect">
 		<parameters>
 			<param name="RaidSpawnMusic" value="Rm02_A" />
 			<skill name="RangeDDMagic_a" id="4178" level="2" />
@@ -1045,6 +1065,12 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4178" level="10" /> <!-- Flame Strike -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 		<collision>
 			<radius normal="30" />
@@ -1107,6 +1133,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
+			<skill id="4188" level="9" /> <!-- Bleed -->
+			<skill id="4180" level="9" /> <!-- Stun -->
+			<skill id="4173" level="9" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1319,6 +1350,10 @@
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
 			<skill id="4273" level="3" /> <!-- Dagger Resistance -->
 			<skill id="4274" level="1" /> <!-- Blunt Weapon Vulnerability -->
+			<skill id="48202" level="1" /> <!-- Katuba's Strike -->
+			<skill id="48203" level="1" /> <!-- Katuba's Stun -->
+			<skill id="48204" level="1" /> <!-- Katuba's Knock Down -->
+			<skill id="4178" level="10" /> <!-- Flame Strike -->
 		</skillList>
 		<collision>
 			<radius normal="45" />
@@ -1402,6 +1437,12 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="1" /> <!-- Bare Hands -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="48216" level="1" /> <!-- Deiman's Attack -->
+			<skill id="48217" level="1" /> <!-- Deiman's Ranged Knockback -->
+			<skill id="48218" level="1" /> <!-- Boss' Mass Blood Siphon -->
+			<skill id="48220" level="1" /> <!-- Hold -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4180" level="11" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1552,6 +1593,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="5" /> <!-- Blunt Weapon -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="48223" level="1" /> <!-- Satina's Attack -->
+			<skill id="48224" level="1" /> <!-- Satina's Ranged Attack -->
+			<skill id="48225" level="1" /> <!-- Sleep -->
+			<skill id="48226" level="1" /> <!-- Silence -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1694,6 +1740,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1815,6 +1863,12 @@
 		<skillList>
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48344" level="1" /> <!-- Ryuminir's Attack -->
+			<skill id="48345" level="1" /> <!-- Ryuminir's Ranged Attack -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1954,6 +2008,13 @@
 		<skillList>
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48346" level="1" /> <!-- Aizen's Attack -->
+			<skill id="48347" level="1" /> <!-- Aizen's Throw -->
+			<skill id="48348" level="1" /> <!-- Aizen's Throw -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4175" level="11" /> <!-- Haste -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2099,6 +2160,13 @@
 			<skill id="4416" level="12" /> <!-- Insects -->
 			<skill id="4071" level="1" /> <!-- Bow Resistance -->
 			<skill id="4116" level="2" /> <!-- Magic Damage Resistance -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48351" level="1" /> <!-- Tanas' Stun -->
+			<skill id="48353" level="4" /> <!-- Tanas' Poison -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
+			<skill id="4196" level="9" /> <!-- Decrease Speed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2406,6 +2474,13 @@
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48421" level="1" /> <!-- Dark Knight's Roar -->
+			<skill id="48422" level="1" /> <!-- Suppression -->
+			<skill id="48423" level="1" /> <!-- Dark Knight's Swing -->
+			<skill id="48424" level="1" /> <!-- Dark Knight's Swing -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2457,6 +2532,13 @@
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48425" level="1" /> <!-- Banshee's Swamp -->
+			<skill id="48426" level="1" /> <!-- Banshee's Bomb -->
+			<skill id="4195" level="11" /> <!-- Twister -->
+			<skill id="4197" level="11" /> <!-- Hold -->
+			<skill id="4183" level="11" /> <!-- Decrease P. Atk. -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2508,6 +2590,13 @@
 			<skill id="4416" level="3" /> <!-- Beasts -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48470" level="1" /> <!-- Beoro's Bite -->
+			<skill id="48471" level="1" /> <!-- Beoro's Vicious Strike -->
+			<skill id="48473" level="1" /> <!-- Beoro's Fear -->
+			<skill id="4178" level="9" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2572,6 +2661,13 @@
 			<skill id="4416" level="4" /> <!-- Animals -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48470" level="1" /> <!-- Beoro's Bite -->
+			<skill id="48471" level="1" /> <!-- Beoro's Vicious Strike -->
+			<skill id="48473" level="1" /> <!-- Beoro's Fear -->
+			<skill id="4178" level="9" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2640,6 +2736,12 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="8" /> <!-- Power Strike -->
+			<skill id="4171" level="8" /> <!-- Vortex -->
+			<skill id="4180" level="8" /> <!-- Stun -->
+			<skill id="4173" level="8" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25951" level="80" type="Monster" name="Sin Eater" title="Atingo's Favorite">
@@ -2734,6 +2836,13 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="8" /> <!-- Power Strike -->
+			<skill id="4171" level="8" /> <!-- Vortex -->
+			<skill id="4180" level="8" /> <!-- Stun -->
+			<skill id="4188" level="8" /> <!-- Bleed -->
+			<skill id="4173" level="8" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25953" level="85" type="RaidBoss" name="Petron" title="Sel Mahum Chieftain">
@@ -2774,6 +2883,14 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
+			<skill id="4180" level="9" /> <!-- Stun -->
+			<skill id="4188" level="9" /> <!-- Bleed -->
+			<skill id="4173" level="9" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25954" level="86" type="RaidBoss" name="Kerion" title="Mighty Turek Orc Warrior">
@@ -2823,6 +2940,14 @@
 			<skill id="4416" level="17" /> <!-- Orcs -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="10" /> <!-- Power Strike -->
+			<skill id="4171" level="10" /> <!-- Vortex -->
+			<skill id="4180" level="10" /> <!-- Stun -->
+			<skill id="4188" level="10" /> <!-- Bleed -->
+			<skill id="4173" level="10" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25955" level="88" type="RaidBoss" name="Furious Tukhak" title="Mighty Turek Orc Warrior">
@@ -2873,6 +2998,14 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="10" /> <!-- Power Strike -->
+			<skill id="4171" level="10" /> <!-- Vortex -->
+			<skill id="4180" level="10" /> <!-- Stun -->
+			<skill id="4188" level="10" /> <!-- Bleed -->
+			<skill id="4173" level="10" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25956" level="80" type="RaidBoss" name="Kesma" title="Reaper King">
@@ -2899,6 +3032,12 @@
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48542" level="1" /> <!-- Kesma's Lightning -->
+			<skill id="48543" level="1" /> <!-- Kesma's Attack -->
+			<skill id="4180" level="8" /> <!-- Stun -->
+			<skill id="4173" level="8" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25957" level="80" type="RaidBoss" name="Prais" title="Scorpion King">
@@ -2925,6 +3064,12 @@
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48544" level="1" /> <!-- Prais' Fire Slash -->
+			<skill id="48545" level="1" /> <!-- Prais' Breath -->
+			<skill id="48546" level="1" /> <!-- Burning Fire -->
+			<skill id="4175" level="8" /> <!-- Haste -->
 		</skillList>
 	</npc>
 	<npc id="25958" level="80" type="RaidBoss" name="Vira" title="Elemental King">
@@ -2951,6 +3096,12 @@
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="7" /> <!-- Spirits -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48547" level="1" /> <!-- Vira's Gravitational Sphere -->
+			<skill id="48548" level="1" /> <!-- Vira's Bomb -->
+			<skill id="48549" level="1" /> <!-- Vira's Bomb -->
+			<skill id="48550" level="1" /> <!-- Vira's Attack of Darkness -->
 		</skillList>
 	</npc>
 	<npc id="25959" level="80" type="RaidBoss" name="Heeder" title="Demon Prince">
@@ -2977,6 +3128,11 @@
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48551" level="1" /> <!-- Heeder's Thrust -->
+			<skill id="48552" level="1" /> <!-- Heeder's Attack Step -->
+			<skill id="4172" level="8" /> <!-- Stun -->
 		</skillList>
 	</npc>
 	<npc id="25960" level="80" type="RaidBoss" name="Hearak" title="Skeleton King">
@@ -3004,6 +3160,12 @@
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48553" level="1" /> <!-- Hearak's Growth -->
+			<skill id="48554" level="1" /> <!-- Hearak's Damage Reflection -->
+			<skill id="48555" level="1" /> <!-- Hearak's Roar -->
+			<skill id="48556" level="1" /> <!-- Hearak's Blade -->
 		</skillList>
 	</npc>
 	<npc id="25961" level="85" type="RaidBoss" name="Rilva" title="Insolence's Horror">
@@ -3054,6 +3216,14 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
+			<skill id="4180" level="9" /> <!-- Stun -->
+			<skill id="4188" level="9" /> <!-- Bleed -->
+			<skill id="4173" level="9" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25962" level="89" type="RaidBoss" name="Ryun" title="Insolence's Abyss">
@@ -3107,6 +3277,14 @@
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="10" /> <!-- Power Strike -->
+			<skill id="4171" level="10" /> <!-- Vortex -->
+			<skill id="4180" level="10" /> <!-- Stun -->
+			<skill id="4188" level="10" /> <!-- Bleed -->
+			<skill id="4173" level="10" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25963" level="93" type="RaidBoss" name="Chel" title="Insolence's Guardian">
@@ -3158,6 +3336,14 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4188" level="11" /> <!-- Bleed -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25964" level="87" type="RaidBoss" name="Iff" title="Valakas' Adept" element="FIRE">
@@ -3184,6 +3370,13 @@
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4178" level="10" /> <!-- Flame Strike -->
+			<skill id="4179" level="10" /> <!-- Power Strike -->
+			<skill id="4171" level="10" /> <!-- Vortex -->
+			<skill id="4180" level="10" /> <!-- Stun -->
+			<skill id="4173" level="10" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3247,6 +3440,13 @@
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4178" level="10" /> <!-- Flame Strike -->
+			<skill id="4179" level="10" /> <!-- Power Strike -->
+			<skill id="4171" level="10" /> <!-- Vortex -->
+			<skill id="4180" level="10" /> <!-- Stun -->
+			<skill id="4173" level="10" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3310,6 +3510,13 @@
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4178" level="10" /> <!-- Flame Strike -->
+			<skill id="4179" level="10" /> <!-- Power Strike -->
+			<skill id="4171" level="10" /> <!-- Vortex -->
+			<skill id="4180" level="10" /> <!-- Stun -->
+			<skill id="4173" level="10" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3373,6 +3580,13 @@
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4178" level="10" /> <!-- Flame Strike -->
+			<skill id="4179" level="10" /> <!-- Power Strike -->
+			<skill id="4171" level="10" /> <!-- Vortex -->
+			<skill id="4180" level="10" /> <!-- Stun -->
+			<skill id="4173" level="10" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3404,6 +3618,13 @@
 		<skillList>
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4192" level="10" /> <!-- Vampiric Touch -->
+			<skill id="4178" level="10" /> <!-- Flame Strike -->
+			<skill id="4196" level="10" /> <!-- Decrease Speed -->
+			<skill id="4197" level="10" /> <!-- Hold -->
+			<skill id="4182" level="10" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3507,6 +3728,13 @@
 		<skillList>
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="10" /> <!-- Power Strike -->
+			<skill id="4171" level="10" /> <!-- Vortex -->
+			<skill id="4192" level="10" /> <!-- Vampiric Touch -->
+			<skill id="4180" level="10" /> <!-- Stun -->
+			<skill id="4173" level="10" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3635,6 +3863,14 @@
 		<skillList>
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="1" /> <!-- Undead -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4192" level="11" /> <!-- Vampiric Touch -->
+			<skill id="4188" level="11" /> <!-- Bleed -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3762,6 +3998,14 @@
 		<skillList>
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4192" level="11" /> <!-- Vampiric Touch -->
+			<skill id="4188" level="11" /> <!-- Bleed -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3888,6 +4132,14 @@
 		<skillList>
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4192" level="11" /> <!-- Vampiric Touch -->
+			<skill id="4188" level="11" /> <!-- Bleed -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -4008,6 +4260,13 @@
 		<skillList>
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="10" /> <!-- Dragons -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
+			<skill id="4178" level="9" /> <!-- Flame Strike -->
+			<skill id="4180" level="9" /> <!-- Stun -->
+			<skill id="4173" level="9" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -4056,6 +4315,13 @@
 		<skillList>
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="10" /> <!-- Dragons -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
+			<skill id="4178" level="9" /> <!-- Flame Strike -->
+			<skill id="4180" level="9" /> <!-- Stun -->
+			<skill id="4173" level="9" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -4109,6 +4375,13 @@
 		<skillList>
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48732" level="1" /> <!-- Radin's Long Range Knockback -->
+			<skill id="48733" level="1" /> <!-- Fear -->
+			<skill id="48734" level="1" /> <!-- Strengthen Boss -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -4206,6 +4479,8 @@
 			<skill id="4416" level="2" /> <!-- Magical Creatures -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4032" level="9" /> <!-- Power Strike -->
+			<skill id="4073" level="9" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -4246,6 +4521,8 @@
 			<skill id="4416" level="2" /> <!-- Magical Creatures -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -4286,6 +4563,8 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -4336,6 +4615,9 @@
 			<skill id="4416" level="11" /> <!-- Giants -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4035" level="11" /> <!-- Poison -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -4386,6 +4668,8 @@
 			<skill id="4416" level="11" /> <!-- Giants -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>

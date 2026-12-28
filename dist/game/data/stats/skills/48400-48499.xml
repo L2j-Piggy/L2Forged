@@ -69,8 +69,27 @@
 	<skill id="48403" toLevel="2" name="Decrease Speed">
 		<!-- Due to Apherus' influence, your Speed is decreased. -->
 		<icon>icon.skill1160</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>TARGET</targetType>
+		<abnormalLevel>
+			<value level="1">1</value>
+			<value level="2">2</value>
+		</abnormalLevel>
+		<abnormalTime>1800</abnormalTime>
+		<abnormalType>SPEED_DOWN</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
 		<effectPoint>-500</effectPoint>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="Speed">
+				<amount>
+					<value level="1">-15</value>
+					<value level="2">-30</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48404" toLevel="1" name="Apherus' Annihilation Reward">
 		<!-- Apherus from the Garden of Genesis. Annihilation buffs. For 1 min.:. Acquired XP +50%. Acquired SP +50% -->
@@ -184,8 +203,33 @@
 	<skill id="48421" toLevel="1" name="Dark Knight's Roar">
 		<!-- A roar filled with powerful dark energy. The special class transformation is not available. -->
 		<icon>icon.skill19208</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>10</abnormalTime>
+		<abnormalType>PA_DOWN</abnormalType>
+		<activateRate>80</activateRate>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>300</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
+		<basicProperty>MAGIC</basicProperty>
 		<effectPoint>-1500</effectPoint>
+		<hitTime>1500</hitTime>
+		<isDebuff>true</isDebuff>
+		<magicLevel>90</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>15000</reuseDelay>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>-25</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>-25</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48422" toLevel="1" name="Suppression">
 		<!-- Speed decreased. -->
@@ -218,30 +262,115 @@
 		<!-- Dark Knight's powerful attack. -->
 		<icon>icon.skill1896</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<castRange>40</castRange>
+		<coolTime>500</coolTime>
 		<effectPoint>-1500</effectPoint>
+		<effectRange>400</effectRange>
+		<hitTime>1200</hitTime>
+		<magicLevel>90</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>5000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>22000</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48424" toLevel="1" name="Dark Knight's Swing">
 		<!-- Knocked down by a powerful dark attack. -->
 		<icon>icon.skill1896</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>3</abnormalTime>
+		<abnormalType>KNOCKDOWN</abnormalType>
+		<abnormalVisualEffect>KNOCKDOWN</abnormalVisualEffect>
+		<activateRate>70</activateRate>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>250</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
 		<effectPoint>-1500</effectPoint>
+		<hitTime>1500</hitTime>
+		<isDebuff>true</isDebuff>
+		<magicLevel>90</magicLevel>
+		<mpConsume>65</mpConsume>
+		<reuseDelay>15000</reuseDelay>
+		<trait>KNOCKBACK</trait>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>16000</power>
+			</effect>
+			<effect name="KnockBack">
+				<distance>400</distance>
+				<speed>500</speed>
+				<type>THROW_UP</type>
+				<chance>100</chance>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48425" toLevel="1" name="Banshee's Swamp">
 		<!-- Banshee's ability that removes basic buffs and transformations. -->
 		<icon>icon.skill50003</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>10</abnormalTime>
+		<abnormalType>SPEED_DOWN</abnormalType>
+		<activateRate>80</activateRate>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>250</affectRange>
+		<affectScope>RANGE</affectScope>
+		<basicProperty>MAGIC</basicProperty>
+		<castRange>700</castRange>
 		<effectPoint>-1500</effectPoint>
+		<effectRange>1100</effectRange>
+		<hitTime>1500</hitTime>
+		<isDebuff>true</isDebuff>
+		<isMagic>1</isMagic>
+		<magicLevel>90</magicLevel>
+		<mpConsume>65</mpConsume>
+		<reuseDelay>15000</reuseDelay>
+		<effects>
+			<effect name="Speed">
+				<amount>-40</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>-20</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48426" toLevel="1" name="Banshee's Bomb">
 		<!-- Banshee makes a powerful attack. -->
 		<icon>icon.skill50004</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>250</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
 		<effectPoint>-1500</effectPoint>
+		<effectRange>1100</effectRange>
+		<hitTime>1500</hitTime>
+		<isMagic>1</isMagic>
+		<magicLevel>90</magicLevel>
+		<mpConsume>65</mpConsume>
+		<reuseDelay>8000</reuseDelay>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>900</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48427" toLevel="1" name="Darion's Powers">
 		<!-- Darion is a demon that made a deal with Beleth obtaining incredible powers at the cost of his own health. -->
 		<icon>icon.skill11769</icon>
-		<operateType>A1</operateType>
+		<operateType>P</operateType>
 	</skill>
 	<skill id="48428" toLevel="1" name="Darion's Damage Reflection">
 		<!-- The effect lasts for 5 sec. Reflects 100% of received damage. -->
@@ -594,12 +723,41 @@
 	<skill id="48470" toLevel="1" name="Beoro's Bite">
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<castRange>40</castRange>
+		<coolTime>500</coolTime>
 		<effectPoint>-100</effectPoint>
+		<effectRange>400</effectRange>
+		<hitTime>1200</hitTime>
+		<magicLevel>85</magicLevel>
+		<mpConsume>55</mpConsume>
+		<reuseDelay>5000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>18000</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48471" toLevel="1" name="Beoro's Vicious Strike">
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>250</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
+		<coolTime>500</coolTime>
 		<effectPoint>-100</effectPoint>
+		<hitTime>1500</hitTime>
+		<magicLevel>85</magicLevel>
+		<mpConsume>65</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>15000</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48472" toLevel="1" name="Dagger Vulnerability">
 		<icon>icon.skill4461</icon>
@@ -755,6 +913,12 @@
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
 		<isMagic>2</isMagic>
+		<effects>
+			<effect name="VitalityPointsRate">
+				<amount>-100</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48490" toLevel="1" name="Mentor's Advice">
 		<!-- Your mentor's valuable advice makes you stronger. P. Atk. +1000 -->

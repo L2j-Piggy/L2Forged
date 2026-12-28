@@ -442,6 +442,14 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="8" /> <!-- Power Strike -->
+			<skill id="4171" level="8" /> <!-- Vortex -->
+			<skill id="4180" level="8" /> <!-- Stun -->
+			<skill id="4173" level="8" /> <!-- Might -->
+			<skill id="4174" level="8" /> <!-- Shield -->
 		</skillList>
 	</npc>
 	<npc id="18819" level="80" type="Monster" name="Orc Filled With Red Energy" title="Event Monster">
@@ -699,6 +707,14 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48374" level="2" /> <!-- Ice Emperor's Chain -->
+			<skill id="48375" level="3" /> <!-- Freezing Curse -->
+			<skill id="4179" level="10" /> <!-- Power Strike -->
+			<skill id="4171" level="10" /> <!-- Vortex -->
+			<skill id="4173" level="10" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1072,6 +1088,14 @@
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48374" level="2" /> <!-- Ice Emperor's Chain -->
+			<skill id="48375" level="3" /> <!-- Freezing Curse -->
+			<skill id="4179" level="10" /> <!-- Power Strike -->
+			<skill id="4171" level="10" /> <!-- Vortex -->
+			<skill id="4173" level="10" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1443,6 +1467,12 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="10" /> <!-- Power Strike -->
+			<skill id="4171" level="10" /> <!-- Vortex -->
+			<skill id="4180" level="10" /> <!-- Stun -->
+			<skill id="4173" level="10" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="18854" level="86" type="RaidBoss" name="Summoner Commander" title="Kelbim's Legion">
@@ -1469,6 +1499,12 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4195" level="10" /> <!-- Twister -->
+			<skill id="4178" level="10" /> <!-- Flame Strike -->
+			<skill id="4197" level="10" /> <!-- Hold -->
+			<skill id="4182" level="10" /> <!-- Poison -->
 		</skillList>
 	</npc>
 	<npc id="18855" level="86" type="RaidBoss" name="Wizard Commander" title="Kelbim's Legion">
@@ -1495,6 +1531,12 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4178" level="10" /> <!-- Flame Strike -->
+			<skill id="4195" level="10" /> <!-- Twister -->
+			<skill id="4196" level="10" /> <!-- Decrease Speed -->
+			<skill id="4197" level="10" /> <!-- Hold -->
 		</skillList>
 	</npc>
 	<npc id="18856" level="86" type="RaidBoss" name="Assaulter Commander" title="Kelbim's Legion">
@@ -1521,6 +1563,12 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4170" level="10" /> <!-- Mortal Blow -->
+			<skill id="4179" level="10" /> <!-- Power Strike -->
+			<skill id="4171" level="10" /> <!-- Vortex -->
+			<skill id="4175" level="10" /> <!-- Haste -->
 		</skillList>
 	</npc>
 	<npc id="18857" level="86" type="RaidBoss" name="Shooter Commander" title="Kelbim's Legion">
@@ -1547,6 +1595,12 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4191" level="10" /> <!-- Storm Strike -->
+			<skill id="4195" level="10" /> <!-- Twister -->
+			<skill id="4196" level="10" /> <!-- Decrease Speed -->
+			<skill id="4175" level="10" /> <!-- Haste -->
 		</skillList>
 	</npc>
 	<npc id="18858" level="86" type="RaidBoss" name="Warrior Commander" title="Kelbim's Legion">
@@ -1573,6 +1627,12 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="10" /> <!-- Power Strike -->
+			<skill id="4171" level="10" /> <!-- Vortex -->
+			<skill id="4188" level="10" /> <!-- Bleed -->
+			<skill id="4173" level="10" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="18859" level="86" type="RaidBoss" name="Healer Commander" title="Kelbim's Legion">
@@ -1599,6 +1659,12 @@
 			<skill id="4416" level="14" /> <!-- Humans -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4191" level="10" /> <!-- Storm Strike -->
+			<skill id="4197" level="10" /> <!-- Hold -->
+			<skill id="4183" level="10" /> <!-- Decrease P. Atk. -->
+			<skill id="4174" level="10" /> <!-- Shield -->
 		</skillList>
 	</npc>
 	<npc id="18860" level="92" type="RaidBoss" name="Vanguard Commander" title="Kelbim's Legion">

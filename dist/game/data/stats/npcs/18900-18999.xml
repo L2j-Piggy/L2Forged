@@ -225,6 +225,16 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4071" level="1" /> <!-- Bow Resistance -->
 			<skill id="4116" level="2" /> <!-- Magic Damage Resistance -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48115" level="1" /> <!-- Zaken Dancing Swords -->
+			<skill id="48116" level="1" /> <!-- Zaken's Bloody Tornado -->
+			<skill id="48256" level="1" /> <!-- Zaken's Blood Prison -->
+			<skill id="48521" level="1" /> <!-- Chaotic Zaken's Curse -->
+			<skill id="48520" level="1" /> <!-- Chaotic Zaken's Rage -->
+			<skill id="4218" level="1" /> <!-- Drain -->
+			<skill id="4219" level="1" /> <!-- Hold -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -287,6 +297,14 @@
 			<skill id="4416" level="12" /> <!-- Insects -->
 			<skill id="4071" level="1" /> <!-- Bow Resistance -->
 			<skill id="4116" level="2" /> <!-- Magic Damage Resistance -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48109" level="1" /> <!-- Queen Ant's Earthquake -->
+			<skill id="48110" level="1" /> <!-- Queen Ant's Rain of Stones -->
+			<skill id="48254" level="1" /> <!-- Queen Ant's Rain of Stones -->
+			<skill id="48519" level="1" /> <!-- Chaotic Queen Ant's Curse -->
+			<skill id="48518" level="1" /> <!-- Chaotic Queen Ant's Rage -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -348,6 +366,15 @@
 		<skillList>
 			<skill id="4416" level="13" /> <!-- Fairies -->
 			<skill id="4062" level="1" /> <!-- Orfen -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48111" level="1" /> <!-- Orfen's Poisonous Sound -->
+			<skill id="48112" level="1" /> <!-- Orfen's Ashen Strike -->
+			<skill id="48257" level="1" /> <!-- Orfen's Poison Storm -->
+			<skill id="48517" level="1" /> <!-- Chaotic Orfen's Curse -->
+			<skill id="48516" level="1" /> <!-- Chaotic Orfen's Rage -->
+			<skill id="4516" level="1" /> <!-- Orfen Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -408,6 +435,14 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="2" /> <!-- Magical Creatures -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48258" level="1" /> <!-- Core's Plasmic Shock -->
+			<skill id="48234" level="1" /> <!-- Core Plasma -->
+			<skill id="48237" level="1" /> <!-- Core Plasma -->
+			<skill id="48515" level="1" /> <!-- Chaotic Core's Curse -->
+			<skill id="48514" level="1" /> <!-- Chaotic Core's Rage -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -468,6 +503,15 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4127" level="2" /> <!-- Baium Attack -->
+			<skill id="48113" level="1" /> <!-- Baium's Earth Shaker -->
+			<skill id="48114" level="1" /> <!-- Baium's Lightning -->
+			<skill id="48243" level="1" /> <!-- Baium's Paralysis -->
+			<skill id="48255" level="1" /> <!-- Baium's Thunder Bolt -->
+			<skill id="4135" level="1" /> <!-- Baium Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -529,6 +573,15 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4127" level="2" /> <!-- Baium Attack -->
+			<skill id="48113" level="1" /> <!-- Baium's Earth Shaker -->
+			<skill id="48114" level="1" /> <!-- Baium's Lightning -->
+			<skill id="48243" level="1" /> <!-- Baium's Paralysis -->
+			<skill id="48255" level="1" /> <!-- Baium's Thunder Bolt -->
+			<skill id="4135" level="1" /> <!-- Baium Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -620,6 +673,14 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="10" /> <!-- Dragons -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48081" level="1" /> <!-- Behemoth's Ranged Attack -->
+			<skill id="48082" level="1" /> <!-- Behemoth's Ranged Fear -->
+			<skill id="48327" level="1" /> <!-- Ultimate Behemoth Roar -->
+			<skill id="48328" level="1" /> <!-- Ultimate Behemoth Curse -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -681,6 +742,16 @@
 		<skillList>
 			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48081" level="1" /> <!-- Behemoth's Ranged Attack -->
+			<skill id="48082" level="1" /> <!-- Behemoth's Ranged Fear -->
+			<skill id="48327" level="1" /> <!-- Ultimate Behemoth Roar -->
+			<skill id="48328" level="1" /> <!-- Ultimate Behemoth Curse -->
+			<skill id="48329" level="1" /> <!-- Ultimate Behemoth's Ranged Attack -->
+			<skill id="48330" level="1" /> <!-- Ultimate Behemoth's Ranged Fear -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2050,6 +2121,8 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<fortune>
@@ -2082,6 +2155,8 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4101" level="11" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<fortune>
@@ -2113,6 +2188,8 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4073" level="11" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<fortune>
@@ -2144,6 +2221,8 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<fortune>

@@ -354,6 +354,10 @@ import org.l2jmobius.gameserver.network.clientpackets.huntingzones.ExTimedHuntin
 
 import org.l2jmobius.gameserver.network.clientpackets.huntingzones.RequestMatchingzoneFieldEnterUserInfo;
 
+import org.l2jmobius.gameserver.network.clientpackets.huntingzones.RequestTimeRestrictFieldApplyReservation;
+
+import org.l2jmobius.gameserver.network.clientpackets.huntingzones.RequestTimeRestrictFieldCancelReservation;
+
 import org.l2jmobius.gameserver.network.clientpackets.huntpass.HuntpassSayhasToggle;
 
 import org.l2jmobius.gameserver.network.clientpackets.huntpass.RequestExL2PassBuyPass;
@@ -2234,9 +2238,9 @@ public enum ExClientPackets
 
 	// 563
 
-	EX_TIME_RESTRICT_FIELD_APPLY_RESERVATION(0x2E3, null, ConnectionState.IN_GAME),
+	EX_TIME_RESTRICT_FIELD_APPLY_RESERVATION(0x2E3, RequestTimeRestrictFieldApplyReservation::new, ConnectionState.IN_GAME),
 
-	EX_TIME_RESTRICT_FIELD_CANCEL_RESERVATION(0x2E4, null, ConnectionState.IN_GAME),
+	EX_TIME_RESTRICT_FIELD_CANCEL_RESERVATION(0x2E4, RequestTimeRestrictFieldCancelReservation::new, ConnectionState.IN_GAME),
 
 	EX_SERVERBATTLE_BOSSBATTLE_REWARD_INFO(0x2E5, null, ConnectionState.IN_GAME),
 

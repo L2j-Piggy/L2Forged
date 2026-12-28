@@ -581,43 +581,98 @@
 	</skill>
 	<skill id="48732" toLevel="1" name="Radin's Long Range Knockback">
 		<icon>icon.skill0000</icon>
-		<operateType>A1</operateType>
-		<abnormalTime>0</abnormalTime>
-		<castRange>-1</castRange>
-		<coolTime>0</coolTime>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalTime>3</abnormalTime>
+		<abnormalType>KNOCKDOWN</abnormalType>
+		<abnormalVisualEffect>KNOCKDOWN</abnormalVisualEffect>
+		<activateRate>70</activateRate>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>250</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
+		<coolTime>500</coolTime>
 		<effectPoint>-700</effectPoint>
+		<effectRange>1100</effectRange>
 		<hitTime>2000</hitTime>
 		<hpConsume>0</hpConsume>
-		<isMagic>1</isMagic>
-		<mpConsume>0</mpConsume>
+		<isDebuff>true</isDebuff>
+		<magicLevel>85</magicLevel>
+		<mpConsume>60</mpConsume>
 		<reuseDelay>15000</reuseDelay>
+		<trait>KNOCKBACK</trait>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>14000</power>
+			</effect>
+			<effect name="KnockBack">
+				<distance>400</distance>
+				<speed>500</speed>
+				<type>THROW_UP</type>
+				<chance>100</chance>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48733" toLevel="1" name="Fear">
 		<!-- Frightens the target making it move against own will. -->
 		<icon>icon.skill1092</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>5</abnormalTime>
+		<abnormalType>TURN_FLEE</abnormalType>
+		<abnormalVisualEffect>TURN_FLEE</abnormalVisualEffect>
+		<activateRate>65</activateRate>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<basicProperty>MAGIC</basicProperty>
 		<castRange>700</castRange>
 		<coolTime>0</coolTime>
 		<effectPoint>-700</effectPoint>
+		<effectRange>1100</effectRange>
 		<hitTime>1000</hitTime>
 		<hpConsume>0</hpConsume>
+		<isDebuff>true</isDebuff>
 		<isMagic>1</isMagic>
-		<mpConsume>0</mpConsume>
-		<reuseDelay>15000</reuseDelay>
+		<magicLevel>85</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>18000</reuseDelay>
+		<trait>DERANGEMENT</trait>
+		<effects>
+			<effect name="BlockControl" />
+			<effect name="Fear" />
+		</effects>
 	</skill>
 	<skill id="48734" toLevel="1" name="Strengthen Boss">
 		<icon>icon.skill0000</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>60</abnormalTime>
-		<castRange>-1</castRange>
+		<abnormalType>PA_UP</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
 		<coolTime>0</coolTime>
-		<effectPoint>0</effectPoint>
+		<effectPoint>800</effectPoint>
 		<hitTime>1000</hitTime>
 		<hpConsume>0</hpConsume>
 		<isMagic>1</isMagic>
-		<mpConsume>0</mpConsume>
-		<reuseDelay>0</reuseDelay>
+		<magicLevel>85</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>60000</reuseDelay>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>25</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>25</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48735" toLevel="1" name="Knight's Special Support Lv. 1">
 		<!-- Grants a knight's special support. <Effect>. With a certain chance, absorbs 3% of inflicted damage as MP. Zaken Doll's Sorcery Lv. 2 -->
@@ -1684,52 +1739,148 @@
 		<!-- A single physical attack. Power. 15,000. -->
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
 		<castRange>40</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>-100</effectPoint>
+		<effectRange>400</effectRange>
 		<hitTime>1500</hitTime>
+		<magicLevel>90</magicLevel>
+		<mpConsume>55</mpConsume>
+		<reuseDelay>5000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>15000</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48793" toLevel="1" name="Tantar Magic Strike">
 		<!-- A single magic attack. Power 300. -->
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
 		<castRange>600</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>-100</effectPoint>
+		<effectRange>1100</effectRange>
 		<hitTime>1000</hitTime>
 		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<magicLevel>90</magicLevel>
+		<mpConsume>55</mpConsume>
+		<reuseDelay>5000</reuseDelay>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>300</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48794" toLevel="2" name="Tantar Poison Shot">
 		<!-- Tantar's toxin that decreases HP over time. -->
 		<icon>icon.skill4035</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>
+			<value level="1">8</value>
+			<value level="2">9</value>
+		</abnormalLevel>
+		<abnormalTime>10</abnormalTime>
+		<abnormalType>POISON</abnormalType>
+		<abnormalVisualEffect>DOT_POISON</abnormalVisualEffect>
+		<activateRate>80</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>500</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>-100</effectPoint>
+		<effectRange>900</effectRange>
 		<hitTime>
 			<value level="1">1500</value>
 			<value level="2">1000</value>
 		</hitTime>
 		<isDebuff>true</isDebuff>
+		<magicLevel>90</magicLevel>
+		<mpConsume>55</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<trait>POISON</trait>
+		<effects>
+			<effect name="DamOverTime">
+				<power>
+					<value level="1">250</value>
+					<value level="2">350</value>
+				</power>
+				<ticks>2</ticks>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48795" toLevel="1" name="Tantar Mass Poison">
 		<!-- Tantar's toxin that decreases HP over time. -->
 		<icon>icon.skill4035</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>9</abnormalLevel>
+		<abnormalTime>10</abnormalTime>
+		<abnormalType>POISON</abnormalType>
+		<abnormalVisualEffect>DOT_POISON</abnormalVisualEffect>
+		<activateRate>80</activateRate>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>250</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<coolTime>500</coolTime>
 		<effectPoint>-100</effectPoint>
 		<hitTime>2000</hitTime>
 		<isDebuff>true</isDebuff>
+		<magicLevel>90</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>15000</reuseDelay>
+		<trait>POISON</trait>
+		<effects>
+			<effect name="DamOverTime">
+				<power>350</power>
+				<ticks>2</ticks>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48796" toLevel="2" name="Tantar Range Poison Attack">
 		<!-- Tantar's toxin that decreases HP over time. -->
 		<icon>icon.skill4035</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>
+			<value level="1">8</value>
+			<value level="2">9</value>
+		</abnormalLevel>
+		<abnormalTime>10</abnormalTime>
+		<abnormalType>POISON</abnormalType>
+		<abnormalVisualEffect>DOT_POISON</abnormalVisualEffect>
+		<activateRate>80</activateRate>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>200</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>-100</effectPoint>
+		<effectRange>600</effectRange>
 		<hitTime>4000</hitTime>
 		<isDebuff>true</isDebuff>
+		<magicLevel>90</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>15000</reuseDelay>
+		<trait>POISON</trait>
+		<effects>
+			<effect name="DamOverTime">
+				<power>
+					<value level="1">250</value>
+					<value level="2">350</value>
+				</power>
+				<ticks>2</ticks>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48797" toLevel="1" name="Presence of Tantar Aztacan">
 		<!-- You feel Aztacan's presence. Speed +100. Anomaly rate +50%. Rush and Dash skills cannot be used. -->

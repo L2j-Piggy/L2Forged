@@ -667,6 +667,8 @@
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="48589" level="4" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -712,6 +714,8 @@
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="48589" level="4" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -754,6 +758,8 @@
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="48589" level="8" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4078" level="12" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -800,6 +806,8 @@
 			<skill id="4415" level="9" /> <!-- Bow -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="48589" level="8" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4040" level="12" /> <!-- Power Shot -->
+			<skill id="4035" level="12" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -842,6 +850,9 @@
 			<skill id="4415" level="5" /> <!-- Blunt Weapon -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4100" level="12" /> <!-- Prominence -->
+			<skill id="4078" level="12" /> <!-- Flame Strike -->
+			<skill id="4035" level="12" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -887,6 +898,9 @@
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4078" level="12" /> <!-- Flame Strike -->
+			<skill id="4073" level="12" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>

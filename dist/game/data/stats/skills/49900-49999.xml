@@ -279,9 +279,105 @@
 		<!-- Level 1: Happy New Year!. Max HP +100. Max MP +100. P. Atk. +50. M. Atk. +50. P. Def. +50. M. Def. +50. Speed +1. Acquired XP/ SP +5% -->
 		<!-- Level 2: Merry Christmas!. Max HP +500. Max MP +500. P. Atk. +200. M. Atk. +200. P. Def. +200. M. Def. +200. Speed +2. PvE damage bonus +2%. MP Recovery Rate +8. Skill MP Consumption -2%. Acquired XP/ SP +15% -->
 		<icon>BranchSys.icon.br_xmas_present_fun_i00</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>
+			<value level="1">1</value>
+			<value level="2">2</value>
+		</abnormalLevel>
+		<abnormalTime>
+			<value level="1">1800</value>
+			<value level="2">10800</value>
+		</abnormalTime>
+		<abnormalType>EVENT_SANTA_REWARD</abnormalType>
 		<effectPoint>1</effectPoint>
-		<hitTime>1000</hitTime>
+		<isMagic>4</isMagic>
+		<stayAfterDeath>true</stayAfterDeath>
+		<canBeDispelled>false</canBeDispelled>
+		<irreplacableBuff>true</irreplacableBuff>
+		<effects>
+			<effect name="MaxHp">
+				<amount>
+					<value level="1">100</value>
+					<value level="2">500</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MaxMp">
+				<amount>
+					<value level="1">100</value>
+					<value level="2">500</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">50</value>
+					<value level="2">200</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>
+					<value level="1">50</value>
+					<value level="2">200</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">50</value>
+					<value level="2">200</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">50</value>
+					<value level="2">200</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>
+					<value level="1">5</value>
+					<value level="2">15</value>
+				</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>
+					<value level="1">5</value>
+					<value level="2">15</value>
+				</amount>
+			</effect>
+			<effect name="PveDamageBonus" fromLevel="2" toLevel="2">
+				<amount>2</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MpRegen" fromLevel="2" toLevel="2">
+				<amount>8</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicMpCost" fromLevel="2" toLevel="2">
+				<amount>-2</amount>
+				<magicType>0</magicType>
+			</effect>
+			<effect name="MagicMpCost" fromLevel="2" toLevel="2">
+				<amount>-2</amount>
+				<magicType>1</magicType>
+			</effect>
+			<effect name="MagicMpCost" fromLevel="2" toLevel="2">
+				<amount>-2</amount>
+				<magicType>3</magicType>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="49929" toLevel="1" name="Ice Chain">
 		<icon>icon.skill53003</icon>
@@ -742,22 +838,22 @@
 	<skill id="49983" toLevel="1" name="Valakas">
 		<!-- One of the six dragon children of Shillien. Valakas is the Fire Dragon who commands hot flames and summons fire storms. After taking severe wounds in the war against the gods, he has hidden away in the Forge of Gods. He is waiting for Shillien's call to end his long slumber. -->
 		<icon>icon.skillboss</icon>
-		<operateType>A2</operateType>
+		<operateType>P</operateType>
 	</skill>
 	<skill id="49984" toLevel="1" name="Fafurion">
 		<!-- The Water Dragon, one of the six dragons birthed by Shillien. He had been slumbering in the sea depths for a very long time, his fury subdued by the Elven Witch. Later the dragon awakened, powered by his fury, and now he seeks to resurrect Shillien. -->
 		<icon>icon.skillboss</icon>
-		<operateType>A2</operateType>
+		<operateType>P</operateType>
 	</skill>
 	<skill id="49985" toLevel="1" name="Lindvior">
 		<!-- One of the six dragons birthed by Shillien. He controls the power of wind, and his wings are able to summon a hurricane. Lindvior appeared in the western Aden seeking to resurrect the Black Dragon, and stays there to the present day making whirlwinds from the sky. The local villagers even named the western wind after him. -->
 		<icon>icon.skillboss</icon>
-		<operateType>A2</operateType>
+		<operateType>P</operateType>
 	</skill>
 	<skill id="49986" toLevel="1" name="Antharas">
 		<!-- The Earth Dragon, one the six dragon children of Shillien. Deeply wounded in the war against the gods, he had hidden away in the Dragon Valley in Giran. Fearing his possible return, humans tried to seal him away with a pact with Dasparion, but failed. Having gained Maluk's support, Antharas fell into a deep slumber, but now Shillien's call has awakened him. -->
 		<icon>icon.skillboss</icon>
-		<operateType>A2</operateType>
+		<operateType>P</operateType>
 	</skill>
 	<skill id="49987" toLevel="100" name="Total Damage Reduction">
 		<!-- Level 1: Received damage -1% -->

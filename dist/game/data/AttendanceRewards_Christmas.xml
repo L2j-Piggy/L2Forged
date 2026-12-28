@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="xsd/AttendanceRewards.xsd">
+	<!-- Week 1 -->
+	<item id="105538" count="1" /> <!-- Weekly Supply Pack (Time-limited) - Sealed -->
+	<item id="105539" count="1" /> <!-- Package: Growth Support (Time-limited) - Sealed -->
+	<item id="103568" count="1" /> <!-- Selection Coupon: Weapon - Base - Sealed -->
+	<item id="106469" count="100" /> <!-- Maphr's Scroll (Time-limited) - Sealed -->
+	<item id="103365" count="1" /> <!-- Special Hunting Zone Extra Pass Coupon (Time-limited) - Sealed -->
+	<item id="106462" count="1" /> <!-- Selection Coupon: Character Enhancement (Time-limited) - Sealed -->
+	<item id="97339" count="2" highlight="1" /> <!-- Scroll of Blessing - Armor - Sealed -->
+	
+	<!-- Week 2 -->
+	<item id="105538" count="1" /> <!-- Weekly Supply Pack (Time-limited) - Sealed -->
+	<item id="105539" count="1" /> <!-- Package: Growth Support (Time-limited) - Sealed -->
+	<item id="103569" count="1" /> <!-- Selection Coupon: Armor - Base - Sealed -->
+	<item id="106469" count="100" /> <!-- Maphr's Scroll (Time-limited) - Sealed -->
+	<item id="105693" count="2" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+	<item id="106462" count="1" /> <!-- Selection Coupon: Character Enhancement (Time-limited) - Sealed -->
+	<item id="94780" count="500" highlight="1" /> <!-- Growth Rune Fragment -->
+	
+	<!-- Week 3 -->
+	<item id="105538" count="1" /> <!-- Weekly Supply Pack (Time-limited) - Sealed -->
+	<item id="105850" count="1" /> <!-- Goodbye 2025 Gift Box (Time-limited) - Sealed (591 equiv. of Goodbye 2026) -->
+	<item id="105851" count="1" /> <!-- 2026 New Year Gift Box (Time-limited) - Sealed (591 equiv. of 2027 New Year) -->
+	<item id="107097" count="100" /> <!-- Sweet Honey Dark Beer (Time-limited) - Sealed -->
+	<item id="103365" count="1" /> <!-- Special Hunting Zone Extra Pass Coupon (Time-limited) - Sealed -->
+	<item id="101871" count="1" /> <!-- Selection Coupon: Upgrade Stone (Time-limited) - Sealed -->
+	<item id="106994" count="1" highlight="1" /> <!-- Gift Calendar's Selection Coupon: Doll (Time-limited) - Sealed -->
+	
+	<!-- Week 4 -->
+	<item id="105538" count="1" /> <!-- Weekly Supply Pack (Time-limited) - Sealed -->
+	<item id="105539" count="1" /> <!-- Package: Growth Support (Time-limited) - Sealed -->
+	<item id="102032" count="2" /> <!-- Selection Coupon: Accessory: Main - Sealed -->
+	<item id="107097" count="100" /> <!-- Sweet Honey Dark Beer (Time-limited) - Sealed -->
+	<item id="105693" count="2" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+	<item id="106029" count="1" /> <!-- Pack: Heroic Doll Summon Coupon and Legendary Doll Summon Coupon Piece (Time-limited) - Sealed -->
+	<item id="105462" count="1" highlight="1" /> <!-- Prestigious Cloak Package - Sealed -->
+</list>

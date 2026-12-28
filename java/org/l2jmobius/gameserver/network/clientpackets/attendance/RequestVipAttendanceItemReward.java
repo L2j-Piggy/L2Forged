@@ -69,6 +69,12 @@ public class RequestVipAttendanceItemReward extends ClientPacket
 			return;
 		}
 		
+		if (player.getLevel() < 76)
+		{
+			player.sendMessage("Attendance rewards are available for characters Lv. 76+.");
+			return;
+		}
+		
 		if (AttendanceRewardsConfig.PREMIUM_ONLY_ATTENDANCE_REWARDS && !player.hasPremiumStatus())
 		{
 			player.sendPacket(SystemMessageId.YOUR_VIP_RANK_IS_TOO_LOW_TO_RECEIVE_THE_REWARD);

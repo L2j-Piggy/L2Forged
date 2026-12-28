@@ -18,6 +18,9 @@
 		<operateType>P</operateType>
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>99</magicLevel>
+		<effects>
+			<effect name="DebuffBlock" />
+		</effects>
 	</skill>
 	<skill id="15208" toLevel="9" name="Weakened Chaos Shield">
 		<!-- Level 1: Armor Destruction. Weakens Lethal Strike Resistance. -->
@@ -707,7 +710,8 @@
 		<!-- A powerful blow on the target and nearby enemies. -->
 		<icon>icon.skill0036</icon>
 		<operateType>A1</operateType>
-		<targetType>TARGET</targetType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>10-20</affectLimit>
 		<affectObject>NOT_FRIEND</affectObject>
 		<affectRange>100</affectRange>
 		<affectScope>RANGE</affectScope>
@@ -717,9 +721,14 @@
 		<hitCancelTime>0</hitCancelTime>
 		<hitTime>2500</hitTime>
 		<magicCriticalRate>-5</magicCriticalRate>
-		<magicLevel>95</magicLevel>
-		<mpConsume>10</mpConsume>
+		<magicLevel>85</magicLevel>
+		<mpConsume>40</mpConsume>
 		<reuseDelay>5000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>15000</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="15248" toLevel="1" name="Nurka Howl">
 		<!-- Increases P. Atk. and Atk. Spd., decreases P. Def. -->
@@ -735,15 +744,29 @@
 		<hitTime>2000</hitTime>
 		<isMagic>1</isMagic>
 		<magicCriticalRate>-5</magicCriticalRate>
-		<magicLevel>95</magicLevel>
-		<mpConsume>10</mpConsume>
-		<reuseDelay>5000</reuseDelay>
+		<magicLevel>85</magicLevel>
+		<mpConsume>40</mpConsume>
+		<reuseDelay>45000</reuseDelay>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>25</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>-15</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="15249" toLevel="1" name="Nurka Fireball">
 		<!-- Deals massive M. damage. -->
 		<icon>icon.skill0003</icon>
 		<operateType>A1</operateType>
-		<targetType>TARGET</targetType>
+		<targetType>ENEMY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<attributeType>FIRE</attributeType>
 		<attributeValue>50</attributeValue>
@@ -754,9 +777,14 @@
 		<hitTime>2500</hitTime>
 		<isMagic>1</isMagic>
 		<magicCriticalRate>-5</magicCriticalRate>
-		<magicLevel>95</magicLevel>
-		<mpConsume>10</mpConsume>
+		<magicLevel>85</magicLevel>
+		<mpConsume>45</mpConsume>
 		<reuseDelay>5000</reuseDelay>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>550</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="15250" toLevel="1" name="Nurka's Cold Shoulders">
 		<!-- Binds all enemies who surround your character. -->
@@ -767,9 +795,10 @@
 		<abnormalTime>3</abnormalTime>
 		<abnormalType>AIRBIND</abnormalType>
 		<abnormalVisualEffect>AIRBIND</abnormalVisualEffect>
-		<activateRate>100</activateRate>
+		<activateRate>80</activateRate>
+		<affectLimit>10-20</affectLimit>
 		<affectObject>NOT_FRIEND</affectObject>
-		<affectRange>150</affectRange>
+		<affectRange>200</affectRange>
 		<affectScope>POINT_BLANK</affectScope>
 		<basicProperty>NONE</basicProperty>
 		<effectPoint>-707</effectPoint>
@@ -777,10 +806,13 @@
 		<isDebuff>true</isDebuff>
 		<isMagic>1</isMagic>
 		<magicCriticalRate>-5</magicCriticalRate>
-		<magicLevel>95</magicLevel>
-		<mpConsume>10</mpConsume>
-		<reuseDelay>5000</reuseDelay>
+		<magicLevel>85</magicLevel>
+		<mpConsume>50</mpConsume>
+		<reuseDelay>15000</reuseDelay>
 		<trait>AIRBIND</trait>
+		<effects>
+			<effect name="BlockActions" />
+		</effects>
 	</skill>
 	<skill id="15251" toLevel="1" name="Invincible Nurka">
 		<!-- Nurka won't attack. -->
@@ -798,10 +830,20 @@
 		<hitTime>2000</hitTime>
 		<isMagic>1</isMagic>
 		<magicCriticalRate>-5</magicCriticalRate>
-		<magicLevel>95</magicLevel>
-		<mpConsume>10</mpConsume>
-		<reuseDelay>5000</reuseDelay>
+		<magicLevel>85</magicLevel>
+		<mpConsume>50</mpConsume>
+		<reuseDelay>60000</reuseDelay>
 		<staticReuse>true</staticReuse>
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>80</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>80</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="15253" toLevel="1" name="Earth-rumbling Nurka">
 		<!-- Inflicts damage to target and nearby enemies, decreases Speed. -->
@@ -811,9 +853,10 @@
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>5</abnormalTime>
 		<abnormalType>SPEED_DOWN</abnormalType>
-		<activateRate>150</activateRate>
+		<activateRate>80</activateRate>
+		<affectLimit>10-20</affectLimit>
 		<affectObject>NOT_FRIEND</affectObject>
-		<affectRange>100</affectRange>
+		<affectRange>200</affectRange>
 		<affectScope>POINT_BLANK</affectScope>
 		<attributeType>EARTH</attributeType>
 		<attributeValue>50</attributeValue>
@@ -823,26 +866,39 @@
 		<hitTime>3000</hitTime>
 		<isDebuff>true</isDebuff>
 		<magicCriticalRate>-5</magicCriticalRate>
-		<magicLevel>95</magicLevel>
-		<mpConsume>10</mpConsume>
-		<reuseDelay>5000</reuseDelay>
+		<magicLevel>85</magicLevel>
+		<mpConsume>45</mpConsume>
+		<reuseDelay>12000</reuseDelay>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>350</power>
+			</effect>
+			<effect name="Speed">
+				<amount>-30</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="15254" toLevel="1" name="Nurka's Healing">
 		<!-- Restores your HP and allies' HP. -->
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
-		<affectObject>NOT_FRIEND</affectObject>
-		<affectRange>200</affectRange>
-		<affectScope>RANGE</affectScope>
-		<effectPoint>1</effectPoint>
+		<affectObject>FRIEND</affectObject>
+		<affectScope>SINGLE</affectScope>
+		<effectPoint>100</effectPoint>
 		<hitCancelTime>0</hitCancelTime>
 		<hitTime>1500</hitTime>
 		<isMagic>1</isMagic>
 		<magicCriticalRate>-5</magicCriticalRate>
-		<magicLevel>95</magicLevel>
-		<mpConsume>10</mpConsume>
-		<reuseDelay>5000</reuseDelay>
+		<magicLevel>85</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>45000</reuseDelay>
+		<effects>
+			<effect name="HealPercent">
+				<power>5</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="15255" toLevel="1" name="Defensive Nurka">
 		<!-- Nurka's P. Def. +50%. -->
@@ -850,18 +906,24 @@
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
-		<abnormalTime>7200</abnormalTime>
+		<abnormalTime>60</abnormalTime>
 		<abnormalType>PD_UP</abnormalType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
-		<effectPoint>1</effectPoint>
+		<effectPoint>100</effectPoint>
 		<hitCancelTime>0</hitCancelTime>
 		<hitTime>1000</hitTime>
 		<isMagic>1</isMagic>
 		<magicCriticalRate>-5</magicCriticalRate>
-		<magicLevel>95</magicLevel>
-		<mpConsume>10</mpConsume>
-		<reuseDelay>5000</reuseDelay>
+		<magicLevel>85</magicLevel>
+		<mpConsume>40</mpConsume>
+		<reuseDelay>60000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>50</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="15256" toLevel="1" name="Aggressive Nurka">
 		<!-- Nurka's P. Atk. +50%. -->
@@ -869,18 +931,24 @@
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
-		<abnormalTime>7200</abnormalTime>
+		<abnormalTime>60</abnormalTime>
 		<abnormalType>PA_UP</abnormalType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
-		<effectPoint>1</effectPoint>
+		<effectPoint>100</effectPoint>
 		<hitCancelTime>0</hitCancelTime>
 		<hitTime>1000</hitTime>
 		<isMagic>1</isMagic>
 		<magicCriticalRate>-5</magicCriticalRate>
-		<magicLevel>95</magicLevel>
-		<mpConsume>10</mpConsume>
-		<reuseDelay>5000</reuseDelay>
+		<magicLevel>85</magicLevel>
+		<mpConsume>40</mpConsume>
+		<reuseDelay>60000</reuseDelay>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>50</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="15257" toLevel="1" name="Resistance Blaze">
 		<!-- Speed decreased. -->

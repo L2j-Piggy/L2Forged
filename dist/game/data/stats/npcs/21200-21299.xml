@@ -2355,6 +2355,8 @@
 			<skill id="4413" level="11" /> <!-- Average M. Def. -->
 			<skill id="4414" level="3" /> <!-- Light Armor -->
 			<skill id="4415" level="5" /> <!-- Blunt Weapon -->
+			<skill id="4032" level="2" /> <!-- Power Strike -->
+			<skill id="4073" level="2" /> <!-- Stun -->
 		</skillList>
 	</npc>
 	<npc id="21257" level="18" type="Monster" name="Evil Eye Caretaker">

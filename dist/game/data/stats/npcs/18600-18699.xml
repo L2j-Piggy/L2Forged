@@ -666,6 +666,8 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
+			<skill id="4032" level="7" /> <!-- Power Strike -->
+			<skill id="4088" level="7" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="18635" level="70" type="Monster" name="Elder of Trials" element="WIND">
@@ -692,6 +694,9 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
+			<skill id="4066" level="7" /> <!-- Twister -->
+			<skill id="4047" level="7" /> <!-- Hold -->
+			<skill id="4065" level="7" /> <!-- Heal -->
 		</skillList>
 	</npc>
 	<npc id="18636" level="70" type="Monster" name="Warrior of Trials" element="WIND">
@@ -718,6 +723,8 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
+			<skill id="4032" level="7" /> <!-- Power Strike -->
+			<skill id="4088" level="7" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="18637" level="70" type="Monster" name="Archer of Trials" element="WIND">
@@ -744,6 +751,8 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
+			<skill id="4040" level="7" /> <!-- Power Shot -->
+			<skill id="4035" level="7" /> <!-- Poison -->
 		</skillList>
 	</npc>
 	<npc id="18638" level="70" type="Monster" name="Elite Daring Raider" title="Elmoreden" element="WIND">
@@ -798,6 +807,8 @@
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="16" /> <!-- HP Increase (8x) -->
+			<skill id="4040" level="9" /> <!-- Power Shot -->
+			<skill id="4035" level="9" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -835,6 +846,9 @@
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="16" /> <!-- HP Increase (8x) -->
+			<skill id="4066" level="9" /> <!-- Twister -->
+			<skill id="4047" level="9" /> <!-- Hold -->
+			<skill id="4065" level="9" /> <!-- Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -872,6 +886,9 @@
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="16" /> <!-- HP Increase (8x) -->
+			<skill id="4032" level="9" /> <!-- Power Strike -->
+			<skill id="4101" level="9" /> <!-- Vortex -->
+			<skill id="4072" level="9" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -909,6 +926,8 @@
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="16" /> <!-- HP Increase (8x) -->
+			<skill id="4040" level="9" /> <!-- Power Shot -->
+			<skill id="4035" level="9" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -972,6 +991,8 @@
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1008,6 +1029,9 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4066" level="10" /> <!-- Twister -->
+			<skill id="4047" level="10" /> <!-- Hold -->
+			<skill id="4065" level="10" /> <!-- Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1044,6 +1068,9 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4067" level="10" /> <!-- Blow -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
+			<skill id="4035" level="10" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1081,6 +1108,8 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4040" level="10" /> <!-- Power Shot -->
+			<skill id="4035" level="10" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1807,6 +1836,8 @@
 		<skillList>
 			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="4408" level="13" /> <!-- HP Increase (5x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4073" level="10" /> <!-- Stun -->
 		</skillList>
 	</npc>
 	<npc id="18677" level="83" type="Folk" name="Elven Elder Cat">
@@ -1858,6 +1889,14 @@
 			<skill id="4273" level="3" /> <!-- Dagger Resistance -->
 			<skill id="4274" level="1" /> <!-- Blunt Weapon Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
+			<skill id="4188" level="9" /> <!-- Bleed -->
+			<skill id="4192" level="9" /> <!-- Vampiric Touch -->
+			<skill id="4173" level="9" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1891,6 +1930,13 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4273" level="3" /> <!-- Dagger Resistance -->
 			<skill id="4274" level="1" /> <!-- Blunt Weapon Vulnerability -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4188" level="9" /> <!-- Bleed -->
+			<skill id="4180" level="9" /> <!-- Stun -->
+			<skill id="4174" level="9" /> <!-- Shield -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1925,6 +1971,14 @@
 			<skill id="4273" level="3" /> <!-- Dagger Resistance -->
 			<skill id="4274" level="1" /> <!-- Blunt Weapon Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4314" level="9" /> <!-- Holy Light Burst -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
+			<skill id="4197" level="9" /> <!-- Hold -->
+			<skill id="4175" level="9" /> <!-- Haste -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1958,6 +2012,13 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="4273" level="3" /> <!-- Dagger Resistance -->
 			<skill id="4274" level="1" /> <!-- Blunt Weapon Vulnerability -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4314" level="9" /> <!-- Holy Light Burst -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4196" level="9" /> <!-- Decrease Speed -->
+			<skill id="4174" level="9" /> <!-- Shield -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1992,6 +2053,14 @@
 			<skill id="4273" level="3" /> <!-- Dagger Resistance -->
 			<skill id="4274" level="1" /> <!-- Blunt Weapon Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
+			<skill id="4172" level="9" /> <!-- Stun -->
+			<skill id="4186" level="9" /> <!-- Hold -->
+			<skill id="4173" level="9" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2025,6 +2094,12 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="4273" level="3" /> <!-- Dagger Resistance -->
 			<skill id="4274" level="1" /> <!-- Blunt Weapon Vulnerability -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4172" level="9" /> <!-- Stun -->
+			<skill id="4183" level="9" /> <!-- Decrease P. Atk. -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2060,6 +2135,14 @@
 			<skill id="4273" level="3" /> <!-- Dagger Resistance -->
 			<skill id="4274" level="1" /> <!-- Blunt Weapon Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4178" level="9" /> <!-- Flame Strike -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
+			<skill id="4180" level="9" /> <!-- Stun -->
+			<skill id="4173" level="9" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2093,6 +2176,12 @@
 			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="4273" level="3" /> <!-- Dagger Resistance -->
 			<skill id="4274" level="1" /> <!-- Blunt Weapon Vulnerability -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4178" level="9" /> <!-- Flame Strike -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4180" level="9" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2127,6 +2216,14 @@
 			<skill id="4273" level="3" /> <!-- Dagger Resistance -->
 			<skill id="4274" level="1" /> <!-- Blunt Weapon Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
+			<skill id="4196" level="9" /> <!-- Decrease Speed -->
+			<skill id="4180" level="9" /> <!-- Stun -->
+			<skill id="4175" level="9" /> <!-- Haste -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2163,6 +2260,13 @@
 			<skill id="4416" level="7" /> <!-- Spirits -->
 			<skill id="4273" level="3" /> <!-- Dagger Resistance -->
 			<skill id="4274" level="1" /> <!-- Blunt Weapon Vulnerability -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4195" level="9" /> <!-- Twister -->
+			<skill id="4196" level="9" /> <!-- Decrease Speed -->
+			<skill id="4197" level="9" /> <!-- Hold -->
+			<skill id="4174" level="9" /> <!-- Shield -->
 		</skillList>
 		<dropLists>
 			<drop>

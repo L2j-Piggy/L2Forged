@@ -1164,6 +1164,7 @@
 		<parameters>
 			<skill name="HealMagic_a" id="4779" level="6" />
 			<skill name="SelfRangeBuff_a" id="4213" level="6" />
+			<skill name="RangeDDMagic_a" id="4178" level="6" />
 		</parameters>
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
@@ -1193,6 +1194,7 @@
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
 			<skill id="4213" level="6" /> <!-- Haste -->
 			<skill id="4779" level="6" /> <!-- Heal -->
+			<skill id="4178" level="6" /> <!-- Flame Strike -->
 		</skillList>
 		<exCrtEffect>true</exCrtEffect>
 		<ai type="MAGE" />

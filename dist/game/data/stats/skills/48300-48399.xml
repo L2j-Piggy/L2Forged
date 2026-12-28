@@ -312,19 +312,94 @@
 	<skill id="48327" toLevel="1" name="Ultimate Behemoth Roar">
 		<!-- Ultimate Behemoth Roar immobilizes the enemy. -->
 		<icon>icon.skill1481</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>4</abnormalTime>
+		<abnormalType>STUN</abnormalType>
+		<abnormalVisualEffect>STUN</abnormalVisualEffect>
+		<activateRate>70</activateRate>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>350</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<effectPoint>-137</effectPoint>
+		<hitTime>1500</hitTime>
+		<isDebuff>true</isDebuff>
+		<magicLevel>90</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>18000</reuseDelay>
+		<trait>SHOCK</trait>
+		<effects>
+			<effect name="BlockActions" />
+		</effects>
 	</skill>
 	<skill id="48328" toLevel="1" name="Ultimate Behemoth Curse">
 		<!-- The Ultimate Behemoth curses the enemy. Speed -30. Atk. Spd. -30. Casting Spd. -30. Received damage +10% -->
 		<icon>icon.skill0046</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>15</abnormalTime>
+		<abnormalType>SPEED_DOWN</abnormalType>
+		<activateRate>80</activateRate>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>400</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
+		<basicProperty>MAGIC</basicProperty>
 		<effectPoint>-100</effectPoint>
+		<hitTime>1500</hitTime>
+		<isDebuff>true</isDebuff>
+		<isMagic>1</isMagic>
+		<magicLevel>90</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>15000</reuseDelay>
+		<effects>
+			<effect name="Speed">
+				<amount>-30</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>-30</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>-30</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>-10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>-10</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48329" toLevel="1" name="Ultimate Behemoth's Ranged Attack">
 		<icon>icon.skill0036</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>250</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
+		<coolTime>500</coolTime>
 		<effectPoint>-100</effectPoint>
+		<effectRange>1100</effectRange>
+		<hitTime>1500</hitTime>
+		<magicLevel>90</magicLevel>
+		<mpConsume>65</mpConsume>
+		<reuseDelay>8000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>20000</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48330" toLevel="1" name="Ultimate Behemoth's Ranged Fear">
 		<!-- Afflicted with Fear and moving against own will. -->
@@ -508,29 +583,126 @@
 	<skill id="48344" toLevel="1" name="Ryuminir's Attack">
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<castRange>40</castRange>
+		<coolTime>500</coolTime>
 		<effectPoint>-1200</effectPoint>
+		<effectRange>400</effectRange>
+		<hitTime>1200</hitTime>
+		<magicLevel>90</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>5000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>20000</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48345" toLevel="1" name="Ryuminir's Ranged Attack">
 		<!-- Ryuminir's powerful strike stuns and immobilizes you. -->
 		<icon>icon.skill0100</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>4</abnormalTime>
+		<abnormalType>STUN</abnormalType>
+		<abnormalVisualEffect>STUN</abnormalVisualEffect>
+		<activateRate>70</activateRate>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>700</castRange>
+		<coolTime>500</coolTime>
 		<effectPoint>-1200</effectPoint>
+		<effectRange>1100</effectRange>
+		<hitTime>1500</hitTime>
+		<isDebuff>true</isDebuff>
+		<magicLevel>90</magicLevel>
+		<mpConsume>65</mpConsume>
+		<reuseDelay>12000</reuseDelay>
+		<trait>SHOCK</trait>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>16000</power>
+			</effect>
+			<effect name="BlockActions" />
+		</effects>
 	</skill>
 	<skill id="48346" toLevel="1" name="Aizen's Attack">
 		<icon>icon.skill1170</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<castRange>40</castRange>
+		<coolTime>500</coolTime>
 		<effectPoint>-1200</effectPoint>
+		<effectRange>400</effectRange>
+		<hitTime>1200</hitTime>
+		<magicLevel>90</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>5000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>20000</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48347" toLevel="1" name="Aizen's Throw">
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
+		<coolTime>500</coolTime>
 		<effectPoint>-1200</effectPoint>
+		<effectRange>1100</effectRange>
+		<hitTime>1500</hitTime>
+		<magicLevel>90</magicLevel>
+		<mpConsume>65</mpConsume>
+		<reuseDelay>8000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>16000</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48348" toLevel="1" name="Aizen's Throw">
 		<!-- Aizen's powerful attack stuns and immobilizes you. -->
 		<icon>icon.skill0100</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>4</abnormalTime>
+		<abnormalType>STUN</abnormalType>
+		<abnormalVisualEffect>STUN</abnormalVisualEffect>
+		<activateRate>70</activateRate>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>700</castRange>
+		<coolTime>500</coolTime>
 		<effectPoint>-1200</effectPoint>
+		<effectRange>1100</effectRange>
+		<hitTime>1500</hitTime>
+		<isDebuff>true</isDebuff>
+		<magicLevel>90</magicLevel>
+		<mpConsume>65</mpConsume>
+		<reuseDelay>15000</reuseDelay>
+		<trait>SHOCK</trait>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>14000</power>
+			</effect>
+			<effect name="BlockActions" />
+		</effects>
 	</skill>
 	<skill id="48349" toLevel="10" name="Long Range Blood Spear">
 		<icon>icon.skill0000</icon>
@@ -567,8 +739,31 @@
 	<skill id="48351" toLevel="1" name="Tanas' Stun">
 		<!-- Unable to move for 30 sec. due to Stun. -->
 		<icon>icon.skill0100</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>5</abnormalTime>
+		<abnormalType>STUN</abnormalType>
+		<abnormalVisualEffect>STUN</abnormalVisualEffect>
+		<activateRate>75</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>40</castRange>
+		<coolTime>500</coolTime>
 		<effectPoint>-100</effectPoint>
+		<effectRange>400</effectRange>
+		<hitTime>1200</hitTime>
+		<isDebuff>true</isDebuff>
+		<magicLevel>85</magicLevel>
+		<mpConsume>55</mpConsume>
+		<reuseDelay>15000</reuseDelay>
+		<trait>SHOCK</trait>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>14000</power>
+			</effect>
+			<effect name="BlockActions" />
+		</effects>
 	</skill>
 	<skill id="48352" toLevel="1" name="Infuse with Vitality">
 		<icon>icon.skill0000</icon>
@@ -582,8 +777,56 @@
 		<!-- Level 4: Max HP -40%. Applies Poison. -->
 		<!-- Level 5: Max HP -50%. Applies Poison. -->
 		<icon>icon.skill6815</icon>
-		<operateType>T</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>
+			<value level="1">6</value>
+			<value level="2">7</value>
+			<value level="3">8</value>
+			<value level="4">9</value>
+			<value level="5">10</value>
+		</abnormalLevel>
+		<abnormalTime>10</abnormalTime>
+		<abnormalType>POISON</abnormalType>
+		<abnormalVisualEffect>DOT_POISON</abnormalVisualEffect>
+		<activateRate>80</activateRate>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<basicProperty>MAGIC</basicProperty>
+		<castRange>600</castRange>
 		<effectPoint>-100</effectPoint>
+		<effectRange>1100</effectRange>
+		<hitTime>1500</hitTime>
+		<isDebuff>true</isDebuff>
+		<isMagic>1</isMagic>
+		<magicLevel>85</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>15000</reuseDelay>
+		<trait>POISON</trait>
+		<effects>
+			<effect name="MaxHp">
+				<amount>
+					<value level="1">-10</value>
+					<value level="2">-20</value>
+					<value level="3">-30</value>
+					<value level="4">-40</value>
+					<value level="5">-50</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DamOverTime">
+				<power>
+					<value level="1">200</value>
+					<value level="2">250</value>
+					<value level="3">300</value>
+					<value level="4">350</value>
+					<value level="5">400</value>
+				</power>
+				<ticks>2</ticks>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48354" toLevel="3" name="Ice Vicious Strike">
 		<icon>icon.skill0000</icon>
@@ -1123,7 +1366,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="48373" toLevel="1" name="Glakias' Summon">
+	<skill id="48373" toLevel="2" name="Glakias' Summon">
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>

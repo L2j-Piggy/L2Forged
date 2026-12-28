@@ -809,7 +809,7 @@
 		<handler name="monster">
 			<param name="minLevel">75</param>
 			<param name="maxLevel">99</param>
-			<param name="ids">22107,22108,22109,22122,22331,22111,22110,22112,22123,22116,22117,22118,22124,22113,22114,22115,22147,22148,22149,22275,22276,22277,22278</param>
+			<param name="ids">22107,22108,22109,22122,22331,22111,22110,22112,22123,22332,22116,22117,22118,22124,22334,22113,22114,22115,22333,22147,22148,22149,22150,22335,22275,22276,22277,22278,22292,22411,22412,22425,22424</param>
 		</handler>
 		<items>
 			<item id="94269" count="10" /> <!-- Scroll: Boost Attack - Sealed -->
@@ -817,6 +817,23 @@
 			<item id="97145" count="50" /> <!-- Ancient Adena -->
 			<item id="102957" count="1" /> <!-- Transcendent Instance Zone Pack: Soulshot Ticket - Sealed -->
 			<item id="97247" count="3" /> <!-- Asofe - Sealed -->
+			<item id="97224" count="20" /> <!-- Mission Points -->
+		</items>
+	</reward>
+	<reward id="9500" reward_id="95001" name="Hunt in the transcendent instance zone" requiredCompletion="300" dailyReset="true" duration="DAY" isOneTime="false">
+		<!-- Christmas event variant of 1500: includes Golden Key (103330) x1. -->
+		<handler name="monster">
+			<param name="minLevel">75</param>
+			<param name="maxLevel">99</param>
+			<param name="ids">22107,22108,22109,22122,22331,22111,22110,22112,22123,22332,22116,22117,22118,22124,22334,22113,22114,22115,22333,22147,22148,22149,22150,22335,22275,22276,22277,22278,22292,22411,22412,22425,22424</param>
+		</handler>
+		<items>
+			<item id="94269" count="10" /> <!-- Scroll: Boost Attack - Sealed -->
+			<item id="94271" count="10" /> <!-- Scroll: Boost Defense - Sealed -->
+			<item id="97145" count="50" /> <!-- Ancient Adena -->
+			<item id="102957" count="1" /> <!-- Transcendent Instance Zone Pack: Soulshot Ticket - Sealed -->
+			<item id="97247" count="3" /> <!-- Asofe - Sealed -->
+			<item id="103330" count="1" /> <!-- Golden Key (Time-limited) - Sealed -->
 			<item id="97224" count="20" /> <!-- Mission Points -->
 		</items>
 	</reward>
@@ -832,6 +849,19 @@
 			<item id="97224" count="35" /> <!-- Mission Points -->
 		</items>
 	</reward>
+	<reward id="9511" reward_id="95111" name="Explore Alligator Island" requiredCompletion="100" dailyReset="true" duration="DAY" isOneTime="false">
+		<!-- Christmas event variant of 1511: includes Golden Key (103330) x3. -->
+		<handler name="monster">
+			<param name="minLevel">70</param>
+			<param name="maxLevel">99</param>
+			<param name="ids">22192,22197</param>
+		</handler>
+		<items>
+			<item id="94780" count="2" /> <!-- Growth Rune Fragment - Sealed -->
+			<item id="103330" count="3" /> <!-- Golden Key (Time-limited) - Sealed -->
+			<item id="97224" count="35" /> <!-- Mission Points -->
+		</items>
+	</reward>
 	<reward id="1512" reward_id="15121" name="Incessant Training" requiredCompletion="1" dailyReset="true" duration="DAY" isOneTime="false">
 		<!-- A reward is given for killing one of the following monsters in the Training Zone: Boojudu, Petron, Kerion, Furious Tukhak, Rilva, Ryun, Chel, Susceptor Primo, Susceptor Prime, Lakarta, Bykant, Hacepsute, Royal Bee, Fier. To learn more, check the 'General' section of the Special Zones UI. -->
 		<handler name="monster">
@@ -841,7 +871,23 @@
 		</handler>
 		<items>
 			<item id="97145" count="50" /> <!-- Ancient Adena -->
+			<item id="97415" count="30" /> <!-- Red Lantern (Time-limited) - Sealed -->
 			<item id="97247" count="3" /> <!-- Asofe - Sealed -->
+			<item id="97224" count="20" /> <!-- Mission Points -->
+		</items>
+	</reward>
+	<reward id="9512" reward_id="95121" name="Incessant Training" requiredCompletion="1" dailyReset="true" duration="DAY" isOneTime="false">
+		<!-- Christmas event variant of 1512: includes Golden Key (103330) x3. -->
+		<handler name="monster">
+			<param name="minLevel">76</param>
+			<param name="maxLevel">99</param>
+			<param name="ids">25952,25953,25954,25955,25961,25962,25963</param>
+		</handler>
+		<items>
+			<item id="97145" count="50" /> <!-- Ancient Adena -->
+			<item id="97415" count="30" /> <!-- Red Lantern (Time-limited) - Sealed -->
+			<item id="97247" count="3" /> <!-- Asofe - Sealed -->
+			<item id="103330" count="3" /> <!-- Golden Key (Time-limited) - Sealed -->
 			<item id="97224" count="20" /> <!-- Mission Points -->
 		</items>
 	</reward>
@@ -890,6 +936,19 @@
 		<items>
 			<item id="98037" count="2" /> <!-- +0 ~ +4 Cloak of Protection Pack - Sealed -->
 			<item id="97145" count="100" /> <!-- Ancient Adena -->
+		</items>
+	</reward>
+	<reward id="9525" reward_id="95251" name="Hunt in the Tower of Insolence" requiredCompletion="100" dailyReset="true" duration="DAY" isOneTime="false">
+		<!-- Christmas event variant of 1525: includes Golden Key (103330) x3. -->
+		<handler name="monster">
+			<param name="minLevel">80</param>
+			<param name="maxLevel">99</param>
+			<param name="ids">22564,22569,22574,22579,22584,22589,22593,22597,22601,22605,22609,22613</param>
+		</handler>
+		<items>
+			<item id="98037" count="2" /> <!-- +0 ~ +4 Cloak of Protection Pack - Sealed -->
+			<item id="97145" count="100" /> <!-- Ancient Adena -->
+			<item id="103330" count="3" /> <!-- Golden Key (Time-limited) - Sealed -->
 		</items>
 	</reward>
 	<!--

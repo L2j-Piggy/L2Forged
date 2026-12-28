@@ -4201,6 +4201,39 @@
 			<disabled id="118" />
 		</disabledDolls>
 	</coupon>
+	<coupon itemId="105673" summonCount="1"> <!-- Doll Summon Coupon (Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="HEROIC" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
 	<coupon itemId="105693" summonCount="11"> <!-- Doll Summon Coupon (Common - Heroic) - 11-time (Time-limited) -->
 		<chanceGroups>
 			<group grade="COMMON" chance="30" />

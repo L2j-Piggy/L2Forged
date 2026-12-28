@@ -143,6 +143,9 @@
 	</skill>
 	<skill id="1048105" toLevel="1" name="Vicious Strike">
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<affectObject>NOT_FRIEND</affectObject>
 		<castRange>40</castRange>
 		<coolTime>800</coolTime>
 		<effectPoint>-100</effectPoint>
@@ -163,6 +166,10 @@
 	</skill>
 	<skill id="1048107" toLevel="1" name="Bomb">
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>RANGE</affectScope>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
 		<castRange>600</castRange>
 		<effectPoint>-100</effectPoint>
 		<hitTime>3000</hitTime>
@@ -183,6 +190,9 @@
 		<!-- Attacks the target. -->
 		<icon>icon.s_vulkan_blunt_batting_high</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<affectObject>NOT_FRIEND</affectObject>
 		<castRange>300</castRange>
 		<coolTime>200</coolTime>
 		<effectPoint>-9</effectPoint>
@@ -307,6 +317,10 @@
 		<!-- <Hold skill>. Attacks the target and nearby enemies 484 times. Applies <font color="FFFFFF">Icing</font>. <font color="FFFFFF">Icing</font>. Anomaly: Hold. Duration: 5 sec. -->
 		<icon>icon.s_avalanche</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>RANGE</affectScope>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>300</affectRange>
 		<castRange>900</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>-1000</effectPoint>

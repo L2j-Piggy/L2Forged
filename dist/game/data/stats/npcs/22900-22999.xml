@@ -131,6 +131,9 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="2" /> <!-- AoE Attack Resistance -->
+			<skill id="4087" level="11" /> <!-- Blaze -->
+			<skill id="4047" level="11" /> <!-- Hold -->
+			<skill id="4065" level="11" /> <!-- Heal -->
 		</skillList>
 	</npc>
 	<npc id="22904" level="88" type="Monster" name="Deacon" element="FIRE">
@@ -186,6 +189,9 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="4" /> <!-- AoE Attack Resistance -->
+			<skill id="4100" level="11" /> <!-- Prominence -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
+			<skill id="4035" level="11" /> <!-- Poison -->
 		</skillList>
 	</npc>
 	<npc id="22906" level="90" type="Monster" name="High Elder" element="FIRE">
@@ -292,6 +298,8 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="4" /> <!-- Animals -->
+			<skill id="4032" level="1" /> <!-- Power Strike -->
+			<skill id="4073" level="1" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -323,6 +331,8 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="4" /> <!-- Animals -->
+			<skill id="4032" level="2" /> <!-- Power Strike -->
+			<skill id="4088" level="2" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -354,6 +364,8 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="4" /> <!-- Animals -->
+			<skill id="4032" level="2" /> <!-- Power Strike -->
+			<skill id="4101" level="2" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -385,6 +397,8 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="4" /> <!-- Animals -->
+			<skill id="4032" level="1" /> <!-- Power Strike -->
+			<skill id="4073" level="1" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -419,6 +433,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="6" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -457,6 +473,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="6" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4101" level="11" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -510,6 +528,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="6" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4073" level="11" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -560,6 +580,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="6" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -602,6 +624,8 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4073" level="11" /> <!-- Stun -->
 		</skillList>
 	</npc>
 	<npc id="22923" level="88" type="Monster" name="Elite Raider" element="EARTH">
@@ -633,6 +657,9 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4101" level="11" /> <!-- Vortex -->
+			<skill id="4072" level="11" /> <!-- Stun -->
 		</skillList>
 	</npc>
 	<npc id="22924" level="88" type="Monster" name="Archon of Darkness" title="Vander's Apostle" element="EARTH">
@@ -664,6 +691,8 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="16" /> <!-- HP Increase (8x) -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -705,6 +734,7 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4066" level="11" /> <!-- Twister -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -747,6 +777,8 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4040" level="11" /> <!-- Power Shot -->
+			<skill id="4035" level="11" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -803,6 +835,9 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4067" level="11" /> <!-- Blow -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
+			<skill id="4035" level="11" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -936,6 +971,9 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4035" level="10" /> <!-- Poison -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -988,6 +1026,9 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4035" level="10" /> <!-- Poison -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1030,6 +1071,9 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4035" level="10" /> <!-- Poison -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1072,6 +1116,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1114,6 +1160,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1166,6 +1214,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1208,6 +1258,9 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="5620" level="6" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4035" level="10" /> <!-- Poison -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1251,6 +1304,9 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="5620" level="6" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4035" level="10" /> <!-- Poison -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1293,6 +1349,9 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="5620" level="6" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4035" level="10" /> <!-- Poison -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1345,6 +1404,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1387,6 +1448,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1429,6 +1492,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1472,6 +1537,8 @@
 			<skill id="4071" level="5" /> <!-- Bow Resistance -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1525,6 +1592,8 @@
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1569,6 +1638,8 @@
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1613,6 +1684,8 @@
 			<skill id="4439" level="5" /> <!-- Greater Hold Resistance -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4073" level="10" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1657,6 +1730,9 @@
 			<skill id="4453" level="2" /> <!-- Sleep Vulnerability -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4035" level="10" /> <!-- Poison -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1712,6 +1788,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1767,6 +1845,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4073" level="10" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1822,6 +1902,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>

@@ -105,7 +105,7 @@ public class GlakiasEasy extends Script
 		}
 		
 		SkillHolder skillToCast = null;
-		final double currentHpPercentage = npc.getCurrentHp() / npc.getMaxHp();
+		final double currentHpPercentage = (npc.getCurrentHp() * 100.0) / npc.getMaxHp();
 		if (currentHpPercentage > 45)
 		{
 			if (getRandom(100) < 40)
@@ -126,7 +126,7 @@ public class GlakiasEasy extends Script
 				}
 			}
 		}
-		else if ((currentHpPercentage < 45) && (getRandom(100) < 40))
+		else if ((currentHpPercentage <= 45) && (getRandom(100) < 40))
 		{
 			final int randomSkill = getRandom(4);
 			switch (randomSkill)
@@ -172,7 +172,7 @@ public class GlakiasEasy extends Script
 		}
 		
 		SkillHolder skillToCast = null;
-		final double currentHpPercentage = npc.getCurrentHp() / npc.getMaxHp();
+		final double currentHpPercentage = (npc.getCurrentHp() * 100.0) / npc.getMaxHp();
 		if (currentHpPercentage > 45)
 		{
 			if (getRandom(100) < 40)
@@ -193,7 +193,7 @@ public class GlakiasEasy extends Script
 				}
 			}
 		}
-		else if ((currentHpPercentage < 45) && (getRandom(100) < 40))
+		else if ((currentHpPercentage <= 45) && (getRandom(100) < 40))
 		{
 			final int randomSkill = getRandom(4);
 			switch (randomSkill)

@@ -671,7 +671,7 @@
 			<stat type="pDef">1</stat>
 		</stats>
 	</item>
-	<item id="103442" name="Rudolph's Battle Support Pouch (Time-limited)" additionalName="Sealed" type="EtcItem">
+	<item id="103442" name="Rudolph's Growth Support Pouch (Time-limited)" additionalName="Sealed" type="EtcItem">
 		<!-- Double-click to obtain various items. -->
 		<set name="icon" val="icon.xmas_present_i00" />
 		<set name="default_action" val="PEEL" />
@@ -683,8 +683,8 @@
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="ExtractableItems" />
 		<capsuled_items>
+			<item id="103752" min="5" max="5" chance="100" /> <!-- XP Growth Scroll (Time-limited) - Sealed -->
 			<item id="95848" min="2" max="2" chance="100" /> <!-- Christmas Transformation Scroll (Time-limited) - Sealed -->
-			<item id="103752" min="1" max="1" chance="100" /> <!-- XP Growth Scroll (Time-limited) - Sealed -->
 		</capsuled_items>
 	</item>
 	<item id="103443" name="Santa Claus' Battle Support Pouch (Time-limited)" additionalName="Sealed" type="EtcItem">
@@ -699,9 +699,9 @@
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="ExtractableItems" />
 		<capsuled_items>
-			<item id="103748" min="1" max="1" chance="100" /> <!-- Scroll: Boost Attack (Time-limited) - Sealed -->
+			<item id="103748" min="5" max="5" chance="100" /> <!-- Scroll: Boost Attack (Time-limited) - Sealed -->
+			<item id="95848" min="5" max="5" chance="100" /> <!-- Christmas Transformation Scroll (Time-limited) - Sealed -->
 			<item id="3031" min="50" max="50" chance="100" /> <!-- Spirit Ore - Sealed -->
-			<item id="98697" min="5" max="5" chance="100" /> <!-- Soulshot Ticket (Time-limited) - Sealed -->
 		</capsuled_items>
 	</item>
 	<item id="103444" name="Santa Claus' Battle Support Pouch (Time-limited)" additionalName="Sealed" type="EtcItem">
@@ -767,13 +767,14 @@
 		<set name="is_sellable" val="false" />
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="ExtractableItems" />
-		<set name="extractableCountMin" val="3" />
-		<set name="extractableCountMax" val="3" />
+		<set name="extractableCountMin" val="4" />
+		<set name="extractableCountMax" val="4" />
 		<capsuled_items>
 			<item id="97597" min="50" max="50" chance="42.5" /> <!-- Selected Jewel Coupon - Sealed -->
 			<item id="105577" min="1" max="1" chance="42.5" /> <!-- Mother Tree's Orphanage Time Stone (Time-limited) - Sealed -->
 			<item id="97597" min="20" max="20" chance="100" /> <!-- Selected Jewel Coupon - Sealed -->
 			<item id="94780" min="30" max="30" chance="100" /> <!-- Growth Rune Fragment - Sealed -->
+			<item id="95848" min="20" max="20" chance="100" /> <!-- Christmas Transformation Scroll (Time-limited) - Sealed -->
 		</capsuled_items>
 	</item>
 	<item id="103448" name="Christmas Gift Box (Time-limited)" additionalName="Sealed" type="EtcItem">

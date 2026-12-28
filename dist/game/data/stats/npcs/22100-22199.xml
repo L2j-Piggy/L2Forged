@@ -3210,6 +3210,9 @@
 			<skill id="4413" level="11" /> <!-- Average M. Def. -->
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
+			<skill id="4066" level="9" /> <!-- Twister -->
+			<skill id="4035" level="9" /> <!-- Poison -->
+			<skill id="4047" level="9" /> <!-- Hold -->
 		</skillList>
 	</npc>
 	<npc id="22179" level="80" type="Monster" name="Orc Shaman">
@@ -3249,6 +3252,9 @@
 			<skill id="4413" level="11" /> <!-- Average M. Def. -->
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
+			<skill id="4066" level="9" /> <!-- Twister -->
+			<skill id="4035" level="9" /> <!-- Poison -->
+			<skill id="4047" level="9" /> <!-- Hold -->
 		</skillList>
 	</npc>
 	<npc id="22180" level="80" type="Monster" name="Orc Shooter">

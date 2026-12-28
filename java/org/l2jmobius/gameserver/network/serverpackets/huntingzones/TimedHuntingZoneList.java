@@ -29,6 +29,7 @@ import org.l2jmobius.gameserver.data.xml.TimedHuntingZoneData;
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.zone.ZoneId;
 import org.l2jmobius.gameserver.managers.GlobalVariablesManager;
+import org.l2jmobius.gameserver.managers.InstanceManager;
 import org.l2jmobius.gameserver.mechanics.variables.PlayerVariables;
 import org.l2jmobius.gameserver.network.GameClient;
 import org.l2jmobius.gameserver.network.ServerPackets;
@@ -113,14 +114,16 @@ public class TimedHuntingZoneList extends ServerPacket
 				isFieldActivated = false;
 			}
 			
+			final boolean hasMatchingEntryAvailable = !holder.isMatchingZone() || (holder.getInstanceId() <= 0) || (InstanceManager.getInstance().getInstanceTime(_player, holder.getInstanceId()) <= currentTime);
+			final boolean directMatchingEntry = holder.isMatchingZone() && isFieldActivated && InstanceSchedulesConfig.isMatchingZoneContinuousOpen(zoneId);
 			buffer.writeByte(isFieldActivated);
-			buffer.writeByte(0); // bUserBound
-			buffer.writeByte(0); // bCanReEnter
+			buffer.writeByte(directMatchingEntry); // bUserBound
+			buffer.writeByte(directMatchingEntry && hasMatchingEntryAvailable); // bCanReEnter
 			buffer.writeByte(holder.zonePremiumUserOnly()); // bIsInZonePCCafeUserOnly
 			buffer.writeByte(_player.hasPremiumStatus()); // bIsPCCafeUser
 			buffer.writeByte(holder.useWorldPrefix()); // bWorldInZone
 			buffer.writeByte(0); // bCanUseEntranceTicket
-			buffer.writeInt(0); // nEntranceCount
+			buffer.writeInt(holder.isMatchingZone() && isFieldActivated && hasMatchingEntryAvailable ? 1 : 0); // nEntranceCount
 			buffer.writeByte(0); // 563 - bReserved
 		}
 	}

@@ -132,6 +132,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="48109" level="1" /> <!-- Queen Ant's Earthquake -->
+			<skill id="48110" level="1" /> <!-- Queen Ant's Rain of Stones -->
+			<skill id="48254" level="1" /> <!-- Queen Ant's Rain of Stones -->
+			<skill id="48519" level="1" /> <!-- Chaotic Queen Ant's Curse -->
+			<skill id="48518" level="1" /> <!-- Chaotic Queen Ant's Rage -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -204,6 +209,12 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4127" level="2" /> <!-- Baium Attack -->
+			<skill id="48113" level="1" /> <!-- Baium's Earth Shaker -->
+			<skill id="48114" level="1" /> <!-- Baium's Lightning -->
+			<skill id="48243" level="1" /> <!-- Baium's Paralysis -->
+			<skill id="48255" level="1" /> <!-- Baium's Thunder Bolt -->
+			<skill id="4135" level="1" /> <!-- Baium Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -258,6 +269,8 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="8" /> <!-- Angels -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
 		</skillList>
 	</npc>
 	<npc id="25741" level="85" type="Monster" name="Angel's Staff" title="Raid Minion">
@@ -283,6 +296,8 @@
 		<skillList>
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="4414" level="3" /> <!-- Light Armor -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4073" level="10" /> <!-- Stun -->
 		</skillList>
 	</npc>
 	<npc id="25742" level="85" type="RaidBoss" name="Core's Priest Decar" title="High Elite">
@@ -318,6 +333,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="5" /> <!-- Blunt Weapon -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="48258" level="1" /> <!-- Core's Plasmic Shock -->
+			<skill id="48234" level="1" /> <!-- Core Plasma -->
+			<skill id="48237" level="1" /> <!-- Core Plasma -->
+			<skill id="48515" level="1" /> <!-- Chaotic Core's Curse -->
+			<skill id="48514" level="1" /> <!-- Chaotic Core's Rage -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -383,6 +403,12 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="5" /> <!-- Blunt Weapon -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="48111" level="1" /> <!-- Orfen's Poisonous Sound -->
+			<skill id="48112" level="1" /> <!-- Orfen's Ashen Strike -->
+			<skill id="48257" level="1" /> <!-- Orfen's Poison Storm -->
+			<skill id="48517" level="1" /> <!-- Chaotic Orfen's Curse -->
+			<skill id="48516" level="1" /> <!-- Chaotic Orfen's Rage -->
+			<skill id="4516" level="1" /> <!-- Orfen Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -484,6 +510,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="7" /> <!-- Power Strike -->
+			<skill id="4171" level="7" /> <!-- Vortex -->
+			<skill id="4180" level="7" /> <!-- Stun -->
+			<skill id="4188" level="7" /> <!-- Bleed -->
+			<skill id="4173" level="7" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25746" level="80" type="RaidBoss" name="Magikus" title="Elite">
@@ -519,6 +550,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4195" level="8" /> <!-- Twister -->
+			<skill id="4178" level="8" /> <!-- Flame Strike -->
+			<skill id="4196" level="8" /> <!-- Decrease Speed -->
+			<skill id="4197" level="8" /> <!-- Hold -->
+			<skill id="4183" level="8" /> <!-- Decrease P. Atk. -->
 		</skillList>
 	</npc>
 	<npc id="25747" level="70" type="RaidBoss" name="Rael Mahum Radium" title="Elite">
@@ -554,6 +590,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="7" /> <!-- Power Strike -->
+			<skill id="4171" level="7" /> <!-- Vortex -->
+			<skill id="4180" level="7" /> <!-- Stun -->
+			<skill id="4188" level="7" /> <!-- Bleed -->
+			<skill id="4173" level="7" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25748" level="70" type="RaidBoss" name="Rael Mahum Supercium" title="Elite">
@@ -589,6 +630,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="7" /> <!-- Power Strike -->
+			<skill id="4171" level="7" /> <!-- Vortex -->
+			<skill id="4180" level="7" /> <!-- Stun -->
+			<skill id="4188" level="7" /> <!-- Bleed -->
+			<skill id="4173" level="7" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25749" level="65" type="RaidBoss" name="Tayga King Feron" title="Elite">
@@ -624,6 +670,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="6" /> <!-- Power Strike -->
+			<skill id="4171" level="6" /> <!-- Vortex -->
+			<skill id="4180" level="6" /> <!-- Stun -->
+			<skill id="4188" level="6" /> <!-- Bleed -->
+			<skill id="4173" level="6" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25750" level="65" type="RaidBoss" name="Tayga Shaman Marga" title="Elite">
@@ -660,6 +711,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="5" /> <!-- Blunt Weapon -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4195" level="6" /> <!-- Twister -->
+			<skill id="4178" level="6" /> <!-- Flame Strike -->
+			<skill id="4196" level="6" /> <!-- Decrease Speed -->
+			<skill id="4197" level="6" /> <!-- Hold -->
+			<skill id="4183" level="6" /> <!-- Decrease P. Atk. -->
 		</skillList>
 	</npc>
 	<npc id="25751" level="65" type="RaidBoss" name="Tayga Champion Septon" title="Elite">
@@ -696,6 +752,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="6" /> <!-- Power Strike -->
+			<skill id="4171" level="6" /> <!-- Vortex -->
+			<skill id="4180" level="6" /> <!-- Stun -->
+			<skill id="4188" level="6" /> <!-- Bleed -->
+			<skill id="4173" level="6" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25752" level="60" type="Monster" name="Tayga Warrior" title="Raid Minion">
@@ -781,6 +842,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4178" level="7" /> <!-- Flame Strike -->
+			<skill id="4179" level="7" /> <!-- Power Strike -->
+			<skill id="4171" level="7" /> <!-- Vortex -->
+			<skill id="4180" level="7" /> <!-- Stun -->
+			<skill id="4173" level="7" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25755" level="80" type="RaidBoss" name="Flame Salamander" title="High Elite">
@@ -816,6 +882,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4178" level="8" /> <!-- Flame Strike -->
+			<skill id="4179" level="8" /> <!-- Power Strike -->
+			<skill id="4171" level="8" /> <!-- Vortex -->
+			<skill id="4180" level="8" /> <!-- Stun -->
+			<skill id="4173" level="8" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25756" level="80" type="RaidBoss" name="Fire Dre Vanul" title="High Elite">
@@ -851,6 +922,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4178" level="8" /> <!-- Flame Strike -->
+			<skill id="4179" level="8" /> <!-- Power Strike -->
+			<skill id="4171" level="8" /> <!-- Vortex -->
+			<skill id="4180" level="8" /> <!-- Stun -->
+			<skill id="4173" level="8" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25757" level="85" type="RaidBoss" name="Grousse" title="Elite">
@@ -886,6 +962,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
+			<skill id="4180" level="9" /> <!-- Stun -->
+			<skill id="4188" level="9" /> <!-- Bleed -->
+			<skill id="4173" level="9" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25758" level="80" type="RaidBoss" name="Demon Goblier" title="High Elite">
@@ -926,6 +1007,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="8" /> <!-- Power Strike -->
+			<skill id="4171" level="8" /> <!-- Vortex -->
+			<skill id="4192" level="8" /> <!-- Vampiric Touch -->
+			<skill id="4189" level="8" /> <!-- Paralysis -->
+			<skill id="4188" level="8" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="25759" level="80" type="RaidBoss" name="Fiend Cherkia" title="High Elite">
@@ -966,6 +1052,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="8" /> <!-- Power Strike -->
+			<skill id="4171" level="8" /> <!-- Vortex -->
+			<skill id="4192" level="8" /> <!-- Vampiric Touch -->
+			<skill id="4189" level="8" /> <!-- Paralysis -->
+			<skill id="4188" level="8" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="25760" level="80" type="RaidBoss" name="Fiend Harthemon" title="High Elite">
@@ -1006,6 +1097,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="8" /> <!-- Power Strike -->
+			<skill id="4171" level="8" /> <!-- Vortex -->
+			<skill id="4192" level="8" /> <!-- Vampiric Touch -->
+			<skill id="4189" level="8" /> <!-- Paralysis -->
+			<skill id="4188" level="8" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="25761" level="80" type="RaidBoss" name="Demon Sarboth" title="High Elite">
@@ -1046,6 +1142,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="5" /> <!-- Blunt Weapon -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="8" /> <!-- Power Strike -->
+			<skill id="4171" level="8" /> <!-- Vortex -->
+			<skill id="4192" level="8" /> <!-- Vampiric Touch -->
+			<skill id="4189" level="8" /> <!-- Paralysis -->
+			<skill id="4188" level="8" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="25762" level="80" type="RaidBoss" name="Demon Bedukel" title="High Elite">
@@ -1087,6 +1188,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="8" /> <!-- Power Strike -->
+			<skill id="4171" level="8" /> <!-- Vortex -->
+			<skill id="4192" level="8" /> <!-- Vampiric Touch -->
+			<skill id="4189" level="8" /> <!-- Paralysis -->
+			<skill id="4188" level="8" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="25763" level="80" type="RaidBoss" name="Bloody Witch Rumilla" title="High Elite">
@@ -1127,6 +1233,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="5" /> <!-- Blunt Weapon -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4192" level="8" /> <!-- Vampiric Touch -->
+			<skill id="4178" level="8" /> <!-- Flame Strike -->
+			<skill id="4196" level="8" /> <!-- Decrease Speed -->
+			<skill id="4197" level="8" /> <!-- Hold -->
+			<skill id="4182" level="8" /> <!-- Poison -->
 		</skillList>
 	</npc>
 	<npc id="25764" level="80" type="Monster" name="Demon Collector" title="Raid Minion">
@@ -1151,6 +1262,8 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4414" level="3" /> <!-- Light Armor -->
+			<skill id="4032" level="9" /> <!-- Power Strike -->
+			<skill id="4088" level="9" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="25765" level="80" type="Monster" name="Demon Servant" title="Raid Minion">
@@ -1176,6 +1289,9 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4414" level="3" /> <!-- Light Armor -->
+			<skill id="4032" level="9" /> <!-- Power Strike -->
+			<skill id="4035" level="9" /> <!-- Poison -->
+			<skill id="4088" level="9" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="25766" level="85" type="RaidBoss" name="Monster Minorta" title="High Elite">
@@ -1212,6 +1328,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
+			<skill id="4180" level="9" /> <!-- Stun -->
+			<skill id="4188" level="9" /> <!-- Bleed -->
+			<skill id="4173" level="9" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1274,6 +1395,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4188" level="11" /> <!-- Bleed -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1353,6 +1479,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="7" /> <!-- Power Strike -->
+			<skill id="4171" level="7" /> <!-- Vortex -->
+			<skill id="4180" level="7" /> <!-- Stun -->
+			<skill id="4188" level="7" /> <!-- Bleed -->
+			<skill id="4173" level="7" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25769" level="70" type="RaidBoss" name="Kerfaus" title="High Elite">
@@ -1393,6 +1524,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="7" /> <!-- Power Strike -->
+			<skill id="4171" level="7" /> <!-- Vortex -->
+			<skill id="4180" level="7" /> <!-- Stun -->
+			<skill id="4188" level="7" /> <!-- Bleed -->
+			<skill id="4173" level="7" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25770" level="70" type="RaidBoss" name="Milinaus" title="High Elite">
@@ -1434,6 +1570,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="5" /> <!-- Blunt Weapon -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="7" /> <!-- Power Strike -->
+			<skill id="4171" level="7" /> <!-- Vortex -->
+			<skill id="4180" level="7" /> <!-- Stun -->
+			<skill id="4188" level="7" /> <!-- Bleed -->
+			<skill id="4173" level="7" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25771" level="70" type="Monster" name="Centauros Thrower" title="Raid Minion">
@@ -1459,6 +1600,8 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="4414" level="3" /> <!-- Light Armor -->
+			<skill id="4040" level="7" /> <!-- Power Shot -->
+			<skill id="4035" level="7" /> <!-- Poison -->
 		</skillList>
 	</npc>
 	<npc id="25772" level="70" type="RaidBoss" name="Evil Orc Zetahl" title="High Elite">
@@ -1499,6 +1642,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="7" /> <!-- Power Strike -->
+			<skill id="4171" level="7" /> <!-- Vortex -->
+			<skill id="4180" level="7" /> <!-- Stun -->
+			<skill id="4188" level="7" /> <!-- Bleed -->
+			<skill id="4173" level="7" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25773" level="85" type="RaidBoss" name="Evil Orc Tabris" title="High Elite">
@@ -1539,6 +1687,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
+			<skill id="4180" level="9" /> <!-- Stun -->
+			<skill id="4188" level="9" /> <!-- Bleed -->
+			<skill id="4173" level="9" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1606,6 +1759,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="7" /> <!-- Power Strike -->
+			<skill id="4171" level="7" /> <!-- Vortex -->
+			<skill id="4180" level="7" /> <!-- Stun -->
+			<skill id="4188" level="7" /> <!-- Bleed -->
+			<skill id="4173" level="7" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25775" level="90" type="RaidBoss" name="Evil Orc Dephracor" title="High Elite">
@@ -1646,6 +1804,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4188" level="11" /> <!-- Bleed -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1725,6 +1888,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="7" /> <!-- Power Strike -->
+			<skill id="4171" level="7" /> <!-- Vortex -->
+			<skill id="4180" level="7" /> <!-- Stun -->
+			<skill id="4188" level="7" /> <!-- Bleed -->
+			<skill id="4173" level="7" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25777" level="70" type="RaidBoss" name="Evil Orc Turation" title="High Elite">
@@ -1766,6 +1934,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="7" /> <!-- Power Strike -->
+			<skill id="4171" level="7" /> <!-- Vortex -->
+			<skill id="4180" level="7" /> <!-- Stun -->
+			<skill id="4188" level="7" /> <!-- Bleed -->
+			<skill id="4173" level="7" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25778" level="80" type="Monster" name="Evil Orc Shooter" title="Raid Minion">
@@ -1790,6 +1963,8 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="4040" level="9" /> <!-- Power Shot -->
+			<skill id="4035" level="9" /> <!-- Poison -->
 		</skillList>
 	</npc>
 	<npc id="25779" level="80" type="RaidBoss" name="Gariott" title="High Elite">
@@ -1865,6 +2040,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="8" /> <!-- Power Strike -->
+			<skill id="4171" level="8" /> <!-- Vortex -->
+			<skill id="4180" level="8" /> <!-- Stun -->
+			<skill id="4188" level="8" /> <!-- Bleed -->
+			<skill id="4173" level="8" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25781" level="80" type="RaidBoss" name="Varmoni" title="High Elite">
@@ -1905,6 +2085,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="5" /> <!-- Blunt Weapon -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="8" /> <!-- Power Strike -->
+			<skill id="4171" level="8" /> <!-- Vortex -->
+			<skill id="4180" level="8" /> <!-- Stun -->
+			<skill id="4188" level="8" /> <!-- Bleed -->
+			<skill id="4173" level="8" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25782" level="80" type="RaidBoss" name="Overlord Muscel" title="High Elite">
@@ -1945,6 +2130,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="8" /> <!-- Power Strike -->
+			<skill id="4171" level="8" /> <!-- Vortex -->
+			<skill id="4180" level="8" /> <!-- Stun -->
+			<skill id="4188" level="8" /> <!-- Bleed -->
+			<skill id="4173" level="8" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25783" level="80" type="RaidBoss" name="Bathus Elbogen" title="High Elite">
@@ -1985,6 +2175,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="8" /> <!-- Power Strike -->
+			<skill id="4171" level="8" /> <!-- Vortex -->
+			<skill id="4180" level="8" /> <!-- Stun -->
+			<skill id="4188" level="8" /> <!-- Bleed -->
+			<skill id="4173" level="8" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25784" level="80" type="RaidBoss" name="Daumen Kshana" title="High Elite">
@@ -2025,6 +2220,11 @@
 			<skill id="4414" level="2" /> <!-- Standard Type -->
 			<skill id="4415" level="5" /> <!-- Blunt Weapon -->
 			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4179" level="8" /> <!-- Power Strike -->
+			<skill id="4171" level="8" /> <!-- Vortex -->
+			<skill id="4180" level="8" /> <!-- Stun -->
+			<skill id="4188" level="8" /> <!-- Bleed -->
+			<skill id="4173" level="8" /> <!-- Might -->
 		</skillList>
 	</npc>
 	<npc id="25785" level="80" type="Monster" name="Degraded Lesser Giant Warrior" title="Raid Minion">
@@ -2050,6 +2250,9 @@
 		<skillList>
 			<skill id="4416" level="11" /> <!-- Giants -->
 			<skill id="4414" level="3" /> <!-- Light Armor -->
+			<skill id="4032" level="9" /> <!-- Power Strike -->
+			<skill id="4035" level="9" /> <!-- Poison -->
+			<skill id="4088" level="9" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="25786" level="80" type="Monster" name="Degraded Lesser Giant Soldier" title="Raid Minion">
@@ -2075,6 +2278,9 @@
 		<skillList>
 			<skill id="4416" level="11" /> <!-- Giants -->
 			<skill id="4414" level="3" /> <!-- Light Armor -->
+			<skill id="4032" level="9" /> <!-- Power Strike -->
+			<skill id="4035" level="9" /> <!-- Poison -->
+			<skill id="4088" level="9" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="25787" level="25" type="RaidBoss" name="Death Knight" title="Raid's Soul Plunderer">

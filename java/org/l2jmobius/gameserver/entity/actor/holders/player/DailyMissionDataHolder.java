@@ -186,6 +186,17 @@ public class DailyMissionDataHolder
 	 */
 	public boolean isDisplayable(Player player)
 	{
+		// Swap normal missions (1500, 1511, 1512, 1525) with Christmas event variants (9500, 9511, 9512, 9525).
+		final boolean christmasActive = AbstractDailyMissionHandler.isChristmasGoldenKeyEnabled();
+		if (christmasActive && ((_id == 1500) || (_id == 1511) || (_id == 1512) || (_id == 1525)))
+		{
+			return false;
+		}
+		if (!christmasActive && ((_id == 9500) || (_id == 9511) || (_id == 9512) || (_id == 9525)))
+		{
+			return false;
+		}
+		
 		// Check if it is main class only.
 		if (isMainClassOnly() && (player.isSubClassActive() || player.isDualClassActive()))
 		{

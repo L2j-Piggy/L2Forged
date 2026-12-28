@@ -58,12 +58,26 @@
 	<skill id="48201" toLevel="1" name="Raid Boss (Lv. 85)">
 		<!-- A rift that appeared after an earthquake had weakened Maphr's Seal. It shifted to the material world and brought chaos and pain with it. -->
 		<icon>icon.skillraid</icon>
-		<operateType>A1</operateType>
+		<operateType>P</operateType>
 	</skill>
 	<skill id="48202" toLevel="1" name="Katuba's Strike">
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<castRange>40</castRange>
+		<coolTime>500</coolTime>
 		<effectPoint>-100</effectPoint>
+		<effectRange>400</effectRange>
+		<hitTime>1200</hitTime>
+		<magicLevel>90</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>5000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>22000</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48203" toLevel="1" name="Katuba's Stun">
 		<!-- Immobilizes and stuns the target. -->
@@ -71,19 +85,23 @@
 		<operateType>A2</operateType>
 		<targetType>ENEMY_ONLY</targetType>
 		<abnormalLevel>1</abnormalLevel>
-		<abnormalTime>10</abnormalTime>
+		<abnormalTime>5</abnormalTime>
 		<abnormalType>STUN</abnormalType>
 		<abnormalVisualEffect>STUN</abnormalVisualEffect>
-		<activateRate>100</activateRate>
+		<activateRate>80</activateRate>
 		<affectObject>NOT_FRIEND</affectObject>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>40</castRange>
 		<effectPoint>-100</effectPoint>
+		<effectRange>400</effectRange>
 		<hitCancelTime>0</hitCancelTime>
 		<isDebuff>true</isDebuff>
 		<lvlBonusRate>10</lvlBonusRate>
 		<magicCriticalRate>5</magicCriticalRate>
-		<magicLevel>99</magicLevel>
+		<magicLevel>90</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>15000</reuseDelay>
 		<trait>SHOCK</trait>
 		<effects>
 			<effect name="BlockActions" />
@@ -92,8 +110,34 @@
 	<skill id="48204" toLevel="1" name="Katuba's Knock Down">
 		<!-- Temporarily knocked down and immobilized. -->
 		<icon>icon.skill1896</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>3</abnormalTime>
+		<abnormalType>KNOCKDOWN</abnormalType>
+		<abnormalVisualEffect>KNOCKDOWN</abnormalVisualEffect>
+		<activateRate>70</activateRate>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>250</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
 		<effectPoint>-100</effectPoint>
+		<hitTime>1500</hitTime>
+		<isDebuff>true</isDebuff>
+		<magicLevel>90</magicLevel>
+		<mpConsume>65</mpConsume>
+		<reuseDelay>18000</reuseDelay>
+		<trait>KNOCKBACK</trait>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>15000</power>
+			</effect>
+			<effect name="KnockBack">
+				<distance>400</distance>
+				<speed>500</speed>
+				<type>THROW_UP</type>
+				<chance>100</chance>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48205" toLevel="10" name="Blood Spear">
 		<!-- Attacks the target with an arrow of darkness. -->
@@ -253,21 +297,23 @@
 		<!-- Inflicts great damage on the enemies near the target. -->
 		<icon>icon.skill0036</icon>
 		<operateType>A1</operateType>
-		<targetType>TARGET</targetType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>10-20</affectLimit>
 		<affectObject>NOT_FRIEND</affectObject>
-		<affectRange>100</affectRange>
+		<affectRange>150</affectRange>
 		<affectScope>RANGE</affectScope>
 		<castRange>600</castRange>
 		<effectPoint>-700</effectPoint>
-		<effectRange>270</effectRange>
+		<effectRange>1100</effectRange>
 		<hitCancelTime>0</hitCancelTime>
 		<hitTime>1000</hitTime>
 		<magicCriticalRate>-5</magicCriticalRate>
-		<magicLevel>94</magicLevel>
-		<reuseDelay>0</reuseDelay>
+		<magicLevel>90</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>6000</reuseDelay>
 		<effects>
 			<effect name="PhysicalDamage">
-				<power>999</power>
+				<power>16000</power>
 				<overHit>true</overHit>
 			</effect>
 		</effects>
@@ -406,12 +452,43 @@
 	<skill id="48223" toLevel="1" name="Satina's Attack">
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<castRange>40</castRange>
+		<coolTime>500</coolTime>
 		<effectPoint>-700</effectPoint>
+		<effectRange>400</effectRange>
+		<hitTime>1200</hitTime>
+		<magicLevel>90</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>5000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>20000</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48224" toLevel="1" name="Satina's Ranged Attack">
 		<icon>icon.skill0289</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
 		<effectPoint>-700</effectPoint>
+		<effectRange>1100</effectRange>
+		<hitTime>1500</hitTime>
+		<isMagic>1</isMagic>
+		<magicLevel>90</magicLevel>
+		<mpConsume>65</mpConsume>
+		<reuseDelay>8000</reuseDelay>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>850</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48225" toLevel="1" name="Sleep">
 		<!-- Immobilizes the target putting them to sleep. -->
@@ -444,8 +521,28 @@
 	<skill id="48226" toLevel="1" name="Silence">
 		<!-- Physical and magic skills are all blocked. -->
 		<icon>icon.skill1064</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY_ONLY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>5</abnormalTime>
+		<abnormalType>SILENCE</abnormalType>
+		<abnormalVisualEffect>SILENCE</abnormalVisualEffect>
+		<activateRate>70</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>MAGIC</basicProperty>
+		<castRange>600</castRange>
 		<effectPoint>-700</effectPoint>
+		<effectRange>1100</effectRange>
+		<hitTime>1500</hitTime>
+		<isDebuff>true</isDebuff>
+		<isMagic>1</isMagic>
+		<magicLevel>90</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>15000</reuseDelay>
+		<trait>DERANGEMENT</trait>
+		<effects>
+			<effect name="Mute" />
+		</effects>
 	</skill>
 	<skill id="48227" toLevel="1" name="Paralysis">
 		<!-- Paralyzed and unable to move temporarily. -->
@@ -533,7 +630,24 @@
 		<!-- Core plasma makes the enemy's soul leave their body. -->
 		<icon>icon.skill10324</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>900</castRange>
 		<effectPoint>-100</effectPoint>
+		<effectRange>1400</effectRange>
+		<hitTime>1500</hitTime>
+		<isMagic>1</isMagic>
+		<magicLevel>87</magicLevel>
+		<mpConsume>65</mpConsume>
+		<reuseDelay>8000</reuseDelay>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>900</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48235" toLevel="1" name="Core Prophecy">
 		<!-- PvE damage +5%. Received PvE damage -5%. P. Def. +300. M. Def. +300. HP Recovery Potions' Effect +20. Sayha's Grace Consumption -10% -->
@@ -549,7 +663,22 @@
 		<!-- Core plasma makes the enemy's soul leave their body. -->
 		<icon>icon.skill10324</icon>
 		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>400</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
 		<effectPoint>-100</effectPoint>
+		<hitTime>1500</hitTime>
+		<isMagic>1</isMagic>
+		<magicLevel>87</magicLevel>
+		<mpConsume>65</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>800</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48238" toLevel="1" name="Baium Attack">
 		<icon>icon.skill0000</icon>

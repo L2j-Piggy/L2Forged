@@ -11,18 +11,70 @@
 	<skill id="48901" toLevel="1" name="Vulcan's Ranged Attack">
 		<!-- Damage over time. -->
 		<icon>icon.skill1101</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>10</abnormalTime>
+		<abnormalType>DOT_ATTR</abnormalType>
+		<abnormalVisualEffect>DOT_FIRE</abnormalVisualEffect>
+		<activateRate>80</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<attributeType>FIRE</attributeType>
+		<attributeValue>120</attributeValue>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>600</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>-1000</effectPoint>
+		<effectRange>1100</effectRange>
 		<hitTime>1000</hitTime>
+		<isDebuff>true</isDebuff>
+		<lvlBonusRate>1</lvlBonusRate>
+		<magicLevel>95</magicLevel>
 		<reuseDelay>7000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>12000</power>
+			</effect>
+			<effect name="DamOverTime">
+				<power>250</power>
+				<ticks>2</ticks>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48902" toLevel="1" name="Vulcan's Fire">
 		<!-- Vulcan's Fire deals continuous damage. -->
 		<icon>icon.skill1101</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>12</abnormalTime>
+		<abnormalType>FIRE_DOT</abnormalType>
+		<abnormalVisualEffect>DOT_FIRE</abnormalVisualEffect>
+		<activateRate>80</activateRate>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>300</affectRange>
+		<affectScope>RANGE</affectScope>
+		<attributeType>FIRE</attributeType>
+		<attributeValue>120</attributeValue>
+		<basicProperty>MAGIC</basicProperty>
+		<castRange>600</castRange>
 		<effectPoint>-1000</effectPoint>
+		<effectRange>1100</effectRange>
+		<hitTime>1500</hitTime>
 		<isDebuff>true</isDebuff>
+		<isMagic>1</isMagic>
+		<lvlBonusRate>1</lvlBonusRate>
+		<magicLevel>95</magicLevel>
+		<reuseDelay>8000</reuseDelay>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>350</power>
+			</effect>
+			<effect name="DamOverTime">
+				<power>300</power>
+				<ticks>2</ticks>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48903" toLevel="1" name="Vulcan's Magic Ranged Attack">
 		<!-- A magic AoE attack. Power 500. -->
@@ -824,36 +876,84 @@
 	<skill id="48949" toLevel="1" name="Vulcan's Lava">
 		<!-- Body is surrounded by lava that will explode in 6 sec. -->
 		<icon>icon.s_dethrone_fire_source_1</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>6</abnormalTime>
+		<abnormalType>PUBLIC_SLOT</abnormalType>
+		<abnormalVisualEffect>B_VULCAN_LAVA_AVE</abnormalVisualEffect>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
 		<effectPoint>-1500</effectPoint>
 		<hitTime>500</hitTime>
 		<isDebuff>true</isDebuff>
+		<magicLevel>95</magicLevel>
 		<reuseDelay>15000</reuseDelay>
+		<endEffects>
+			<effect name="CallSkill">
+				<skillId>48951</skillId> <!-- Vulcan's Lava Explosion -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</endEffects>
 	</skill>
 	<skill id="48950" toLevel="1" name="Vulcan's Lava">
 		<!-- Body is surrounded by lava that will explode in 4 sec. -->
 		<icon>icon.s_dethrone_fire_source_1</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>4</abnormalTime>
+		<abnormalType>PUBLIC_SLOT</abnormalType>
+		<abnormalVisualEffect>B_VULCAN_LAVA_AVE</abnormalVisualEffect>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
 		<effectPoint>-1500</effectPoint>
 		<hitTime>500</hitTime>
 		<isDebuff>true</isDebuff>
+		<magicLevel>95</magicLevel>
 		<reuseDelay>15000</reuseDelay>
+		<endEffects>
+			<effect name="CallSkill">
+				<skillId>48952</skillId> <!-- Vulcan's Lava Explosion -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</endEffects>
 	</skill>
 	<skill id="48951" toLevel="1" name="Vulcan's Lava Explosion">
 		<icon>icon.skill1064</icon>
 		<operateType>A1</operateType>
+		<targetType>TARGET</targetType>
+		<affectScope>SINGLE</affectScope>
+		<attributeType>FIRE</attributeType>
+		<attributeValue>120</attributeValue>
 		<castRange>400</castRange>
 		<effectPoint>-700</effectPoint>
 		<hitTime>500</hitTime>
 		<isDebuff>true</isDebuff>
 		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<magicLevel>95</magicLevel>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>500</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48952" toLevel="1" name="Vulcan's Lava Explosion">
 		<icon>icon.skill1064</icon>
 		<operateType>A1</operateType>
+		<targetType>TARGET</targetType>
+		<affectScope>SINGLE</affectScope>
+		<attributeType>FIRE</attributeType>
+		<attributeValue>120</attributeValue>
 		<effectPoint>-700</effectPoint>
 		<isDebuff>true</isDebuff>
 		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<magicLevel>95</magicLevel>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>800</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48953" toLevel="1" name="Vulcan Buff">
 		<icon>icon.skill0110</icon>
@@ -1203,8 +1303,23 @@
 		<!-- Powerful attack on nearby enemies. -->
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectLimit>20-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>300</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
+		<attributeType>FIRE</attributeType>
+		<attributeValue>120</attributeValue>
+		<castRange>-1</castRange>
 		<effectPoint>-100</effectPoint>
-		<isDebuff>true</isDebuff>
+		<hitTime>1000</hitTime>
+		<isMagic>1</isMagic>
+		<magicLevel>95</magicLevel>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>150</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48989" toLevel="5" name="Vulcan's Surveillance">
 		<!-- Level 1: Overheat Lv. 1. If you stay in Vulcan's Soul Area, your received damage will increase (in proportion to the Overheat's level). -->
@@ -1213,12 +1328,48 @@
 		<!-- Level 4: Overheat Lv. 4. If you stay in Vulcan's Soul Area, your received damage will increase (in proportion to the Overheat's level). -->
 		<!-- Level 5: Overheat Lv. 5. If you stay in Vulcan's Soul Area, your received damage will increase (in proportion to the Overheat's level). -->
 		<icon>icon.karma</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>
+			<value level="1">1</value>
+			<value level="2">2</value>
+			<value level="3">3</value>
+			<value level="4">4</value>
+			<value level="5">5</value>
+		</abnormalLevel>
+		<abnormalTime>15</abnormalTime>
+		<abnormalType>PD_MD_DOWN</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
 		<castRange>1200</castRange>
 		<effectPoint>-100</effectPoint>
 		<hitTime>0</hitTime>
+		<isDebuff>true</isDebuff>
 		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<magicLevel>95</magicLevel>
 		<reuseDelay>15000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">-5</value>
+					<value level="2">-10</value>
+					<value level="3">-15</value>
+					<value level="4">-20</value>
+					<value level="5">-25</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">-5</value>
+					<value level="2">-10</value>
+					<value level="3">-15</value>
+					<value level="4">-20</value>
+					<value level="5">-25</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48990" toLevel="1" name="Dandy's Swing">
 		<!-- Knocks the target back dealing heavy P. damage. -->

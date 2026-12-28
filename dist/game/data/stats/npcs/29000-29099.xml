@@ -293,6 +293,10 @@
 			<skill id="4415" level="3" /> <!-- One-handed Sword -->
 			<skill id="4045" level="2" /> <!-- Boss Neutralization Resistance -->
 			<skill id="48083" level="1" /> <!-- Antharas' Resistance -->
+			<skill id="48258" level="1" /> <!-- Core's Plasmic Shock -->
+			<skill id="48234" level="1" /> <!-- Core Plasma -->
+			<skill id="48515" level="1" /> <!-- Chaotic Core's Curse -->
+			<skill id="48514" level="1" /> <!-- Chaotic Core's Rage -->
 		</skillList>
 		<corpseTime>10</corpseTime>
 		<exCrtEffect>true</exCrtEffect>

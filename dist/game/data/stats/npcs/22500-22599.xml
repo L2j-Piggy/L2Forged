@@ -696,6 +696,8 @@
 			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="5620" level="2" /> <!-- Melee Attack Vulnerability -->
+			<skill id="4032" level="9" /> <!-- Power Strike -->
+			<skill id="4073" level="9" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -741,6 +743,9 @@
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="5620" level="2" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4067" level="9" /> <!-- Blow -->
+			<skill id="4088" level="9" /> <!-- Bleed -->
+			<skill id="4035" level="9" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -787,6 +792,9 @@
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="5620" level="2" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4032" level="9" /> <!-- Power Strike -->
+			<skill id="4035" level="9" /> <!-- Poison -->
+			<skill id="4088" level="9" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -831,6 +839,9 @@
 			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="5620" level="2" /> <!-- Melee Attack Vulnerability -->
+			<skill id="4034" level="9" /> <!-- Ice Bolt -->
+			<skill id="4137" level="9" /> <!-- Water Pit -->
+			<skill id="4046" level="9" /> <!-- Sleep -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -877,6 +888,9 @@
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="5620" level="2" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
+			<skill id="4032" level="9" /> <!-- Power Strike -->
+			<skill id="4035" level="9" /> <!-- Poison -->
+			<skill id="4088" level="9" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -921,6 +935,9 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4066" level="11" /> <!-- Twister -->
+			<skill id="4047" level="11" /> <!-- Hold -->
+			<skill id="4065" level="11" /> <!-- Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -958,6 +975,8 @@
 			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4040" level="11" /> <!-- Power Shot -->
+			<skill id="4035" level="11" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -995,6 +1014,8 @@
 			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1031,6 +1052,9 @@
 			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4101" level="11" /> <!-- Vortex -->
+			<skill id="4034" level="11" /> <!-- Ice Bolt -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1067,6 +1091,9 @@
 			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
+			<skill id="4066" level="11" /> <!-- Twister -->
+			<skill id="4047" level="11" /> <!-- Hold -->
+			<skill id="4065" level="11" /> <!-- Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1112,6 +1139,8 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
 			<skill id="4408" level="17" /> <!-- HP Increase (9x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="22530" level="85" type="Monster" name="Nephilim Cardinal">
@@ -1138,6 +1167,9 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
 			<skill id="4408" level="17" /> <!-- HP Increase (9x) -->
+			<skill id="4066" level="10" /> <!-- Twister -->
+			<skill id="4047" level="10" /> <!-- Hold -->
+			<skill id="4065" level="10" /> <!-- Heal -->
 		</skillList>
 	</npc>
 	<npc id="22531" level="85" type="Monster" name="Nephilim Battlemaster">
@@ -1164,6 +1196,9 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
 			<skill id="4408" level="17" /> <!-- HP Increase (9x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
+			<skill id="4072" level="10" /> <!-- Stun -->
 		</skillList>
 	</npc>
 	<npc id="22532" level="90" type="Monster" name="Lilim's Guardian">
@@ -1268,6 +1303,8 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
 			<skill id="4408" level="17" /> <!-- HP Increase (9x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="22536" level="85" type="Monster" name="Lith Medium">
@@ -1295,6 +1332,8 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
 			<skill id="4408" level="17" /> <!-- HP Increase (9x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
 		</skillList>
 	</npc>
 	<npc id="22537" level="85" type="Monster" name="Lith Overlord">
@@ -1322,6 +1361,9 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
 			<skill id="4408" level="17" /> <!-- HP Increase (9x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
+			<skill id="4072" level="10" /> <!-- Stun -->
 		</skillList>
 	</npc>
 	<npc id="22538" level="90" type="Monster" name="Lilim's Guardian" title="Elder">
@@ -1348,6 +1390,8 @@
 		<skillList>
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="4408" level="17" /> <!-- HP Increase (9x) -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="22539" level="90" type="Monster" name="Lilim's Assassin" title="Elder">
@@ -1373,6 +1417,9 @@
 		<skillList>
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="4408" level="17" /> <!-- HP Increase (9x) -->
+			<skill id="4067" level="11" /> <!-- Blow -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
+			<skill id="4035" level="11" /> <!-- Poison -->
 		</skillList>
 	</npc>
 	<npc id="22540" level="90" type="Monster" name="Lilim's Soldier" title="Elder">
@@ -1399,6 +1446,8 @@
 		<skillList>
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="4408" level="17" /> <!-- HP Increase (9x) -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="22541" level="85" type="Monster" name="Labyrinth Executioner">
@@ -1425,6 +1474,8 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
 			<skill id="4408" level="16" /> <!-- HP Increase (8x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="22542" level="85" type="Monster" name="Labyrinth Watcher">
@@ -1451,6 +1502,8 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
 			<skill id="4408" level="16" /> <!-- HP Increase (8x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
 		</skillList>
 	</npc>
 	<npc id="22543" level="85" type="Monster" name="Labyrinth Leader">
@@ -1477,6 +1530,9 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
 			<skill id="4408" level="16" /> <!-- HP Increase (8x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
+			<skill id="4072" level="10" /> <!-- Stun -->
 		</skillList>
 	</npc>
 	<npc id="22544" level="85" type="Monster" name="Foreman" title="Herald of Purification">
@@ -1503,6 +1559,8 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48539" level="1" /> <!-- Will to Fight -->
 			<skill id="4408" level="18" /> <!-- HP Increase (10x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="22552" level="91" type="Monster" name="Elite Fortress Keeper">
@@ -1740,6 +1798,8 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1778,6 +1838,8 @@
 		<skillList>
 			<skill id="4416" level="2" /> <!-- Magical Creatures -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4040" level="10" /> <!-- Power Shot -->
+			<skill id="4035" level="10" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1816,6 +1878,8 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1855,6 +1919,8 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4040" level="10" /> <!-- Power Shot -->
+			<skill id="4035" level="10" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1941,6 +2007,8 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1980,6 +2048,8 @@
 			<skill id="4416" level="4" /> <!-- Animals -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2019,6 +2089,8 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2059,6 +2131,8 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4040" level="10" /> <!-- Power Shot -->
+			<skill id="4035" level="10" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2145,6 +2219,8 @@
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2184,6 +2260,9 @@
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4066" level="10" /> <!-- Twister -->
+			<skill id="4047" level="10" /> <!-- Hold -->
+			<skill id="4065" level="10" /> <!-- Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2223,6 +2302,8 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2263,6 +2344,8 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4040" level="10" /> <!-- Power Shot -->
+			<skill id="4035" level="10" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2352,6 +2435,8 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="2" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2391,6 +2476,8 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="2" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2431,6 +2518,9 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="2" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4101" level="11" /> <!-- Vortex -->
+			<skill id="4072" level="11" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2470,6 +2560,9 @@
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="2" /> <!-- AoE Attack Resistance -->
+			<skill id="4066" level="11" /> <!-- Twister -->
+			<skill id="4001" level="11" /> <!-- Gust -->
+			<skill id="4098" level="11" /> <!-- Silence -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2566,6 +2659,8 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="3" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2606,6 +2701,9 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="3" /> <!-- AoE Attack Resistance -->
+			<skill id="4066" level="11" /> <!-- Twister -->
+			<skill id="4001" level="11" /> <!-- Gust -->
+			<skill id="4098" level="11" /> <!-- Silence -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2646,6 +2744,8 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="3" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4073" level="11" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2689,6 +2789,9 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="3" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4101" level="11" /> <!-- Vortex -->
+			<skill id="4072" level="11" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2785,6 +2888,8 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="4" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4073" level="11" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2825,6 +2930,9 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="4" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4101" level="11" /> <!-- Vortex -->
+			<skill id="4072" level="11" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2866,6 +2974,8 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="4" /> <!-- AoE Attack Resistance -->
+			<skill id="4040" level="11" /> <!-- Power Shot -->
+			<skill id="4035" level="11" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2910,6 +3020,8 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="4" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4073" level="11" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3007,6 +3119,8 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="5" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4101" level="11" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3048,6 +3162,8 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="5" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4073" level="11" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3096,6 +3212,9 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="5" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4101" level="11" /> <!-- Vortex -->
+			<skill id="4072" level="11" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3194,6 +3313,8 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="6" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4073" level="11" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3235,6 +3356,8 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="6" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3284,6 +3407,8 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="6" /> <!-- AoE Attack Resistance -->
+			<skill id="4040" level="11" /> <!-- Power Shot -->
+			<skill id="4035" level="11" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3384,6 +3509,8 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4088" level="12" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3425,6 +3552,8 @@
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4101" level="12" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>

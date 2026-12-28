@@ -26,6 +26,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -71,6 +73,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -117,6 +121,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -162,6 +168,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -208,6 +216,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -253,6 +263,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -297,6 +309,8 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -330,6 +344,8 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -363,6 +379,9 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4034" level="10" /> <!-- Ice Bolt -->
+			<skill id="4137" level="10" /> <!-- Water Pit -->
+			<skill id="4046" level="10" /> <!-- Sleep -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -407,6 +426,8 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4040" level="10" /> <!-- Power Shot -->
+			<skill id="4035" level="10" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -441,6 +462,9 @@
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
+			<skill id="4034" level="10" /> <!-- Ice Bolt -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -771,6 +795,9 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="48589" level="2" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
+			<skill id="4073" level="11" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -805,6 +832,8 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="48589" level="2" /> <!-- AoE Attack Resistance -->
+			<skill id="4040" level="11" /> <!-- Power Shot -->
+			<skill id="4035" level="11" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -839,6 +868,8 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="48589" level="2" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -872,6 +903,9 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="48589" level="2" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
+			<skill id="4073" level="11" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -921,6 +955,9 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="48589" level="2" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
+			<skill id="4073" level="11" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1100,6 +1137,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="14" /> <!-- HP Increase (6x) -->
+			<skill id="4032" level="8" /> <!-- Power Strike -->
+			<skill id="4078" level="8" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1142,6 +1181,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
+			<skill id="4032" level="8" /> <!-- Power Strike -->
+			<skill id="4078" level="8" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1189,6 +1230,9 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
+			<skill id="4032" level="9" /> <!-- Power Strike -->
+			<skill id="4078" level="9" /> <!-- Flame Strike -->
+			<skill id="4035" level="9" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1353,6 +1397,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4078" level="10" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1388,6 +1434,9 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4100" level="10" /> <!-- Prominence -->
+			<skill id="4078" level="10" /> <!-- Flame Strike -->
+			<skill id="4035" level="10" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1426,6 +1475,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="19" /> <!-- HP Increase (11x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4078" level="10" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1471,6 +1522,8 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="9" /> <!-- Power Strike -->
+			<skill id="4088" level="9" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="22736" level="85" type="Monster" name="Fighter of Darkness" element="WIND">
@@ -1631,6 +1684,9 @@
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="16" /> <!-- HP Increase (8x) -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="8" /> <!-- Power Strike -->
+			<skill id="4101" level="8" /> <!-- Vortex -->
+			<skill id="4034" level="8" /> <!-- Ice Bolt -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1673,6 +1729,8 @@
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="16" /> <!-- HP Increase (8x) -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="8" /> <!-- Power Strike -->
+			<skill id="4073" level="8" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1715,6 +1773,9 @@
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="16" /> <!-- HP Increase (8x) -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4034" level="8" /> <!-- Ice Bolt -->
+			<skill id="4137" level="8" /> <!-- Water Pit -->
+			<skill id="4046" level="8" /> <!-- Sleep -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1757,6 +1818,8 @@
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="16" /> <!-- HP Increase (8x) -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="8" /> <!-- Power Strike -->
+			<skill id="4101" level="8" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1798,6 +1861,9 @@
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="8" /> <!-- Power Strike -->
+			<skill id="4035" level="8" /> <!-- Poison -->
+			<skill id="4088" level="8" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1839,6 +1905,9 @@
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="8" /> <!-- Power Strike -->
+			<skill id="4035" level="8" /> <!-- Poison -->
+			<skill id="4088" level="8" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1919,6 +1988,8 @@
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4073" level="10" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1959,6 +2030,9 @@
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4034" level="10" /> <!-- Ice Bolt -->
+			<skill id="4137" level="10" /> <!-- Water Pit -->
+			<skill id="4046" level="10" /> <!-- Sleep -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2000,6 +2074,8 @@
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4040" level="10" /> <!-- Power Shot -->
+			<skill id="4035" level="10" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2040,6 +2116,9 @@
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4035" level="10" /> <!-- Poison -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2081,6 +2160,9 @@
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4035" level="10" /> <!-- Poison -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2362,6 +2444,8 @@
 			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="16" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2396,6 +2480,9 @@
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="16" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
+			<skill id="4072" level="10" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2432,6 +2519,8 @@
 			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="16" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4040" level="10" /> <!-- Power Shot -->
+			<skill id="4035" level="10" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2468,6 +2557,9 @@
 			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="16" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4066" level="10" /> <!-- Twister -->
+			<skill id="4001" level="10" /> <!-- Gust -->
+			<skill id="4098" level="10" /> <!-- Silence -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2503,6 +2595,8 @@
 			<skill id="48587" level="3" /> <!-- Bow/ Firearms Resistance -->
 			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
 			<skill id="48589" level="16" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4073" level="10" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2827,6 +2921,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="2" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2869,6 +2965,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="2" /> <!-- AoE Attack Resistance -->
+			<skill id="4040" level="11" /> <!-- Power Shot -->
+			<skill id="4035" level="11" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2910,6 +3008,9 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="2" /> <!-- AoE Attack Resistance -->
+			<skill id="4100" level="11" /> <!-- Prominence -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
+			<skill id="4035" level="11" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2951,6 +3052,9 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
 			<skill id="48589" level="2" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
+			<skill id="4073" level="11" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2992,6 +3096,9 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="4" /> <!-- AoE Attack Resistance -->
+			<skill id="4087" level="11" /> <!-- Blaze -->
+			<skill id="4047" level="11" /> <!-- Hold -->
+			<skill id="4065" level="11" /> <!-- Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3034,6 +3141,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="4" /> <!-- AoE Attack Resistance -->
+			<skill id="4040" level="11" /> <!-- Power Shot -->
+			<skill id="4035" level="11" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3075,6 +3184,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="4" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3120,6 +3231,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
 			<skill id="48589" level="4" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3602,6 +3715,9 @@
 			<skill id="4416" level="13" /> <!-- Fairies -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
+			<skill id="4067" level="11" /> <!-- Blow -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
+			<skill id="4035" level="11" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3639,6 +3755,9 @@
 			<skill id="4416" level="13" /> <!-- Fairies -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
+			<skill id="4066" level="11" /> <!-- Twister -->
+			<skill id="4035" level="11" /> <!-- Poison -->
+			<skill id="4047" level="11" /> <!-- Hold -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3676,6 +3795,8 @@
 			<skill id="4416" level="13" /> <!-- Fairies -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4101" level="11" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3713,6 +3834,9 @@
 			<skill id="4416" level="13" /> <!-- Fairies -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
+			<skill id="4066" level="11" /> <!-- Twister -->
+			<skill id="4035" level="11" /> <!-- Poison -->
+			<skill id="4047" level="11" /> <!-- Hold -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3761,6 +3885,8 @@
 			<skill id="4416" level="13" /> <!-- Fairies -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3826,6 +3952,9 @@
 			<skill id="4416" level="13" /> <!-- Fairies -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
+			<skill id="4066" level="11" /> <!-- Twister -->
+			<skill id="4047" level="11" /> <!-- Hold -->
+			<skill id="4065" level="11" /> <!-- Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3863,6 +3992,9 @@
 			<skill id="4416" level="13" /> <!-- Fairies -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
+			<skill id="4066" level="11" /> <!-- Twister -->
+			<skill id="4047" level="11" /> <!-- Hold -->
+			<skill id="4065" level="11" /> <!-- Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3900,6 +4032,9 @@
 			<skill id="4416" level="13" /> <!-- Fairies -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
+			<skill id="4066" level="11" /> <!-- Twister -->
+			<skill id="4047" level="11" /> <!-- Hold -->
+			<skill id="4065" level="11" /> <!-- Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3937,6 +4072,9 @@
 			<skill id="4416" level="13" /> <!-- Fairies -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
+			<skill id="4066" level="11" /> <!-- Twister -->
+			<skill id="4047" level="11" /> <!-- Hold -->
+			<skill id="4065" level="11" /> <!-- Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3985,6 +4123,9 @@
 			<skill id="4416" level="13" /> <!-- Fairies -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
+			<skill id="4066" level="11" /> <!-- Twister -->
+			<skill id="4047" level="11" /> <!-- Hold -->
+			<skill id="4065" level="11" /> <!-- Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -4051,6 +4192,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="4" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<ai aggroRange="450" clanHelpRange="300" isAggressive="false">
 			<clanList>

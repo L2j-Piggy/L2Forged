@@ -81,6 +81,7 @@ public class RatesConfig
 	public static float PET_XP_RATE;
 	public static int PET_FOOD_RATE;
 	public static float SINEATER_XP_RATE;
+	public static float RATE_ELEMENTAL_SPIRIT_XP;
 	public static int KARMA_DROP_LIMIT;
 	public static int KARMA_RATE_DROP;
 	public static int KARMA_RATE_DROP_ITEM;
@@ -181,6 +182,7 @@ public class RatesConfig
 		PET_XP_RATE = config.getFloat("PetXpRate", 1);
 		PET_FOOD_RATE = config.getInt("PetFoodRate", 1);
 		SINEATER_XP_RATE = config.getFloat("SinEaterXpRate", 1);
+		RATE_ELEMENTAL_SPIRIT_XP = config.getFloat("RateElementalSpiritXp", 1);
 		KARMA_DROP_LIMIT = config.getInt("KarmaDropLimit", 10);
 		KARMA_RATE_DROP = config.getInt("KarmaRateDrop", 70);
 		KARMA_RATE_DROP_ITEM = config.getInt("KarmaRateDropItem", 50);

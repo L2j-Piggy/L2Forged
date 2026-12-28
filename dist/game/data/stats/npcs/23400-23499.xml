@@ -2290,6 +2290,14 @@
 		<skillList>
 			<skill id="4416" level="11" /> <!-- GIANT -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4178" level="11" /> <!-- Flame Strike -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 		<collision>
 			<radius normal="60.0" />
@@ -2315,6 +2323,14 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- HUMANOID -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4178" level="11" /> <!-- Flame Strike -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 		<collision>
 			<radius normal="24.0" />
@@ -2340,6 +2356,14 @@
 		<skillList>
 			<skill id="4416" level="11" /> <!-- GIANT -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4178" level="11" /> <!-- Flame Strike -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 		<collision>
 			<radius normal="115.0" />
@@ -2365,6 +2389,14 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- HUMANOID -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4178" level="11" /> <!-- Flame Strike -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 		<collision>
 			<radius normal="18.0" />
@@ -2800,6 +2832,14 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- UNDEAD -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4195" level="11" /> <!-- Twister -->
+			<skill id="4189" level="11" /> <!-- Paralysis -->
+			<skill id="4192" level="11" /> <!-- Vampiric Touch -->
 		</skillList>
 		<collision>
 			<radius normal="20.0" />

@@ -65,6 +65,7 @@ public class PlayerVariables extends AbstractVariables
 	public static final String ATTENDANCE_DATE = "ATTENDANCE_DATE";
 	public static final String ATTENDANCE_INDEX = "ATTENDANCE_INDEX";
 	public static final String ATTENDANCE_LOOP_RESET = "ATTENDANCE_LOOP_RESET";
+	public static final String ATTENDANCE_CALENDAR_MODE = "ATTENDANCE_CALENDAR_MODE";
 	public static final String ABILITY_POINTS_MAIN_CLASS = "ABILITY_POINTS";
 	public static final String ABILITY_POINTS_DUAL_CLASS = "ABILITY_POINTS_DUAL_CLASS";
 	public static final String ABILITY_POINTS_USED_MAIN_CLASS = "ABILITY_POINTS_USED";

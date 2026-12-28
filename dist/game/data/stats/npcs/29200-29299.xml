@@ -136,6 +136,9 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -276,6 +279,9 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -377,6 +383,15 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4314" level="11" /> <!-- Holy Light Burst -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4197" level="11" /> <!-- Hold -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -451,6 +466,15 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4314" level="11" /> <!-- Holy Light Burst -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4197" level="11" /> <!-- Hold -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -524,6 +548,15 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4314" level="11" /> <!-- Holy Light Burst -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4197" level="11" /> <!-- Hold -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -597,6 +630,15 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4314" level="11" /> <!-- Holy Light Burst -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4197" level="11" /> <!-- Hold -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -672,6 +714,9 @@
 		<skillList>
 			<skill id="4416" level="3" /> <!-- Beasts -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -775,6 +820,9 @@
 		<skillList>
 			<skill id="4416" level="3" /> <!-- Beasts -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -920,6 +968,9 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4087" level="11" /> <!-- Blaze -->
+			<skill id="4047" level="11" /> <!-- Hold -->
+			<skill id="4065" level="11" /> <!-- Heal -->
 		</skillList>
 	</npc>
 	<npc id="29214" level="90" type="Monster" name="Andreas' Acolyte" element="FIRE">
@@ -946,6 +997,9 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4087" level="11" /> <!-- Blaze -->
+			<skill id="4047" level="11" /> <!-- Hold -->
+			<skill id="4065" level="11" /> <!-- Heal -->
 		</skillList>
 	</npc>
 	<npc id="29215" level="90" type="RaidBoss" name="Andreas' Praetorian" title="Triol's Martyr">
@@ -969,6 +1023,14 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4188" level="11" /> <!-- Bleed -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4174" level="11" /> <!-- Shield -->
 		</skillList>
 	</npc>
 	<npc id="29216" level="90" type="RaidBoss" name="Andreas' Praetorian" title="Triol's Martyr">
@@ -992,6 +1054,14 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4188" level="11" /> <!-- Bleed -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4174" level="11" /> <!-- Shield -->
 		</skillList>
 	</npc>
 	<npc id="29217" level="92" type="Monster" name="Vanguard Commander" title="Kelbim's Legion" element="WATER">
@@ -1227,6 +1297,8 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="29227" level="90" type="RaidBoss" name="Aztacan" title="Tantar Chief" element="WATER">
@@ -1315,6 +1387,15 @@
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48792" level="1" /> <!-- Tantar Strike -->
+			<skill id="48793" level="1" /> <!-- Tantar Magic Strike -->
+			<skill id="48794" level="2" /> <!-- Tantar Poison Shot -->
+			<skill id="48795" level="1" /> <!-- Tantar Mass Poison -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4175" level="11" /> <!-- Haste -->
 		</skillList>
 	</npc>
 	<npc id="29229" level="85" type="RaidBoss" name="Zaken" title="Pirate Captain">
@@ -2146,6 +2227,19 @@
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="48848" level="1" /> <!-- Ferion's Chain -->
+			<skill id="48849" level="1" /> <!-- Petrification -->
+			<skill id="48850" level="1" /> <!-- Ferion's Missile -->
+			<skill id="48851" level="1" /> <!-- Knockback -->
+			<skill id="48852" level="1" /> <!-- Ferion's Hurricane -->
+			<skill id="48854" level="1" /> <!-- Ferion's Lightning -->
+			<skill id="48869" level="1" /> <!-- Ferion's Border -->
+			<skill id="48889" level="1" /> <!-- Ferion's Wave -->
+			<skill id="48890" level="1" /> <!-- Melee Ferion's Hurricane -->
+			<skill id="48891" level="1" /> <!-- Ranged Ferion's Hurricane -->
 		</skillList>
 	</npc>
 	<npc id="29241" level="90" type="Monster" name="Ferion's Praetorian" element="FIRE">
@@ -2304,6 +2398,14 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4178" level="11" /> <!-- Flame Strike -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2371,6 +2473,9 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4085" level="1" /> <!-- Critical Damage -->
 			<skill id="4086" level="1" /> <!-- Critical Rate -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2838,6 +2943,9 @@
 		</dropLists>
 		<skillList>
 			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
 		</skillList>
 	</npc>
 	<npc id="29253" level="95" type="RaidBoss" name="Vulcan" title="Furnace Destroyer" element="FIRE">

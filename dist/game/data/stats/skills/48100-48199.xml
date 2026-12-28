@@ -324,25 +324,89 @@
 		<!-- Deals major damage to nearby enemies. Can only be used in the Black Anvil Guild Camp. -->
 		<icon>icon.skill30003</icon>
 		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>300</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
+		<coolTime>500</coolTime>
 		<effectPoint>-100</effectPoint>
+		<hitTime>1500</hitTime>
+		<magicLevel>85</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>12000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>15000</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48114" toLevel="1" name="Baium's Lightning">
 		<!-- Deals major damage to the target and nearby enemies. Can only be used in the Black Anvil Guild Camp. -->
 		<icon>icon.skill0048</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
 		<effectPoint>-100</effectPoint>
+		<effectRange>1100</effectRange>
+		<hitTime>1500</hitTime>
+		<isMagic>1</isMagic>
+		<magicLevel>85</magicLevel>
+		<mpConsume>65</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>700</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48115" toLevel="1" name="Zaken Dancing Swords">
 		<!-- Deals damage to nearby enemies. Can only be used in the Black Anvil Guild Camp. -->
 		<icon>icon.skill50005</icon>
 		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>250</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
+		<coolTime>500</coolTime>
 		<effectPoint>-100</effectPoint>
+		<hitTime>1500</hitTime>
+		<magicLevel>80</magicLevel>
+		<mpConsume>55</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>14000</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48116" toLevel="1" name="Zaken's Bloody Tornado">
 		<!-- Deals damage to the target and nearby enemies. Can only be used in the Black Anvil Guild Camp. -->
 		<icon>icon.skill50006</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>10-20</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>600</castRange>
+		<coolTime>500</coolTime>
 		<effectPoint>-100</effectPoint>
+		<effectRange>1100</effectRange>
+		<hitTime>1500</hitTime>
+		<magicLevel>80</magicLevel>
+		<mpConsume>60</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>14000</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48117" toLevel="1" name="Anakim's Energy Attack">
 		<!-- Deals significant damage to nearby enemies. Can be used only in the Black Anvil Guild Camp. -->
@@ -867,7 +931,36 @@
 	<skill id="48198" toLevel="1" name="Improved Guardian Abilities">
 		<!-- Speed +30. Atk. Spd. +30. Casting Spd. +30. P. Accuracy +30. M. Accuracy +30. Removed when your guardian dies or is unsummoned. -->
 		<icon>BranchSys3.icon.skill22419</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>60</abnormalTime>
+		<affectScope>SINGLE</affectScope>
+		<canBeDispelled>false</canBeDispelled>
+		<effectPoint>0</effectPoint>
+		<isMagic>0</isMagic>
+		<effects>
+			<effect name="Speed">
+				<amount>30</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>30</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>30</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="Accuracy">
+				<amount>30</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicAccuracy">
+				<amount>30</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48199" toLevel="1" name="Recovery">
 		<icon>icon.skill0000</icon>

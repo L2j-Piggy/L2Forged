@@ -1175,72 +1175,168 @@
 	<skill id="48664" toLevel="1" name="Atelia Stun">
 		<!-- For 15 sec., immobilizes and stuns the target. -->
 		<icon>icon.skill0100</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>15</abnormalTime>
+		<abnormalType>STUN</abnormalType>
+		<abnormalVisualEffect>STUN</abnormalVisualEffect>
+		<activateRate>60</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>-1</castRange>
 		<coolTime>0</coolTime>
 		<effectPoint>-1000</effectPoint>
 		<hitTime>0</hitTime>
 		<hpConsume>0</hpConsume>
+		<isDebuff>true</isDebuff>
 		<isMagic>0</isMagic>
+		<lvlBonusRate>1</lvlBonusRate>
+		<magicLevel>86</magicLevel>
 		<mpConsume>0</mpConsume>
-		<reuseDelay>0</reuseDelay>
+		<reuseDelay>15000</reuseDelay>
+		<trait>SHOCK</trait>
+		<effects>
+			<effect name="BlockActions">
+				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045</allowedSkills>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48665" toLevel="1" name="Atelia's Petrification">
 		<!-- Makes the target's body as hard as stone for 15 sec. -->
 		<icon>icon.skill4111</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>15</abnormalTime>
+		<abnormalType>TURN_STONE</abnormalType>
+		<abnormalVisualEffect>FLESH_STONE</abnormalVisualEffect>
+		<activateRate>50</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>MAGIC</basicProperty>
 		<castRange>-1</castRange>
 		<coolTime>0</coolTime>
 		<effectPoint>-1000</effectPoint>
 		<hitTime>0</hitTime>
 		<hpConsume>0</hpConsume>
+		<isDebuff>true</isDebuff>
 		<isMagic>0</isMagic>
+		<lvlBonusRate>1</lvlBonusRate>
+		<magicLevel>86</magicLevel>
 		<mpConsume>0</mpConsume>
-		<reuseDelay>0</reuseDelay>
+		<reuseDelay>15000</reuseDelay>
+		<trait>TURN_STONE</trait>
+		<effects>
+			<effect name="BlockActions" />
+			<effect name="HpRegen">
+				<amount>-100</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48666" toLevel="1" name="Atelia Disarm">
 		<!-- Disarms the target for 15 sec. -->
 		<icon>icon.skill0485</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>15</abnormalTime>
+		<abnormalType>DISARM</abnormalType>
+		<activateRate>60</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>-1</castRange>
 		<coolTime>0</coolTime>
 		<effectPoint>-1000</effectPoint>
 		<hitTime>0</hitTime>
 		<hpConsume>0</hpConsume>
+		<isDebuff>true</isDebuff>
 		<isMagic>0</isMagic>
+		<lvlBonusRate>1</lvlBonusRate>
+		<magicLevel>86</magicLevel>
 		<mpConsume>0</mpConsume>
-		<reuseDelay>0</reuseDelay>
+		<reuseDelay>15000</reuseDelay>
+		<trait>DISARM</trait>
+		<effects>
+			<effect name="Disarm" />
+		</effects>
 	</skill>
 	<skill id="48667" toLevel="1" name="Atelia Fear">
 		<!-- The target runs away in fear for 15 sec. -->
 		<icon>icon.skill1092</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>15</abnormalTime>
+		<abnormalType>TURN_FLEE</abnormalType>
+		<abnormalVisualEffect>TURN_FLEE</abnormalVisualEffect>
+		<activateRate>50</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>MAGIC</basicProperty>
 		<castRange>-1</castRange>
 		<coolTime>0</coolTime>
 		<effectPoint>-1000</effectPoint>
 		<hitTime>0</hitTime>
 		<hpConsume>0</hpConsume>
+		<isDebuff>true</isDebuff>
 		<isMagic>0</isMagic>
+		<lvlBonusRate>1</lvlBonusRate>
+		<magicLevel>86</magicLevel>
 		<mpConsume>0</mpConsume>
-		<reuseDelay>0</reuseDelay>
+		<reuseDelay>15000</reuseDelay>
+		<trait>FEAR</trait>
+		<effects>
+			<effect name="BlockControl" />
+			<effect name="Fear" />
+		</effects>
 	</skill>
 	<skill id="48668" toLevel="1" name="Atelia Critical Hit">
 		<!-- The target's HP and CP drop to 1 for 15 sec. Healing is unavailable at that time. -->
 		<icon>icon.skill1269</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>15</abnormalTime>
+		<abnormalType>HEAL_EFFECT_DOWN</abnormalType>
+		<activateRate>50</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>MAGIC</basicProperty>
 		<castRange>-1</castRange>
 		<coolTime>0</coolTime>
 		<effectPoint>-1000</effectPoint>
 		<hitTime>0</hitTime>
 		<hpConsume>0</hpConsume>
+		<isDebuff>true</isDebuff>
 		<isMagic>0</isMagic>
+		<magicLevel>86</magicLevel>
 		<mpConsume>0</mpConsume>
-		<reuseDelay>0</reuseDelay>
+		<reuseDelay>20000</reuseDelay>
+		<effects>
+			<effect name="SetHp">
+				<amount>1</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="SetCp">
+				<amount>1</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="LimitHp">
+				<amount>-100</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="LimitCp">
+				<amount>-100</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="HealEffect">
+				<amount>-100</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="HpRegen">
+				<amount>-100</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48669" toLevel="1" name="Fatal Strike">
 		<!-- Inflicts a powerful blow on the single target. -->
@@ -1364,8 +1460,13 @@
 	<skill id="48673" toLevel="1" name="Armor of Reflection">
 		<!-- Reflects the received damage. -->
 		<icon>icon.kelbim_reflection_armor</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>7200</abnormalTime>
+		<abnormalType>DMG_SHIELD</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
 		<castRange>-1</castRange>
 		<coolTime>0</coolTime>
 		<effectPoint>2</effectPoint>
@@ -1374,6 +1475,11 @@
 		<isMagic>0</isMagic>
 		<mpConsume>1</mpConsume>
 		<reuseDelay>1000</reuseDelay>
+		<effects>
+			<effect name="DamageShield">
+				<amount>15</amount>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48674" toLevel="3" name="Master's Blessing - Combat">
 		<!-- The GM is always by your side. P. Atk. +15%. P. Critical Rate +5%. P. Skill Critical Rate +5%. Critical Damage for basic attacks +5%. P. Skill Critical Damage +5%. Max HP +3000. Max MP +3000. Atk. Spd. +50. With a certain chance, absorbs 3% of inflicted damage as HP. Recovers MP over time. The effect remains after death. Can be cancelled. -->
@@ -1974,15 +2080,28 @@
 		<!-- Level 3: Deals P. damage. Power 8000. -->
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
 		<abnormalTime>0</abnormalTime>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>600</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>-100</effectPoint>
+		<effectRange>1100</effectRange>
 		<hitTime>2000</hitTime>
 		<hpConsume>0</hpConsume>
 		<isMagic>1</isMagic>
 		<mpConsume>0</mpConsume>
 		<reuseDelay>1000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">4000</value>
+					<value level="2">6000</value>
+					<value level="3">8000</value>
+				</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48699" toLevel="3" name="Triol's Enslavement">
 		<!-- <Aerial Yoke>. Enemies are bound in the air, unable to do anything. -->
@@ -2009,5 +2128,20 @@
 		<isMagic>1</isMagic>
 		<mpConsume>0</mpConsume>
 		<reuseDelay>20000</reuseDelay>
+		<trait>AIRBIND</trait>
+		<effects>
+			<effect name="BlockActions">
+				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045</allowedSkills>
+			</effect>
+			<effect name="DefenceTrait">
+				<HOLD>100</HOLD>
+				<SLEEP>100</SLEEP>
+				<FEAR>100</FEAR>
+				<SILENCE>100</SILENCE>
+				<CHANGEBODY>100</CHANGEBODY>
+				<SHOCK>100</SHOCK>
+				<AIRBIND>100</AIRBIND>
+			</effect>
+		</effects>
 	</skill>
 </list>

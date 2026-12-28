@@ -1490,6 +1490,8 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
+			<skill id="4032" level="6" /> <!-- Power Strike -->
+			<skill id="4088" level="6" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="22333" level="65" type="Monster" name="Guard of Honor" title="Transcendent Guardian">
@@ -1515,6 +1517,8 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="4032" level="7" /> <!-- Power Strike -->
+			<skill id="4073" level="7" /> <!-- Stun -->
 		</skillList>
 	</npc>
 	<npc id="22334" level="75" type="Monster" name="Fierce Guard" title="Transcendent Guardian">
@@ -1539,6 +1543,8 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="4" /> <!-- Animals -->
+			<skill id="4032" level="8" /> <!-- Power Strike -->
+			<skill id="4088" level="8" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="22335" level="80" type="Monster" name="Dragon Guardian" title="Transcendent Guardian">
@@ -1563,6 +1569,8 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="10" /> <!-- Dragons -->
+			<skill id="4032" level="9" /> <!-- Power Strike -->
+			<skill id="4101" level="9" /> <!-- Vortex -->
 		</skillList>
 	</npc>
 	<npc id="22336" level="87" type="Monster" name="Steel Fighter" element="FIRE">
@@ -1701,6 +1709,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="14" /> <!-- HP Increase (6x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4078" level="10" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2309,6 +2319,8 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="15" /> <!-- HP Increase (7x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2348,6 +2360,8 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="17" /> <!-- HP Increase (9x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4073" level="10" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2391,6 +2405,8 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="16" /> <!-- HP Increase (8x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2427,6 +2443,9 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="18" /> <!-- HP Increase (10x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
+			<skill id="4072" level="10" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2463,6 +2482,8 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="15" /> <!-- HP Increase (7x) -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4073" level="11" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2502,6 +2523,8 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="17" /> <!-- HP Increase (9x) -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2541,6 +2564,8 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="16" /> <!-- HP Increase (8x) -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4101" level="11" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2580,6 +2605,9 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="18" /> <!-- HP Increase (10x) -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4101" level="11" /> <!-- Vortex -->
+			<skill id="4072" level="11" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2624,6 +2652,8 @@
 			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="9" /> <!-- Power Strike -->
+			<skill id="4088" level="9" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2657,6 +2687,8 @@
 			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="9" /> <!-- Power Strike -->
+			<skill id="4101" level="9" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2695,6 +2727,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4073" level="10" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2752,6 +2786,8 @@
 			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="9" /> <!-- Power Strike -->
+			<skill id="4088" level="9" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2793,6 +2829,8 @@
 			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="4408" level="14" /> <!-- HP Increase (6x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2848,6 +2886,8 @@
 			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
+			<skill id="4032" level="9" /> <!-- Power Strike -->
+			<skill id="4073" level="9" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2895,6 +2935,8 @@
 			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
+			<skill id="4032" level="9" /> <!-- Power Strike -->
+			<skill id="4088" level="9" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2928,6 +2970,8 @@
 			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
 			<skill id="4408" level="13" /> <!-- HP Increase (5x) -->
+			<skill id="4032" level="9" /> <!-- Power Strike -->
+			<skill id="4101" level="9" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2976,6 +3020,9 @@
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="16" /> <!-- HP Increase (8x) -->
 			<skill id="48587" level="3" /> <!-- Bow/ Firearms Resistance -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4035" level="10" /> <!-- Poison -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3010,6 +3057,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3048,6 +3097,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4040" level="10" /> <!-- Power Shot -->
+			<skill id="4035" level="10" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3104,6 +3155,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4040" level="10" /> <!-- Power Shot -->
+			<skill id="4035" level="10" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3190,6 +3243,9 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
 			<skill id="48587" level="3" /> <!-- Bow/ Firearms Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4035" level="11" /> <!-- Poison -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3244,6 +3300,9 @@
 			<skill id="4416" level="11" /> <!-- Giants -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4035" level="11" /> <!-- Poison -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3278,6 +3337,8 @@
 			<skill id="4416" level="11" /> <!-- Giants -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4040" level="11" /> <!-- Power Shot -->
+			<skill id="4035" level="11" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3312,6 +3373,9 @@
 			<skill id="4416" level="11" /> <!-- Giants -->
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4066" level="11" /> <!-- Twister -->
+			<skill id="4035" level="11" /> <!-- Poison -->
+			<skill id="4047" level="11" /> <!-- Hold -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3513,6 +3577,9 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
 			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4035" level="11" /> <!-- Poison -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3548,6 +3615,9 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
 			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4035" level="11" /> <!-- Poison -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3583,6 +3653,9 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
 			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4066" level="11" /> <!-- Twister -->
+			<skill id="4047" level="11" /> <!-- Hold -->
+			<skill id="4065" level="11" /> <!-- Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3622,6 +3695,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
 			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4040" level="11" /> <!-- Power Shot -->
+			<skill id="4035" level="11" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3796,6 +3871,8 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4408" level="13" /> <!-- HP Increase (5x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3831,6 +3908,9 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4408" level="13" /> <!-- HP Increase (5x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4035" level="10" /> <!-- Poison -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3866,6 +3946,8 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4408" level="13" /> <!-- HP Increase (5x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3901,6 +3983,8 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4408" level="13" /> <!-- HP Increase (5x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3937,6 +4021,8 @@
 		<skillList>
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="4408" level="13" /> <!-- HP Increase (5x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -3973,6 +4059,8 @@
 		<skillList>
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="4408" level="13" /> <!-- HP Increase (5x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4073" level="10" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -4009,6 +4097,8 @@
 		<skillList>
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="4408" level="13" /> <!-- HP Increase (5x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -4045,6 +4135,8 @@
 		<skillList>
 			<skill id="4416" level="8" /> <!-- Angels -->
 			<skill id="4408" level="13" /> <!-- HP Increase (5x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4101" level="10" /> <!-- Vortex -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -4081,6 +4173,8 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="4408" level="13" /> <!-- HP Increase (5x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4073" level="10" /> <!-- Stun -->
 		</skillList>
 		<dropLists>
 			<drop>

@@ -820,6 +820,7 @@
 		<affectScope>SINGLE</affectScope>
 		<effectPoint>-100</effectPoint>
 		<hitTime>2000</hitTime>
+		<isDebuff>true</isDebuff>
 		<effects>
 			<effect name="DispelBySlotProbability">
 				<dispel>FREEZING</dispel>

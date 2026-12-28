@@ -32,7 +32,7 @@ import org.l2jmobius.gameserver.entity.actor.Npc;
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.actor.instance.Door;
 import org.l2jmobius.gameserver.entity.instancezone.Instance;
-import org.l2jmobius.gameserver.entity.instancezone.InstanceTemplate;
+import org.l2jmobius.gameserver.entity.instancezone.InstanceReenterType;
 import org.l2jmobius.gameserver.entity.item.enums.ItemProcessType;
 import org.l2jmobius.gameserver.entity.item.instance.Item;
 import org.l2jmobius.gameserver.entity.spawns.Spawn;
@@ -99,23 +99,21 @@ public class MafiaSecretHideout extends InstanceScript
 	private static final int EXPERT_DICE_COST = 25;
 	
 	// Timers (ms)
-	private static final int INVASION_DELAY = 30_000;
-	private static final int ANTEROOM_GATES_DELAY = 60_000;
+	private static final int INVASION_DELAY = 3_000;
+	private static final int ANTEROOM_GATES_DELAY = 30_000;
 	private static final int MONIK_SPAWN_DELAY = 180_000;
-	private static final int LORENCI_SPAWN_DELAY = 420_000;
+	private static final int LORENCI_SPAWN_DELAY = 300_000;
 	private static final int LUCIANO_SPAWN_DELAY = 900_000;
 	
 	// Common NPC IDs (normal mobs)
 	private static final int[] NORMAL_MOB_IDS =
 	{
-		19488,
 		19486,
-		19492,
-		19494,
+		19488,
+		19489,
 		19490,
-		19487,
-		19495,
-		19491
+		19492,
+		19494
 	};
 	
 	// Door IDs
@@ -250,14 +248,6 @@ public class MafiaSecretHideout extends InstanceScript
 	protected void onLoad()
 	{
 		super.onLoad();
-		final InstanceTemplate MafiaSecretHideoutInstanceTemplate = InstanceManager.getInstance().getInstanceTemplate(INSTANCE_TEMPLATE_ID);
-		if (MafiaSecretHideoutInstanceTemplate == null)
-		{
-			return;
-		}
-		
-		final Instance MafiaSecretHideoutInstance = new Instance(INSTANCE_TEMPLATE_ID, MafiaSecretHideoutInstanceTemplate, null);
-		onInstanceCreated(MafiaSecretHideoutInstance, null);
 	}
 	
 	/**
@@ -370,7 +360,7 @@ public class MafiaSecretHideout extends InstanceScript
 							}
 						}
 					}
-				}, INVASION_DELAY);
+				}, 30_000);
 			}
 		}, LUCIANO_SPAWN_DELAY);
 		
@@ -540,6 +530,12 @@ public class MafiaSecretHideout extends InstanceScript
 	public void onInstanceEnter(Player player, Instance instance)
 	{
 		super.onInstanceEnter(player, instance);
+		
+		instance.addAllowed(player);
+		if ((instance.getReenterType() == InstanceReenterType.ON_ENTER) && (InstanceManager.getInstance().getInstanceTime(player, INSTANCE_TEMPLATE_ID) <= System.currentTimeMillis()))
+		{
+			instance.setReenterTime(player);
+		}
 		
 		if (player.isInParty() || player.isInCommandChannel())
 		{
@@ -743,7 +739,7 @@ public class MafiaSecretHideout extends InstanceScript
 			
 			// Flag player purple immediately.
 			player.updatePvPFlag(1);
-			player.setPvpFlagLasts(System.currentTimeMillis() + INVASION_DELAY);
+			player.setPvpFlagLasts(System.currentTimeMillis() + 30_000);
 			
 			// Mark casting state.
 			player.getVariables().set("MAFIA_LAUNDERING_CAST_END_TIME", System.currentTimeMillis() + 15000);
@@ -1034,8 +1030,9 @@ public class MafiaSecretHideout extends InstanceScript
 				addSpawn(AGENT_DELTA_ID, npc.getX(), npc.getY(), npc.getZ(), npc.getHeading(), false, 0, true, instance.getId());
 				instance.broadcastPacket(new ExShowScreenMessage(NpcStringId.THE_MAFIA_S_SECRET_HIDEOUT_IS_ABOUT_TO_CLOSE_FIND_BLACK_TRACKER_AGENT_DELTA_AND_COME_BACK, ExShowScreenMessage.TOP_CENTER, 9000));
 				
-				// Set 3-minute grace exit period and show the 3-minute countdown clock.
-				instance.setDuration(3);
+				// Set 3-minute grace exit period, mark run finished, and show the 3-minute countdown clock.
+				instance.getParameters().set("MAFIA_FINISHED", true);
+				instance.finishInstance(3);
 				for (Player activeChar : instance.getPlayers())
 				{
 					if (activeChar != null)
@@ -1260,7 +1257,7 @@ public class MafiaSecretHideout extends InstanceScript
 			dice.disableCoreAI(true);
 			dice.setRandomWalking(false);
 			dice.setDisplayEffect(displayEffect);
-			dice.setTargetable(false);
+			dice.setTargetable(true);
 			dice.setTalkable(false);
 			dice.broadcastInfo();
 		}

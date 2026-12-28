@@ -2503,7 +2503,14 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
+		<ai aggroRange="400" clanHelpRange="300" isAggressive="true">
+			<clanList>
+				<clan>MAFIA</clan>
+			</clanList>
+		</ai>
 	</npc>
 	<npc id="19487" level="90" type="Monster" name="Joi" title="Ringleader">
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
@@ -2536,6 +2543,11 @@
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 		</skillList>
+		<ai aggroRange="400" clanHelpRange="300" isAggressive="true">
+			<clanList>
+				<clan>MAFIA</clan>
+			</clanList>
+		</ai>
 	</npc>
 	<npc id="19488" level="87" type="Monster" name="Tour Guide">
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
@@ -2567,7 +2579,14 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
+		<ai aggroRange="400" clanHelpRange="300" isAggressive="true">
+			<clanList>
+				<clan>MAFIA</clan>
+			</clanList>
+		</ai>
 	</npc>
 	<npc id="19489" level="90" type="Monster" name="Alice" title="Ringleader">
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
@@ -2599,7 +2618,14 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
 		</skillList>
+		<ai aggroRange="400" clanHelpRange="300" isAggressive="true">
+			<clanList>
+				<clan>MAFIA</clan>
+			</clanList>
+		</ai>
 	</npc>
 	<npc id="19490" level="87" type="Monster" name="Janitor">
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
@@ -2631,7 +2657,14 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
+		<ai aggroRange="400" clanHelpRange="300" isAggressive="true">
+			<clanList>
+				<clan>MAFIA</clan>
+			</clanList>
+		</ai>
 	</npc>
 	<npc id="19491" level="90" type="RaidBoss" name="Monik" title="Investigation Coordinator">
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
@@ -2663,7 +2696,20 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4188" level="11" /> <!-- Bleed -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
+		<ai aggroRange="450" clanHelpRange="500" isAggressive="true">
+			<clanList>
+				<clan>MAFIA</clan>
+			</clanList>
+		</ai>
 	</npc>
 	<npc id="19492" level="87" type="Monster" name="Ops Team Member">
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
@@ -2696,7 +2742,14 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
+		<ai aggroRange="400" clanHelpRange="300" isAggressive="true">
+			<clanList>
+				<clan>MAFIA</clan>
+			</clanList>
+		</ai>
 	</npc>
 	<npc id="19493" level="90" type="RaidBoss" name="Marik" title="Ops Team Commandant">
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
@@ -2729,7 +2782,20 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4188" level="11" /> <!-- Bleed -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
+		<ai aggroRange="450" clanHelpRange="500" isAggressive="true">
+			<clanList>
+				<clan>MAFIA</clan>
+			</clanList>
+		</ai>
 	</npc>
 	<npc id="19494" level="87" type="Monster" name="Watcher">
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
@@ -2761,7 +2827,14 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4032" level="10" /> <!-- Power Strike -->
+			<skill id="4088" level="10" /> <!-- Bleed -->
 		</skillList>
+		<ai aggroRange="400" clanHelpRange="300" isAggressive="true">
+			<clanList>
+				<clan>MAFIA</clan>
+			</clanList>
+		</ai>
 	</npc>
 	<npc id="19495" level="90" type="RaidBoss" name="Emily" title="Observer">
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
@@ -2793,7 +2866,20 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4188" level="11" /> <!-- Bleed -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
+		<ai aggroRange="450" clanHelpRange="500" isAggressive="true">
+			<clanList>
+				<clan>MAFIA</clan>
+			</clanList>
+		</ai>
 	</npc>
 	<npc id="19496" level="90" type="RaidBoss" name="Lorenci" title="Deputy">
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
@@ -2818,7 +2904,20 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4179" level="11" /> <!-- Power Strike -->
+			<skill id="4171" level="11" /> <!-- Vortex -->
+			<skill id="4188" level="11" /> <!-- Bleed -->
+			<skill id="4180" level="11" /> <!-- Stun -->
+			<skill id="4173" level="11" /> <!-- Might -->
 		</skillList>
+		<ai aggroRange="450" clanHelpRange="500" isAggressive="true">
+			<clanList>
+				<clan>MAFIA</clan>
+			</clanList>
+		</ai>
 	</npc>
 	<npc id="19497" level="90" type="RaidBoss" name="Luciano" title="Mafia Leader">
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->
@@ -2843,7 +2942,15 @@
 		<skillList>
 			<skill id="4416" level="1" /> <!-- Undead -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
 		</skillList>
+		<ai aggroRange="450" clanHelpRange="500" isAggressive="true">
+			<clanList>
+				<clan>MAFIA</clan>
+			</clanList>
+		</ai>
 	</npc>
 	<npc id="19498" level="85" type="Folk" name="">
 		<!-- AUTO GENERATED NPC TODO: FIX IT -->

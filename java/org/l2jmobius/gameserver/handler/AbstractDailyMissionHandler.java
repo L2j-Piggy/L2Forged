@@ -56,6 +56,18 @@ public abstract class AbstractDailyMissionHandler extends ListenersContainer
 {
 	public static final int MISSION_LEVEL_POINTS = 97224;
 	private static final int CLAN_EXP = 94481;
+	private static final int CHRISTMAS_GOLDEN_KEY = 103330;
+	private static volatile boolean _christmasGoldenKeyEnabled = false;
+	
+	public static void setChristmasGoldenKeyEnabled(boolean enabled)
+	{
+		_christmasGoldenKeyEnabled = enabled;
+	}
+	
+	public static boolean isChristmasGoldenKeyEnabled()
+	{
+		return _christmasGoldenKeyEnabled;
+	}
 	
 	private static final String REPLACE_ENTRY_SQL = "REPLACE INTO character_daily_rewards (charId, rewardId, status, progress, lastCompleted) VALUES (?, ?, ?, ?, ?)";
 	private static final Logger BATCH_LOGGER = Logger.getLogger(AbstractDailyMissionHandler.class.getName());
@@ -231,6 +243,14 @@ public abstract class AbstractDailyMissionHandler extends ListenersContainer
 					info.calculateEXP(levelPoints);
 					info.storeInfoInVariable(player);
 					player.sendPacket(new SystemMessage(SystemMessageId.YOU_HAVE_OBTAINED_S1_X_S2).addItemName(MISSION_LEVEL_POINTS).addLong(levelPoints));
+					break;
+				}
+				case CHRISTMAS_GOLDEN_KEY:
+				{
+					if (_christmasGoldenKeyEnabled)
+					{
+						player.addItem(ItemProcessType.REWARD, holder, player, true);
+					}
 					break;
 				}
 				default:

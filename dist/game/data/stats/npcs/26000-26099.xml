@@ -49,7 +49,14 @@
 		<skillList>
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="7" /> <!-- Spirits -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
 			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="4175" level="9" /> <!-- Haste -->
+			<skill id="4179" level="9" /> <!-- Power Strike -->
+			<skill id="4171" level="9" /> <!-- Vortex -->
+			<skill id="4195" level="9" /> <!-- Twister -->
+			<skill id="4180" level="9" /> <!-- Stun -->
 		</skillList>
 	</npc>
 	<npc id="26002" level="80" type="Monster" name="Messenger's Priest">
@@ -73,6 +80,9 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="7" /> <!-- Spirits -->
+			<skill id="4066" level="9" /> <!-- Twister -->
+			<skill id="4047" level="9" /> <!-- Hold -->
+			<skill id="4065" level="9" /> <!-- Heal -->
 		</skillList>
 	</npc>
 	<npc id="26003" level="90" type="RaidBoss" name="Ares" title="Toros' Minion" element="WIND">
@@ -2911,6 +2921,8 @@
 		<skillList>
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
 		</skillList>
 	</npc>
 	<npc id="26079" level="89" type="Monster" name="Legionary" title="Minion" element="FIRE">

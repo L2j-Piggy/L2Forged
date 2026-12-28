@@ -56,12 +56,44 @@ public class Attendance
 	 */
 	public AttendanceProgress getProgress()
 	{
+		checkCalendarModeSwitch();
 		if (AttendanceRewardsConfig.ATTENDANCE_REWARDS_MATCH_REAL_DAYS)
 		{
 			return getProgressRealDays();
 		}
 		
 		return getProgressNormal();
+	}
+	
+	/**
+	 * Resets attendance progress to day 1 whenever the active calendar mode changes (NORMAL <-> CHRISTMAS).
+	 */
+	private void checkCalendarModeSwitch()
+	{
+		final String activeMode = AttendanceRewardData.getInstance().getCalendarModeName();
+		final String savedMode;
+		if (AttendanceRewardsConfig.ATTENDANCE_REWARDS_SHARE_ACCOUNT)
+		{
+			savedMode = _player.getAccountVariables().getString(PlayerVariables.ATTENDANCE_CALENDAR_MODE, "NORMAL");
+			if (!activeMode.equals(savedMode))
+			{
+				_player.getAccountVariables().set(PlayerVariables.ATTENDANCE_CALENDAR_MODE, activeMode);
+				_player.getAccountVariables().set(PlayerVariables.ATTENDANCE_INDEX, 0);
+				_player.getAccountVariables().set(PlayerVariables.ATTENDANCE_DATE, 0L);
+				_player.getAccountVariables().set(PlayerVariables.ATTENDANCE_LOOP_RESET, true);
+			}
+		}
+		else
+		{
+			savedMode = _player.getVariables().getString(PlayerVariables.ATTENDANCE_CALENDAR_MODE, "NORMAL");
+			if (!activeMode.equals(savedMode))
+			{
+				_player.getVariables().set(PlayerVariables.ATTENDANCE_CALENDAR_MODE, activeMode);
+				_player.getVariables().set(PlayerVariables.ATTENDANCE_INDEX, 0);
+				_player.getVariables().set(PlayerVariables.ATTENDANCE_DATE, 0L);
+				_player.getVariables().set(PlayerVariables.ATTENDANCE_LOOP_RESET, true);
+			}
+		}
 	}
 	
 	/**

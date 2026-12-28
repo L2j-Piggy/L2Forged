@@ -881,7 +881,7 @@ public class Attackable extends Npc
 			final ElementalSpirit spirit = player.getElementalSpirit(spiritType.getSuperior());
 			if (spirit != null)
 			{
-				spirit.addExperience((int) (((attributeExp * damage) / totalDamage) * player.getElementalSpiritXpBonus()));
+				spirit.addExperience((int) (((attributeExp * damage) / totalDamage) * player.getElementalSpiritXpBonus() * RatesConfig.RATE_ELEMENTAL_SPIRIT_XP));
 			}
 		}
 	}

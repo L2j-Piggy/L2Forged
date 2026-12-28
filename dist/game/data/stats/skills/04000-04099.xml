@@ -3542,13 +3542,13 @@
 		<!-- P. Atk. +15% and Speed +15%. -->
 		<icon>icon.skill0076</icon>
 		<operateType>A2</operateType>
-		<targetType>TARGET</targetType>
+		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>300</abnormalTime>
 		<abnormalType>POSSESSION</abnormalType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
-		<effectPoint>-100</effectPoint>
+		<effectPoint>100</effectPoint>
 		<hitTime>1500</hitTime>
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>40</magicLevel>
@@ -3561,7 +3561,7 @@
 				<mode>PER</mode>
 			</effect>
 			<effect name="Speed">
-				<amount>-15</amount>
+				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
 		</effects>
@@ -3570,13 +3570,13 @@
 		<!-- Speed +40. -->
 		<icon>icon.skill0083</icon>
 		<operateType>A2</operateType>
-		<targetType>TARGET</targetType>
+		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>300</abnormalTime>
 		<abnormalType>POSSESSION</abnormalType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
-		<effectPoint>-100</effectPoint>
+		<effectPoint>100</effectPoint>
 		<hitTime>1500</hitTime>
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>40</magicLevel>
@@ -3596,14 +3596,14 @@
 		<!-- Level 3: P. Atk. +15%, P. Def. +30%, P. Accuracy +7, Max HP +21%, P. Evasion -5 and Speed -10%. -->
 		<icon>icon.skill0109</icon>
 		<operateType>A2</operateType>
-		<targetType>TARGET</targetType>
+		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>300</abnormalTime>
 		<abnormalType>POSSESSION</abnormalType>
 		<abnormalVisualEffect>BIG_BODY</abnormalVisualEffect>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
-		<effectPoint>-100</effectPoint>
+		<effectPoint>100</effectPoint>
 		<hitTime>1500</hitTime>
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>
@@ -3676,13 +3676,13 @@
 		<!-- Atk. Spd. +30%, P. Evasion +4, P. Def. -20%. -->
 		<icon>icon.skill0282</icon>
 		<operateType>A2</operateType>
-		<targetType>TARGET</targetType>
+		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>300</abnormalTime>
 		<abnormalType>POSSESSION</abnormalType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
-		<effectPoint>-100</effectPoint>
+		<effectPoint>100</effectPoint>
 		<hitTime>1500</hitTime>
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>40</magicLevel>

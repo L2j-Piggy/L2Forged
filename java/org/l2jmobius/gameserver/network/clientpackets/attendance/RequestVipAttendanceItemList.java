@@ -53,6 +53,12 @@ public class RequestVipAttendanceItemList extends ClientPacket
 			return;
 		}
 		
+		if (player.getLevel() < 76)
+		{
+			player.sendMessage("Attendance rewards are available for characters Lv. 76+.");
+			return;
+		}
+		
 		player.sendPacket(new ExVipAttendanceList(player));
 	}
 }

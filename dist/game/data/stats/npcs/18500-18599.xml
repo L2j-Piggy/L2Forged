@@ -1057,6 +1057,8 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="4408" level="1" /> <!-- HP Increase (1x) -->
 			<skill id="4409" level="1" /> <!-- MP Increase (1x) -->
+			<skill id="4032" level="6" /> <!-- Power Strike -->
+			<skill id="4088" level="6" /> <!-- Bleed -->
 		</skillList>
 	</npc>
 	<npc id="18540" level="63" type="Monster" name="Kishan's Minion" title="Elite">
@@ -1162,6 +1164,8 @@
 			<skill id="4416" level="11" /> <!-- Giants -->
 			<skill id="4408" level="1" /> <!-- HP Increase (1x) -->
 			<skill id="4409" level="1" /> <!-- MP Increase (1x) -->
+			<skill id="4032" level="7" /> <!-- Power Strike -->
+			<skill id="4101" level="7" /> <!-- Vortex -->
 		</skillList>
 	</npc>
 	<npc id="18544" level="69" type="Monster" name="Noma's Minion" title="Elite">
@@ -1265,6 +1269,8 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="4408" level="1" /> <!-- HP Increase (1x) -->
 			<skill id="4409" level="1" /> <!-- MP Increase (1x) -->
+			<skill id="4032" level="8" /> <!-- Power Strike -->
+			<skill id="4073" level="8" /> <!-- Stun -->
 		</skillList>
 	</npc>
 	<npc id="18548" level="75" type="Monster" name="Spall's Minion" title="Elite">
@@ -1523,7 +1529,18 @@
 			<height normal="69" grown="82.5" />
 		</collision>
 		<skillList>
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
 			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="14765" level="4" /> <!-- Blood Siphon Resistance -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+			<skill id="15246" level="1" /> <!-- Nurka Blow -->
+			<skill id="15248" level="1" /> <!-- Nurka Howl -->
+			<skill id="15249" level="1" /> <!-- Nurka Fireball -->
+			<skill id="15250" level="1" /> <!-- Nurka's Cold Shoulders -->
+			<skill id="15253" level="1" /> <!-- Earth-rumbling Nurka -->
+			<skill id="15254" level="1" /> <!-- Nurka's Healing -->
+			<skill id="15255" level="1" /> <!-- Defensive Nurka -->
+			<skill id="15256" level="1" /> <!-- Aggressive Nurka -->
 		</skillList>
 	</npc>
 	<npc id="18559" level="80" type="RaidBoss" name="Nurka" title="Bandit Stronghold's Boss">

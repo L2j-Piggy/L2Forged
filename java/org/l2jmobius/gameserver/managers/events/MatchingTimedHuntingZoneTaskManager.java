@@ -131,7 +131,7 @@ public class MatchingTimedHuntingZoneTaskManager
 	 */
 	private void broadcastState(TimedHuntingZoneHolder zone, boolean state)
 	{
-		final ExMatchingInZoneNotifyHudInfo packet = state ? buildHudInfoPacket(zone, state) : new ExMatchingInZoneNotifyHudInfo(zone.getZoneId(), 0, 0, 1);
+		final ExMatchingInZoneNotifyHudInfo packet = state ? buildHudInfoPacket(zone, state) : new ExMatchingInZoneNotifyHudInfo(zone.getZoneId(), 0, 0, 0);
 		
 		// Broadcast globally to all players.
 		World.getPlayers().forEach(p -> p.sendPacket(packet));
@@ -149,7 +149,7 @@ public class MatchingTimedHuntingZoneTaskManager
 	{
 		for (TimedHuntingZoneHolder zone : TimedHuntingZoneData.getInstance().getAllHuntingZones())
 		{
-			if (zone.isMatchingZone() && zone.isMatchingZoneOpen())
+			if (!InstanceSchedulesConfig.isMatchingZoneContinuousOpen(zone.getZoneId()) && zone.isMatchingZone() && zone.isMatchingZoneOpen())
 			{
 				player.sendPacket(buildHudInfoPacket(zone, true));
 			}
@@ -180,10 +180,11 @@ public class MatchingTimedHuntingZoneTaskManager
 			timeLeftMillis = calculateDelay(LocalTime.now(), end);
 		}
 		
-		// If it's closing (state == false), time left is 0.
-		final int timeLeft = state ? (int) (timeLeftMillis / 1000) : 0;
+		// If it's closing (state == false), maintainTime is 0.
+		// NoticeHUD computes: RemainTime = packet.nMaintainTime - GetCurrentRealLocalTimeSec()
+		final int maintainTime = state ? (nowTime + (int) (timeLeftMillis / 1000)) : 0;
 		
-		return new ExMatchingInZoneNotifyHudInfo(zone.getZoneId(), nState, nowTime, timeLeft);
+		return new ExMatchingInZoneNotifyHudInfo(zone.getZoneId(), nState, nowTime, maintainTime);
 	}
 	
 	/**

@@ -243,7 +243,7 @@ public class TimedHunting extends InstanceScript
 				Instance world = null;
 				for (Instance instance : InstanceManager.getInstance().getInstances())
 				{
-					if (instance.getTemplateId() == instanceId)
+					if ((instance.getTemplateId() == instanceId) && ((zoneId != 119) || (!instance.getParameters().getBoolean("MAFIA_FINISHED", false) && (instance.getPlayersCount() < 12))))
 					{
 						world = instance;
 						break;
@@ -255,7 +255,8 @@ public class TimedHunting extends InstanceScript
 					world = InstanceManager.getInstance().createInstance(instanceId, player);
 				}
 				
-				player.teleToLocation(huntingZone.getEnterLocation(), world);
+				final Location enterLoc = ((zoneId == 119) && (world != null) && !world.getEnterLocations().isEmpty()) ? world.getEnterLocation() : huntingZone.getEnterLocation();
+				player.teleToLocation(enterLoc, world);
 			}
 		}
 		else if (event.startsWith("FINISH"))

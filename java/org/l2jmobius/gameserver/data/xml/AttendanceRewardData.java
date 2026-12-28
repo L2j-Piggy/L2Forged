@@ -29,6 +29,7 @@ import org.w3c.dom.Document;
 
 import org.l2jmobius.commons.util.IXmlReader;
 import org.l2jmobius.gameserver.config.AttendanceRewardsConfig;
+import org.l2jmobius.gameserver.config.ServerConfig;
 import org.l2jmobius.gameserver.data.holders.AttendanceItemHolder;
 import org.l2jmobius.gameserver.util.StatSet;
 
@@ -41,7 +42,11 @@ public class AttendanceRewardData implements IXmlReader
 {
 	private static final Logger LOGGER = Logger.getLogger(AttendanceRewardData.class.getName());
 	private final List<AttendanceItemHolder> _rewards = new ArrayList<>();
+	private final List<AttendanceItemHolder> _christmasRewards = new ArrayList<>();
+	private List<AttendanceItemHolder> _targetList = _rewards;
 	private int _rewardsCount = 0;
+	private int _christmasRewardsCount = 0;
+	private volatile boolean _christmasMode = false;
 	
 	/**
 	 * Initializes a new instance of {@code AttendanceRewardData}.<br>
@@ -64,9 +69,21 @@ public class AttendanceRewardData implements IXmlReader
 		if (AttendanceRewardsConfig.ENABLE_ATTENDANCE_REWARDS)
 		{
 			_rewards.clear();
+			_targetList = _rewards;
 			parseDatapackFile("data/AttendanceRewards.xml");
 			_rewardsCount = _rewards.size();
-			LOGGER.info(getClass().getSimpleName() + ": Loaded " + _rewardsCount + " rewards.");
+			
+			_christmasRewards.clear();
+			_targetList = _christmasRewards;
+			final File christmasFile = new File(ServerConfig.DATAPACK_ROOT, "data/AttendanceRewards_Christmas.xml");
+			if (christmasFile.exists())
+			{
+				parseDatapackFile("data/AttendanceRewards_Christmas.xml");
+			}
+			_christmasRewardsCount = _christmasRewards.size();
+			_targetList = _rewards;
+			
+			LOGGER.info(getClass().getSimpleName() + ": Loaded " + _rewardsCount + " rewards" + (_christmasRewardsCount > 0 ? " and " + _christmasRewardsCount + " Christmas event rewards." : "."));
 		}
 		else
 		{
@@ -101,7 +118,7 @@ public class AttendanceRewardData implements IXmlReader
 			}
 			else // Add valid item to rewards.
 			{
-				_rewards.add(new AttendanceItemHolder(itemId, itemCount, highlight));
+				_targetList.add(new AttendanceItemHolder(itemId, itemCount, highlight));
 			}
 		}));
 	}
@@ -113,7 +130,7 @@ public class AttendanceRewardData implements IXmlReader
 	 */
 	public List<AttendanceItemHolder> getRewards()
 	{
-		return _rewards;
+		return isChristmasMode() ? _christmasRewards : _rewards;
 	}
 	
 	/**
@@ -123,7 +140,22 @@ public class AttendanceRewardData implements IXmlReader
 	 */
 	public int getRewardsCount()
 	{
-		return _rewardsCount;
+		return isChristmasMode() ? _christmasRewardsCount : _rewardsCount;
+	}
+	
+	public void setChristmasMode(boolean enabled)
+	{
+		_christmasMode = enabled;
+	}
+	
+	public boolean isChristmasMode()
+	{
+		return _christmasMode && (_christmasRewardsCount > 0);
+	}
+	
+	public String getCalendarModeName()
+	{
+		return isChristmasMode() ? "CHRISTMAS" : "NORMAL";
 	}
 	
 	/**

@@ -3039,7 +3039,7 @@
 		<equipment rhand="242" /> <!-- Soulfire Dirk -->
 		<acquire exp="3" sp="3" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
-			<vitals hp="60.7054178782378" hpRegen="7.5" mp="54.64" mpRegen="2.7" />
+			<vitals hp="60.7054178782378" hpRegen="7.5" mp="250" mpRegen="2.7" />
 			<attack physical="10.24492" magical="6.99595" random="5" critical="8" accuracy="0" attackSpeed="253" type="DAGGER" range="40" distance="80" width="120" />
 			<defence physical="47.91652" magical="35.06323" evasion="14" />
 			<speed>
@@ -3107,7 +3107,7 @@
 		<equipment rhand="148" /> <!-- Sword of Valhalla -->
 		<acquire exp="3" sp="3" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
-			<vitals hp="84.5708723990791" hpRegen="7.5" mp="69.6" mpRegen="2.7" />
+			<vitals hp="84.5708723990791" hpRegen="7.5" mp="300" mpRegen="2.7" />
 			<attack physical="12.34006" magical="8.42666" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
 			<defence physical="51.60553" magical="37.76269" evasion="14" />
 			<speed>

@@ -90,6 +90,7 @@ import org.l2jmobius.gameserver.managers.PunishmentManager;
 import org.l2jmobius.gameserver.managers.ServerRestartManager;
 import org.l2jmobius.gameserver.managers.SiegeManager;
 import org.l2jmobius.gameserver.managers.WorldExchangeManager;
+import org.l2jmobius.gameserver.managers.events.MatchingTimedHuntingZoneTaskManager;
 import org.l2jmobius.gameserver.mechanics.olympiad.Olympiad;
 import org.l2jmobius.gameserver.mechanics.punishment.PunishmentAffect;
 import org.l2jmobius.gameserver.mechanics.punishment.PunishmentType;
@@ -875,6 +876,7 @@ public class EnterWorld extends ClientPacket
 		}
 		
 		player.sendPacket(new ItemDeletionInfo());
+		MatchingTimedHuntingZoneTaskManager.getInstance().sendHudInfo(player);
 		
 		player.applyKarmaPenalty();
 		
@@ -901,7 +903,7 @@ public class EnterWorld extends ClientPacket
 		// Dual inventory.
 		player.restoreDualInventory();
 		
-		if (AttendanceRewardsConfig.ENABLE_ATTENDANCE_REWARDS)
+		if (AttendanceRewardsConfig.ENABLE_ATTENDANCE_REWARDS && (player.getLevel() >= 76))
 		{
 			final Attendance attendance = player.getAttendance();
 			final AttendanceProgress attendanceInfo = attendance.getProgress();

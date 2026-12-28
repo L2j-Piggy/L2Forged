@@ -72,6 +72,8 @@
 			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="5" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4073" level="11" /> <!-- Stun -->
 		</skillList>
 		<ai aggroRange="450" clanHelpRange="300" isAggressive="false">
 			<clanList>
@@ -304,6 +306,9 @@
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="1" /> <!-- AoE Attack Resistance -->
+			<skill id="4034" level="10" /> <!-- Ice Bolt -->
+			<skill id="4137" level="10" /> <!-- Water Pit -->
+			<skill id="4046" level="10" /> <!-- Sleep -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -376,6 +381,9 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="2" /> <!-- AoE Attack Resistance -->
+			<skill id="4067" level="11" /> <!-- Blow -->
+			<skill id="4088" level="11" /> <!-- Bleed -->
+			<skill id="4035" level="11" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -466,6 +474,8 @@
 			<skill id="4416" level="3" /> <!-- Beasts -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="48589" level="2" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="11" /> <!-- Power Strike -->
+			<skill id="4078" level="11" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1212,6 +1222,8 @@
 			<skill id="4416" level="7" /> <!-- Spirits -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4078" level="12" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1252,6 +1264,8 @@
 			<skill id="4416" level="2" /> <!-- Magical Creatures -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4078" level="12" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1292,6 +1306,9 @@
 			<skill id="4416" level="12" /> <!-- Insects -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4078" level="12" /> <!-- Flame Strike -->
+			<skill id="4035" level="12" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1333,6 +1350,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4078" level="12" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1386,6 +1405,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4078" level="12" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1427,6 +1448,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4078" level="12" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1468,6 +1491,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4078" level="12" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -1509,6 +1534,9 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="15" /> <!-- HP Increase (7x) -->
 			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+			<skill id="4067" level="12" /> <!-- Blow -->
+			<skill id="4088" level="12" /> <!-- Bleed -->
+			<skill id="4035" level="12" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2538,6 +2566,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4032" level="12" /> <!-- Power Strike -->
+			<skill id="4078" level="12" /> <!-- Flame Strike -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2580,6 +2610,8 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4040" level="12" /> <!-- Power Shot -->
+			<skill id="4035" level="12" /> <!-- Poison -->
 		</skillList>
 		<dropLists>
 			<drop>
@@ -2626,6 +2658,9 @@
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
 			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4087" level="12" /> <!-- Blaze -->
+			<skill id="4047" level="12" /> <!-- Hold -->
+			<skill id="4065" level="12" /> <!-- Heal -->
 		</skillList>
 		<dropLists>
 			<drop>
