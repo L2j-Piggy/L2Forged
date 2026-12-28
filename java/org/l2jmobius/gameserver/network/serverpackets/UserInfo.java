@@ -35,6 +35,8 @@ import org.l2jmobius.gameserver.entity.zone.ZoneId;
 import org.l2jmobius.gameserver.managers.CastleManager;
 import org.l2jmobius.gameserver.managers.CursedWeaponsManager;
 import org.l2jmobius.gameserver.managers.RankManager;
+import org.l2jmobius.gameserver.mechanics.stats.finalizers.MAttackSpeedFinalizer;
+import org.l2jmobius.gameserver.mechanics.stats.finalizers.PAttackSpeedFinalizer;
 import org.l2jmobius.gameserver.mechanics.variables.PlayerVariables;
 import org.l2jmobius.gameserver.network.GameClient;
 import org.l2jmobius.gameserver.network.ServerPackets;
@@ -348,8 +350,8 @@ public class UserInfo extends AbstractComponentPacket<UserInfoType>
 			buffer.writeInt(_player.getWeaponBonusPAtk() - _player.getStat().getWeaponPAtkLevelBonus()); // 270
 			buffer.writeInt(_player.getWeaponBonusMAtk() - _player.getStat().getWeaponMAtkLevelBonus()); // 270
 			buffer.writeInt(_player.getPSkillCriticalRate()); // 464
-			buffer.writeInt(0); // 563
-			buffer.writeInt(0); // 563
+			buffer.writeInt((int) PAttackSpeedFinalizer.calcBreakthrough(_player)); // 563 - nTransferredPAttack
+			buffer.writeInt((int) MAttackSpeedFinalizer.calcBreakthrough(_player)); // 563 - nTransferredMAttack
 		}
 		
 		if (containsMask(UserInfoType.ELEMENTALS))

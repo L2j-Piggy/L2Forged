@@ -849,8 +849,8 @@ public class ExUserViewInfoParameter extends ServerPacket
 		// Breakthrough P. Atk. / M. Atk. & Breakthrough Power (%) (ClassicAden ability IDs 242-245)
 		final double exceedingPAtkSpdPercent = stat.getAdd(Stat.EXCEEDING_PHYSICAL_ATTACK_SPEED);
 		final double exceedingMAtkSpdPercent = stat.getAdd(Stat.EXCEEDING_MAGICAL_ATTACK_SPEED);
-		final double breakthroughPAtk = exceedingPAtkSpdPercent > 0 ? (PAttackSpeedFinalizer.calcExcess(_player) * exceedingPAtkSpdPercent) / 100.0 : 0;
-		final double breakthroughMAtk = exceedingMAtkSpdPercent > 0 ? (MAttackSpeedFinalizer.calcExcess(_player) * exceedingMAtkSpdPercent) / 100.0 : 0;
+		final double breakthroughPAtk = PAttackSpeedFinalizer.calcBreakthrough(_player);
+		final double breakthroughMAtk = MAttackSpeedFinalizer.calcBreakthrough(_player);
 		
 		// Breakthrough P. Atk. (242)
 		buffer.writeShort(242);

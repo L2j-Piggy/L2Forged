@@ -88,9 +88,7 @@ public class PAttackFinalizer implements IStatFunction
 		}
 		
 		baseValue *= BaseStat.STR.calcBonus(creature) * creature.getLevelMod();
-		final double exceedingPercent = creature.getStat().getAdd(Stat.EXCEEDING_PHYSICAL_ATTACK_SPEED);
-		final double breakthroughPAtk = exceedingPercent > 0 ? (PAttackSpeedFinalizer.calcExcess(creature) * exceedingPercent) / 100.0 : 0;
-		return validateValue(creature, Stat.defaultValue(creature, stat, baseValue) + breakthroughPAtk, 0, creature.isPlayable() ? PlayerConfig.MAX_PATK : Double.MAX_VALUE);
+		return validateValue(creature, Stat.defaultValue(creature, stat, baseValue) + PAttackSpeedFinalizer.calcBreakthrough(creature), 0, creature.isPlayable() ? PlayerConfig.MAX_PATK : Double.MAX_VALUE);
 	}
 	
 	/**

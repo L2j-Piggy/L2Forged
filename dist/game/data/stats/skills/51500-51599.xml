@@ -254,6 +254,26 @@
 					<value level="9">18</value>
 				</KNOCKDOWN>
 			</effect>
+			<effect name="ExceedingPhysicalAttackSpeed" fromLevel="4" toLevel="9">
+				<percentage>
+					<value level="4">10</value>
+					<value level="5">20</value>
+					<value level="6">30</value>
+					<value level="7">35</value>
+					<value level="8">40</value>
+					<value level="9">50</value>
+				</percentage>
+			</effect>
+			<effect name="ExceedingMagicalAttackSpeed" fromLevel="4" toLevel="9">
+				<percentage>
+					<value level="4">10</value>
+					<value level="5">20</value>
+					<value level="6">30</value>
+					<value level="7">35</value>
+					<value level="8">40</value>
+					<value level="9">50</value>
+				</percentage>
+			</effect>
 		</effects>
 	</skill>
 	<skill id="51508" toLevel="1" name="Tempest Doll Presentation">

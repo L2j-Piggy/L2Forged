@@ -117,6 +117,17 @@ public class PAttackSpeedFinalizer implements IStatFunction
 	}
 	
 	/**
+	 * Calculates the bonus P. Atk. converted from attack speed exceeding {@code PlayerConfig.MAX_PATK_SPEED}.
+	 * @param creature The {@code Creature} to calculate breakthrough P. Atk. for.
+	 * @return The breakthrough P. Atk. bonus, or {@code 0} if inactive or not exceeding the cap.
+	 */
+	public static double calcBreakthrough(Creature creature)
+	{
+		final double exceedingPercent = creature.getStat().getAdd(Stat.EXCEEDING_PHYSICAL_ATTACK_SPEED);
+		return exceedingPercent > 0 ? (calcExcess(creature) * exceedingPercent) / 100.0 : 0;
+	}
+	
+	/**
 	 * Calculates the default value for a specific stat.<br>
 	 * This method applies multipliers and additions from the {@code Creature}.<br>
 	 * It also includes the move type value for the given {@code Stat}.

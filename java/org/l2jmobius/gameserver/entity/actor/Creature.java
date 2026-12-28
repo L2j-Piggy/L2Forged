@@ -3634,6 +3634,7 @@ public abstract class Creature extends WorldObject
 					case PHYSICAL_ATTACK_SPEED:
 					{
 						info.addComponentType(UserInfoType.MULTIPLIER, UserInfoType.STATS);
+						updateExUserView = true;
 						break;
 					}
 					case PHYSICAL_ATTACK:
@@ -3647,6 +3648,8 @@ public abstract class Creature extends WorldObject
 					case ACCURACY_MAGIC:
 					case MAGIC_ATTACK:
 					case MAGIC_ATTACK_SPEED:
+					case EXCEEDING_PHYSICAL_ATTACK_SPEED:
+					case EXCEEDING_MAGICAL_ATTACK_SPEED:
 					case MAGICAL_DEFENCE:
 					{
 						info.addComponentType(UserInfoType.STATS);

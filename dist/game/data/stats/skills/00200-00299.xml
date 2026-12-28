@@ -9978,7 +9978,7 @@
 			<effect name="AttackTrait" fromLevel="2" toLevel="2">
 				<PULL>20</PULL>
 			</effect>
-			<effect name="TriggerSkillByDamageDealt">
+			<effect name="TriggerSkillByDamageDealt" fromLevel="2" toLevel="2">
 				<attackerType>Creature</attackerType>
 				<skillId>88637</skillId> <!-- Rabbit Nature -->
 				<skillLevel>1</skillLevel>
@@ -9988,7 +9988,7 @@
 				<allowWeapons>DUALFIST</allowWeapons>
 				<allowSkillAttack>true</allowSkillAttack>
 			</effect>
-			<effect name="TriggerSkillByDamageDealt">
+			<effect name="TriggerSkillByDamageDealt" fromLevel="2" toLevel="2">
 				<attackerType>Creature</attackerType>
 				<skillId>88637</skillId> <!-- Rabbit Nature -->
 				<skillLevel>1</skillLevel>

@@ -92,9 +92,7 @@ public class MAttackFinalizer implements IStatFunction
 		// Calculate modifiers Magic Attack.
 		final double physicalBonus = (creature.getStat().getMul(Stat.MAGIC_ATTACK_BY_PHYSICAL_ATTACK, 1) - 1) * creature.getPAtk();
 		baseValue *= Math.pow(BaseStat.INT.calcBonus(creature) * creature.getLevelMod(), 2.2072);
-		final double exceedingPercent = creature.getStat().getAdd(Stat.EXCEEDING_MAGICAL_ATTACK_SPEED);
-		final double breakthroughMAtk = exceedingPercent > 0 ? (MAttackSpeedFinalizer.calcExcess(creature) * exceedingPercent) / 100.0 : 0;
-		return validateValue(creature, Stat.defaultValue(creature, stat, baseValue + physicalBonus) + breakthroughMAtk, 0, creature.isPlayable() ? PlayerConfig.MAX_MATK : Double.MAX_VALUE);
+		return validateValue(creature, Stat.defaultValue(creature, stat, baseValue + physicalBonus) + MAttackSpeedFinalizer.calcBreakthrough(creature), 0, creature.isPlayable() ? PlayerConfig.MAX_MATK : Double.MAX_VALUE);
 	}
 	
 	/**

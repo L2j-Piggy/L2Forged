@@ -104,6 +104,17 @@ public class MAttackSpeedFinalizer implements IStatFunction
 	}
 	
 	/**
+	 * Calculates the bonus M. Atk. converted from casting speed exceeding {@code PlayerConfig.MAX_MATK_SPEED}.
+	 * @param creature The {@code Creature} to calculate breakthrough M. Atk. for.
+	 * @return The breakthrough M. Atk. bonus, or {@code 0} if inactive or not exceeding the cap.
+	 */
+	public static double calcBreakthrough(Creature creature)
+	{
+		final double exceedingPercent = creature.getStat().getAdd(Stat.EXCEEDING_MAGICAL_ATTACK_SPEED);
+		return exceedingPercent > 0 ? (calcExcess(creature) * exceedingPercent) / 100.0 : 0;
+	}
+	
+	/**
 	 * Calculates the final value for a specific stat.<br>
 	 * This method applies multipliers and additions to a base value.<br>
 	 * It also includes move type bonuses for the {@code Creature}.

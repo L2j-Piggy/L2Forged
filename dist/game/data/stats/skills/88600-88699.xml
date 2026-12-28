@@ -1564,6 +1564,11 @@
 		<affectScope>SINGLE</affectScope>
 		<reuseDelay>20000</reuseDelay>
 		<staticReuse>true</staticReuse>
+		<effects>
+			<effect name="ExceedingPhysicalAttackSpeed">
+				<percentage>20</percentage>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88638" toLevel="1" name="Master of Combat: Orc">
 		<!-- Max HP +3000. Max CP +3000. P. Atk. +15%. P. Skill Critical Damage +10%. All received Critical Damage -10% -->
