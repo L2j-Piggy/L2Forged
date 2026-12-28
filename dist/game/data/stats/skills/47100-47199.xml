@@ -12,42 +12,7 @@
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value level="3">3</value>
-					<value level="4">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value level="3">3</value>
-					<value level="4">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>
-					<value level="3">3</value>
-					<value level="4">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>
-					<value level="3">3</value>
-					<value level="4">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>
-					<value level="3">3</value>
-					<value level="4">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>
 					<value level="3">3</value>
 					<value level="4">5</value>
@@ -106,7 +71,7 @@
 		<icon>icon.skill30400</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>
 					<value level="1">1</value>
 					<value level="2">2</value>

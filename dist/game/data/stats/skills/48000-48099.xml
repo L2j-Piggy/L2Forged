@@ -163,15 +163,7 @@
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
@@ -243,15 +235,7 @@
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>

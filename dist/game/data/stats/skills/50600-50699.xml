@@ -2433,7 +2433,11 @@
 				</amount>
 				<stat>CON</stat>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -2567,7 +2571,11 @@
 				</amount>
 				<stat>CON</stat>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -2701,7 +2709,11 @@
 				</amount>
 				<stat>DEX</stat>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -2940,15 +2952,7 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="PvpPhysicalAttackDamageBonus" fromLevel="6" toLevel="9">
-				<amount>2</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalSkillDamageBonus" fromLevel="6" toLevel="9">
-				<amount>2</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpMagicalSkillDamageBonus" fromLevel="6" toLevel="9">
+			<effect name="PvpDamageBonus" fromLevel="6" toLevel="9">
 				<amount>2</amount>
 				<mode>PER</mode>
 			</effect>
@@ -2992,7 +2996,11 @@
 				</amount>
 				<stat>DEX</stat>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3126,7 +3134,11 @@
 				</amount>
 				<stat>DEX</stat>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3260,7 +3272,11 @@
 				</amount>
 				<stat>DEX</stat>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3394,7 +3410,11 @@
 				</amount>
 				<stat>CON</stat>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3528,7 +3548,11 @@
 				</amount>
 				<stat>DEX</stat>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3662,7 +3686,11 @@
 				</amount>
 				<stat>MEN</stat>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3796,7 +3824,11 @@
 				</amount>
 				<stat>WIT</stat>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3930,7 +3962,11 @@
 				</amount>
 				<stat>MEN</stat>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -4064,7 +4100,11 @@
 				</amount>
 				<stat>DEX</stat>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -4198,7 +4238,11 @@
 				</amount>
 				<stat>DEX</stat>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -4332,7 +4376,11 @@
 				</amount>
 				<stat>CON</stat>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -5380,7 +5428,11 @@
 				<amount>1</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>3</amount>
 				<mode>PER</mode>
 			</effect>
@@ -6990,142 +7042,7 @@
 					<value level="22">30</value>
 				</amount>
 			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">0.3</value>
-					<value level="2">0.3</value>
-					<value level="3">0.6</value>
-					<value level="4">0.6</value>
-					<value level="5">0.9</value>
-					<value level="6">0.9</value>
-					<value level="7">1.2</value>
-					<value level="8">1.2</value>
-					<value level="9">1.5</value>
-					<value level="10">1.6</value>
-					<value level="11">1.8</value>
-					<value level="12">1.9</value>
-					<value level="13">2.1</value>
-					<value level="14">2.2</value>
-					<value level="15">2.4</value>
-					<value level="16">2.6</value>
-					<value level="17">3</value>
-					<value level="18">3.5</value>
-					<value level="19">4</value>
-					<value level="20">4.5</value>
-					<value level="21">5</value>
-					<value level="22">6</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">0.3</value>
-					<value level="2">0.3</value>
-					<value level="3">0.6</value>
-					<value level="4">0.6</value>
-					<value level="5">0.9</value>
-					<value level="6">0.9</value>
-					<value level="7">1.2</value>
-					<value level="8">1.2</value>
-					<value level="9">1.5</value>
-					<value level="10">1.6</value>
-					<value level="11">1.8</value>
-					<value level="12">1.9</value>
-					<value level="13">2.1</value>
-					<value level="14">2.2</value>
-					<value level="15">2.4</value>
-					<value level="16">2.6</value>
-					<value level="17">3</value>
-					<value level="18">3.5</value>
-					<value level="19">4</value>
-					<value level="20">4.5</value>
-					<value level="21">5</value>
-					<value level="22">6</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">0.3</value>
-					<value level="2">0.3</value>
-					<value level="3">0.6</value>
-					<value level="4">0.6</value>
-					<value level="5">0.9</value>
-					<value level="6">0.9</value>
-					<value level="7">1.2</value>
-					<value level="8">1.2</value>
-					<value level="9">1.5</value>
-					<value level="10">1.6</value>
-					<value level="11">1.8</value>
-					<value level="12">1.9</value>
-					<value level="13">2.1</value>
-					<value level="14">2.2</value>
-					<value level="15">2.4</value>
-					<value level="16">2.6</value>
-					<value level="17">3</value>
-					<value level="18">3.5</value>
-					<value level="19">4</value>
-					<value level="20">4.5</value>
-					<value level="21">5</value>
-					<value level="22">6</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">0.3</value>
-					<value level="2">0.3</value>
-					<value level="3">0.6</value>
-					<value level="4">0.6</value>
-					<value level="5">0.9</value>
-					<value level="6">0.9</value>
-					<value level="7">1.2</value>
-					<value level="8">1.2</value>
-					<value level="9">1.5</value>
-					<value level="10">1.6</value>
-					<value level="11">1.8</value>
-					<value level="12">1.9</value>
-					<value level="13">2.1</value>
-					<value level="14">2.2</value>
-					<value level="15">2.4</value>
-					<value level="16">2.6</value>
-					<value level="17">3</value>
-					<value level="18">3.5</value>
-					<value level="19">4</value>
-					<value level="20">4.5</value>
-					<value level="21">5</value>
-					<value level="22">6</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">0.3</value>
-					<value level="2">0.3</value>
-					<value level="3">0.6</value>
-					<value level="4">0.6</value>
-					<value level="5">0.9</value>
-					<value level="6">0.9</value>
-					<value level="7">1.2</value>
-					<value level="8">1.2</value>
-					<value level="9">1.5</value>
-					<value level="10">1.6</value>
-					<value level="11">1.8</value>
-					<value level="12">1.9</value>
-					<value level="13">2.1</value>
-					<value level="14">2.2</value>
-					<value level="15">2.4</value>
-					<value level="16">2.6</value>
-					<value level="17">3</value>
-					<value level="18">3.5</value>
-					<value level="19">4</value>
-					<value level="20">4.5</value>
-					<value level="21">5</value>
-					<value level="22">6</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>
 					<value level="1">0.3</value>
 					<value level="2">0.3</value>

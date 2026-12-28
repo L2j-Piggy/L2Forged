@@ -138,7 +138,7 @@ public class Formulas
 		final double pvpPveMod = calculatePvpPveBonus(attacker, target, skill, true);
 		
 		// Initial damage
-		final double ssmod = ss ? (2 * attackerStat.getValue(Stat.SHOTS_BONUS)) - (targetStat.getValue(Stat.SOULSHOT_RESISTANCE, 0) / 100) : 1; // 2.04 for dual weapon?
+		final double ssmod = ss ? (2 * attackerStat.getValue(Stat.SOULSHOT_DAMAGE_BONUS)) - (targetStat.getValue(Stat.SOULSHOT_RESISTANCE, 0) / 100) : 1; // 2.04 for dual weapon?
 		final double cdMult = criticalMod * (((criticalPositionMod - 1) / 2) + 1) * (((criticalVulnMod - 1) / 2) + 1);
 		final double cdPatk = (criticalAddMod + criticalAddVuln) * criticalSkillMod;
 		final Position position = Position.getPosition(attacker, target);
@@ -197,11 +197,11 @@ public class Formulas
 		final double shotsBonus;
 		if (bss)
 		{
-			shotsBonus = (4 * attackerStat.getValue(Stat.SHOTS_BONUS)) - (target.getStat().getValue(Stat.SPIRITSHOT_RESISTANCE, 1) / 100);
+			shotsBonus = (4 * attackerStat.getValue(Stat.SPIRITSHOT_DAMAGE_BONUS)) - (target.getStat().getValue(Stat.SPIRITSHOT_RESISTANCE, 1) / 100);
 		}
 		else if (sps)
 		{
-			shotsBonus = (2 * attackerStat.getValue(Stat.SHOTS_BONUS)) - (target.getStat().getValue(Stat.SPIRITSHOT_RESISTANCE, 1) / 100);
+			shotsBonus = (2 * attackerStat.getValue(Stat.SPIRITSHOT_DAMAGE_BONUS)) - (target.getStat().getValue(Stat.SPIRITSHOT_RESISTANCE, 1) / 100);
 		}
 		else
 		{
@@ -1047,7 +1047,7 @@ public class Formulas
 		}
 		
 		// Bonus Spiritshot
-		final double shotsBonus = attacker.getStat().getValue(Stat.SHOTS_BONUS);
+		final double shotsBonus = attacker.getStat().getValue(Stat.SPIRITSHOT_DAMAGE_BONUS);
 		final double shotsResist = target.getStat().getValue(Stat.SPIRITSHOT_RESISTANCE, 0) / 100;
 		mAtk *= bss ? (4 * shotsBonus) - shotsResist : sps ? (2 * shotsBonus) - shotsResist : 1;
 		
@@ -1747,7 +1747,7 @@ final List<BuffInfo> canceled = new ArrayList<>(max);
 		final Weapon weapon = attacker.getActiveWeaponItem();
 		final boolean isRanged = (weapon != null) && weapon.getItemType().isRanged();
 		final CreatureStat attackerStat = attacker.getStat();
-		final double shotsBonus = attackerStat.getValue(Stat.SHOTS_BONUS);
+		final double shotsBonus = attackerStat.getValue(Stat.SOULSHOT_DAMAGE_BONUS);
 		final double shotsResist = target.getStat().getValue(Stat.SOULSHOT_RESISTANCE, 0) / 100;
 		
 		final double cAtk = crit ? calcCritDamage(attacker, target, null) : 1;

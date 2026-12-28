@@ -518,7 +518,11 @@
 		<icon>icon.skill0000</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>1</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>1</amount>
 				<mode>PER</mode>
 			</effect>
@@ -528,7 +532,11 @@
 		<icon>icon.skill0000</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>2</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>2</amount>
 				<mode>PER</mode>
 			</effect>
@@ -538,7 +546,11 @@
 		<icon>icon.skill0000</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>3</amount>
 				<mode>PER</mode>
 			</effect>

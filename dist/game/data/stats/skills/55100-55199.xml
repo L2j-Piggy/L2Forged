@@ -2272,15 +2272,7 @@
 				<amount>8</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>7</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>7</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>7</amount>
 				<mode>PER</mode>
 			</effect>

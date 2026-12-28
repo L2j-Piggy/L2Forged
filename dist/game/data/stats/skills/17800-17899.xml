@@ -8,7 +8,7 @@
 		<icon>icon.etc_bm_jewel_ruby_i00</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>
 					<value level="1">2</value>
 					<value level="2">3</value>
@@ -25,7 +25,7 @@
 		<icon>icon.etc_bm_jewel_ruby_i00</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>
 					<value level="1">5</value>
 					<value level="2">5</value>
@@ -40,7 +40,7 @@
 		<icon>icon.etc_bm_jewel_ruby_i00</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>
 					<value level="1">8</value>
 					<value level="2">8</value>
@@ -75,7 +75,7 @@
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>
 					<value level="1">16</value>
 					<value level="2">16</value>
@@ -100,7 +100,7 @@
 		<icon>icon.etc_bm_jewel_sapphire_i00</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SpiritshotDamageBonus">
 				<amount>
 					<value level="1">2</value>
 					<value level="2">3</value>
@@ -117,7 +117,7 @@
 		<icon>icon.etc_bm_jewel_sapphire_i00</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SpiritshotDamageBonus">
 				<amount>
 					<value level="1">5</value>
 					<value level="2">5</value>
@@ -132,7 +132,7 @@
 		<icon>icon.etc_bm_jewel_sapphire_i00</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SpiritshotDamageBonus">
 				<amount>
 					<value level="1">8</value>
 					<value level="2">8</value>
@@ -167,7 +167,7 @@
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SpiritshotDamageBonus">
 				<amount>
 					<value level="1">16</value>
 					<value level="2">16</value>
@@ -237,7 +237,7 @@
 		<icon>icon.etc_bm_jewel_ruby_i00</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>
 					<value level="1">2</value>
 					<value level="2">3</value>
@@ -251,7 +251,7 @@
 		<icon>icon.etc_bm_jewel_ruby_i00</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
@@ -262,7 +262,7 @@
 		<icon>icon.etc_bm_jewel_ruby_i00</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>8</amount>
 				<mode>PER</mode>
 			</effect>
@@ -283,7 +283,7 @@
 		</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>
 					<value level="1">16</value>
 					<value level="2">17</value>

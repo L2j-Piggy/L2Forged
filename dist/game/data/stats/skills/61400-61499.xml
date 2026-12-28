@@ -499,7 +499,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>10</amount>
 				<mode>PER</mode>
 			</effect>
@@ -509,7 +509,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -519,7 +519,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>30</amount>
 				<mode>PER</mode>
 			</effect>
@@ -529,7 +529,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>40</amount>
 				<mode>PER</mode>
 			</effect>
@@ -539,7 +539,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>50</amount>
 				<mode>PER</mode>
 			</effect>
@@ -549,7 +549,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>60</amount>
 				<mode>PER</mode>
 			</effect>
@@ -559,7 +559,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>70</amount>
 				<mode>PER</mode>
 			</effect>
@@ -569,7 +569,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>80</amount>
 				<mode>PER</mode>
 			</effect>
@@ -579,7 +579,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>90</amount>
 				<mode>PER</mode>
 			</effect>
@@ -589,7 +589,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>100</amount>
 				<mode>PER</mode>
 			</effect>
@@ -600,7 +600,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SpiritshotDamageBonus">
 				<amount>10</amount>
 				<mode>PER</mode>
 			</effect>
@@ -610,7 +610,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -620,7 +620,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SpiritshotDamageBonus">
 				<amount>30</amount>
 				<mode>PER</mode>
 			</effect>
@@ -630,7 +630,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SpiritshotDamageBonus">
 				<amount>40</amount>
 				<mode>PER</mode>
 			</effect>
@@ -640,7 +640,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SpiritshotDamageBonus">
 				<amount>50</amount>
 				<mode>PER</mode>
 			</effect>
@@ -650,7 +650,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SpiritshotDamageBonus">
 				<amount>60</amount>
 				<mode>PER</mode>
 			</effect>
@@ -660,7 +660,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SpiritshotDamageBonus">
 				<amount>70</amount>
 				<mode>PER</mode>
 			</effect>
@@ -670,7 +670,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SpiritshotDamageBonus">
 				<amount>80</amount>
 				<mode>PER</mode>
 			</effect>
@@ -680,7 +680,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SpiritshotDamageBonus">
 				<amount>90</amount>
 				<mode>PER</mode>
 			</effect>
@@ -690,7 +690,7 @@
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SpiritshotDamageBonus">
 				<amount>100</amount>
 				<mode>PER</mode>
 			</effect>

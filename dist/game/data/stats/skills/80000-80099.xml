@@ -363,15 +363,7 @@
 		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>2</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>2</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>2</amount>
 				<mode>PER</mode>
 			</effect>

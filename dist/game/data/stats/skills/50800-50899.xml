@@ -369,7 +369,22 @@
 		<icon>icon.etc_bm_jewel_emerald_i00</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">3</value>
+					<value level="3">5</value>
+					<value level="4">8</value>
+					<value level="5">12</value>
+					<value level="6">16</value>
+					<value level="7">20</value>
+					<value level="8">25</value>
+					<value level="9">27</value>
+					<value level="10">30</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>
 					<value level="1">2</value>
 					<value level="2">3</value>
@@ -1083,62 +1098,7 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value level="5">1</value>
-					<value level="6">3</value>
-					<value level="7">5</value>
-					<value level="8">8</value>
-					<value level="9">8.5</value>
-					<value level="10">9</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value level="5">1</value>
-					<value level="6">3</value>
-					<value level="7">5</value>
-					<value level="8">8</value>
-					<value level="9">8.5</value>
-					<value level="10">9</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>
-					<value level="5">1</value>
-					<value level="6">3</value>
-					<value level="7">5</value>
-					<value level="8">8</value>
-					<value level="9">8.5</value>
-					<value level="10">9</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>
-					<value level="5">1</value>
-					<value level="6">3</value>
-					<value level="7">5</value>
-					<value level="8">8</value>
-					<value level="9">8.5</value>
-					<value level="10">9</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>
-					<value level="5">1</value>
-					<value level="6">3</value>
-					<value level="7">5</value>
-					<value level="8">8</value>
-					<value level="9">8.5</value>
-					<value level="10">9</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>
 					<value level="5">1</value>
 					<value level="6">3</value>
@@ -2368,107 +2328,7 @@
 					<value level="14">25</value>
 					<value level="15">30</value>
 				</amount></effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">0</value>
-					<value level="2">0</value>
-					<value level="3">0</value>
-					<value level="4">0</value>
-					<value level="5">0</value>
-					<value level="6">0</value>
-					<value level="7">0</value>
-					<value level="8">0</value>
-					<value level="9">0</value>
-					<value level="10">0</value>
-					<value level="11">1</value>
-					<value level="12">1.5</value>
-					<value level="13">2</value>
-					<value level="14">2.5</value>
-					<value level="15">3</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">0</value>
-					<value level="2">0</value>
-					<value level="3">0</value>
-					<value level="4">0</value>
-					<value level="5">0</value>
-					<value level="6">0</value>
-					<value level="7">0</value>
-					<value level="8">0</value>
-					<value level="9">0</value>
-					<value level="10">0</value>
-					<value level="11">1</value>
-					<value level="12">1.5</value>
-					<value level="13">2</value>
-					<value level="14">2.5</value>
-					<value level="15">3</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">0</value>
-					<value level="2">0</value>
-					<value level="3">0</value>
-					<value level="4">0</value>
-					<value level="5">0</value>
-					<value level="6">0</value>
-					<value level="7">0</value>
-					<value level="8">0</value>
-					<value level="9">0</value>
-					<value level="10">0</value>
-					<value level="11">1</value>
-					<value level="12">1.5</value>
-					<value level="13">2</value>
-					<value level="14">2.5</value>
-					<value level="15">3</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">0</value>
-					<value level="2">0</value>
-					<value level="3">0</value>
-					<value level="4">0</value>
-					<value level="5">0</value>
-					<value level="6">0</value>
-					<value level="7">0</value>
-					<value level="8">0</value>
-					<value level="9">0</value>
-					<value level="10">0</value>
-					<value level="11">1</value>
-					<value level="12">1.5</value>
-					<value level="13">2</value>
-					<value level="14">2.5</value>
-					<value level="15">3</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">0</value>
-					<value level="2">0</value>
-					<value level="3">0</value>
-					<value level="4">0</value>
-					<value level="5">0</value>
-					<value level="6">0</value>
-					<value level="7">0</value>
-					<value level="8">0</value>
-					<value level="9">0</value>
-					<value level="10">0</value>
-					<value level="11">1</value>
-					<value level="12">1.5</value>
-					<value level="13">2</value>
-					<value level="14">2.5</value>
-					<value level="15">3</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>
 					<value level="1">0</value>
 					<value level="2">0</value>
@@ -2647,7 +2507,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3011,7 +2875,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3375,7 +3243,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3739,7 +3611,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -4103,7 +3979,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -4467,7 +4347,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -4831,7 +4715,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -5195,7 +5083,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -5559,7 +5451,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -5923,7 +5819,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -6287,7 +6187,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -6651,7 +6555,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -7015,7 +6923,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -7379,7 +7291,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -7743,7 +7659,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -8107,7 +8027,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -8471,7 +8395,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -8835,7 +8763,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -9199,7 +9131,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -9563,7 +9499,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -9927,7 +9867,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -10291,7 +10235,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -10655,7 +10603,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -11019,7 +10971,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -11383,7 +11339,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -11747,7 +11707,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -12111,7 +12075,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -12475,7 +12443,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -12839,7 +12811,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -13203,7 +13179,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -13567,7 +13547,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -13931,7 +13915,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -14295,7 +14283,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -14659,7 +14651,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -15023,7 +15019,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -15387,7 +15387,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -15751,7 +15755,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -16115,7 +16123,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -16479,7 +16491,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -16843,7 +16859,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -17207,7 +17227,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -17571,7 +17595,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -17935,7 +17963,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
@@ -18299,7 +18331,11 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>

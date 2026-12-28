@@ -3920,47 +3920,7 @@
 		<mpConsume>100</mpConsume>
 		<reuseDelay>300000</reuseDelay>
 		<effects>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">0.5</value>
-					<value level="2">1</value>
-					<value level="3">1.5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">0.5</value>
-					<value level="2">1</value>
-					<value level="3">1.5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">0.5</value>
-					<value level="2">1</value>
-					<value level="3">1.5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">0.5</value>
-					<value level="2">1</value>
-					<value level="3">1.5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">0.5</value>
-					<value level="2">1</value>
-					<value level="3">1.5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalSkillDamageBonus">
+			<effect name="DamageBonus">
 				<amount>
 					<value level="1">0.5</value>
 					<value level="2">1</value>

@@ -80,27 +80,27 @@ public class ExUserViewInfoParameter extends ServerPacket
 		
 		// Soulshot Damage - Activation
 		buffer.writeShort(index++);
-		buffer.writeInt((_player.isChargedShot(ShotType.BLESSED_SOULSHOTS) || _player.isChargedShot(ShotType.SOULSHOTS)) ? (10000 + (_player.getActiveRubyJewel() != null ? (int) _player.getActiveRubyJewel().getBonus() * 1000 : 0)) : 0);
+		buffer.writeInt((_player.isChargedShot(ShotType.BLESSED_SOULSHOTS) || _player.isChargedShot(ShotType.SOULSHOTS)) ? (10000 + (_player.getActiveRubyJewel() != null ? (int) Math.round(_player.getActiveRubyJewel().getBonus() * 10000) : 0)) : 0);
 		
 		// Spiritshot Damage - Activation
 		buffer.writeShort(index++);
-		buffer.writeInt((_player.isChargedShot(ShotType.BLESSED_SPIRITSHOTS) || _player.isChargedShot(ShotType.SPIRITSHOTS)) ? (30000 + (_player.getActiveSapphireJewel() != null ? (int) _player.getActiveSapphireJewel().getBonus() * 1000 : 0)) : 0);
+		buffer.writeInt((_player.isChargedShot(ShotType.BLESSED_SPIRITSHOTS) || _player.isChargedShot(ShotType.SPIRITSHOTS)) ? (30000 + (_player.getActiveSapphireJewel() != null ? (int) Math.round(_player.getActiveSapphireJewel().getBonus() * 10000) : 0)) : 0);
 		
 		// Soulshot Damage - Enchanted Weapons
 		buffer.writeShort(index++);
-		buffer.writeInt((((_player.getActiveWeaponInstance() != null) && _player.getActiveWeaponInstance().isEnchanted() && (_player.getActiveWeaponItem() != null)) ? (int) (_player.getActiveWeaponInstance().getEnchantLevel() * (_player.getActiveWeaponItem().getItemGrade() == ItemGrade.S ? 1.6 : _player.getActiveWeaponItem().getItemGrade() == ItemGrade.A ? 1.4 : _player.getActiveWeaponItem().getItemGrade() == ItemGrade.B ? 0.7 : _player.getActiveWeaponItem().getItemGrade().equals(ItemGrade.C) ? 0.4 : _player.getActiveWeaponItem().getItemGrade().equals(ItemGrade.D) ? 0.4 : 0) * 100) : 0));
+		buffer.writeInt((((_player.getActiveWeaponInstance() != null) && _player.getActiveWeaponInstance().isEnchanted() && (_player.getActiveWeaponItem() != null)) ? (int) Math.round(_player.getActiveWeaponInstance().getEnchantLevel() * (_player.getActiveWeaponItem().getItemGrade() == ItemGrade.S ? 1.6 : _player.getActiveWeaponItem().getItemGrade() == ItemGrade.A ? 1.4 : _player.getActiveWeaponItem().getItemGrade() == ItemGrade.B ? 0.7 : _player.getActiveWeaponItem().getItemGrade().equals(ItemGrade.C) ? 0.4 : _player.getActiveWeaponItem().getItemGrade().equals(ItemGrade.D) ? 0.4 : 0) * 100) : 0));
 		
 		// Spiritshot Damage - Enchanted Weapons
 		buffer.writeShort(index++);
-		buffer.writeInt((((_player.getActiveWeaponInstance() != null) && _player.getActiveWeaponInstance().isEnchanted() && (_player.getActiveWeaponItem() != null)) ? (int) (_player.getActiveWeaponInstance().getEnchantLevel() * (_player.getActiveWeaponItem().getItemGrade() == ItemGrade.S ? 1.6 : _player.getActiveWeaponItem().getItemGrade() == ItemGrade.A ? 1.4 : _player.getActiveWeaponItem().getItemGrade() == ItemGrade.B ? 0.7 : _player.getActiveWeaponItem().getItemGrade().equals(ItemGrade.C) ? 0.4 : _player.getActiveWeaponItem().getItemGrade().equals(ItemGrade.D) ? 0.4 : 0) * 100) : 0));
+		buffer.writeInt((((_player.getActiveWeaponInstance() != null) && _player.getActiveWeaponInstance().isEnchanted() && (_player.getActiveWeaponItem() != null)) ? (int) Math.round(_player.getActiveWeaponInstance().getEnchantLevel() * (_player.getActiveWeaponItem().getItemGrade() == ItemGrade.S ? 1.6 : _player.getActiveWeaponItem().getItemGrade() == ItemGrade.A ? 1.4 : _player.getActiveWeaponItem().getItemGrade() == ItemGrade.B ? 0.7 : _player.getActiveWeaponItem().getItemGrade().equals(ItemGrade.C) ? 0.4 : _player.getActiveWeaponItem().getItemGrade().equals(ItemGrade.D) ? 0.4 : 0) * 100) : 0));
 		
 		// Soulshot Damage - Misc.
 		buffer.writeShort(index++);
-		buffer.writeInt((int) ((stat.getValue(Stat.SHOTS_BONUS) - 1) * 10000));
+		buffer.writeInt((int) Math.round(((stat.getMul(Stat.SOULSHOT_DAMAGE_BONUS, 1) - 1) + stat.getAddValue(Stat.SOULSHOT_DAMAGE_BONUS)) * 10000));
 		
 		// Spiritshot Damage - Misc.
 		buffer.writeShort(index++);
-		buffer.writeInt((int) ((stat.getValue(Stat.SHOTS_BONUS) - 1) * 10000));
+		buffer.writeInt((int) Math.round(((stat.getMul(Stat.SPIRITSHOT_DAMAGE_BONUS, 1) - 1) + stat.getAddValue(Stat.SPIRITSHOT_DAMAGE_BONUS)) * 10000));
 		
 		// Basic PvP Damage
 		buffer.writeShort(index++);

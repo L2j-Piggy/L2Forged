@@ -2555,15 +2555,7 @@
 				<amount>-11</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvpPhysicalAttackDamageBonus" fromLevel="2" toLevel="2">
-				<amount>11</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpMagicalSkillDamageBonus" fromLevel="2" toLevel="2">
-				<amount>11</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalSkillDamageBonus" fromLevel="2" toLevel="2">
+			<effect name="PvpDamageBonus" fromLevel="2" toLevel="2">
 				<amount>11</amount>
 				<mode>PER</mode>
 			</effect>

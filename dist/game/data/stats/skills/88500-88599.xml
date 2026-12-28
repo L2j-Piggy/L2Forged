@@ -2256,27 +2256,7 @@
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>10</amount>
 				<mode>PER</mode>
 			</effect>
@@ -2671,7 +2651,7 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SpiritshotDamageBonus">
 				<amount>
 					<value level="1">0</value>
 					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">3</value>
@@ -2680,27 +2660,7 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>10</amount>
 				<mode>PER</mode>
 			</effect>
@@ -4117,71 +4077,7 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalAttackDamageBonus">
-				<amount>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalSkillDamageBonus">
-				<amount>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpMagicalSkillDamageBonus">
-				<amount>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="DamageBonus">
 				<amount>
 					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
 					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
@@ -4355,15 +4251,7 @@
 				<amount>1200</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
@@ -4600,27 +4488,7 @@
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
@@ -4974,27 +4842,7 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
@@ -5126,42 +4974,7 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">2</value>
-					<value level="2">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">2</value>
-					<value level="2">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">2</value>
-					<value level="2">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">2</value>
-					<value level="2">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">2</value>
-					<value level="2">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>
 					<value level="1">2</value>
 					<value level="2">5</value>

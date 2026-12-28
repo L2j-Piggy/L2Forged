@@ -2485,7 +2485,7 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>
 					<value toLevel="1" fromLevel="5">0</value>
 					<value level="6">2</value>
@@ -2496,51 +2496,7 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value toLevel="1" fromLevel="5">0</value>
-					<value level="6">2</value>
-					<value level="7">3</value>
-					<value level="8">5</value>
-					<value level="9">7</value>
-					<value level="10">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value toLevel="1" fromLevel="5">0</value>
-					<value level="6">2</value>
-					<value level="7">3</value>
-					<value level="8">5</value>
-					<value level="9">7</value>
-					<value level="10">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalAttackDamageBonus">
-				<amount>
-					<value toLevel="1" fromLevel="5">0</value>
-					<value level="6">1</value>
-					<value level="7">2</value>
-					<value level="8">3</value>
-					<value level="9">4</value>
-					<value level="10">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpMagicalSkillDamageBonus">
-				<amount>
-					<value toLevel="1" fromLevel="5">0</value>
-					<value level="6">1</value>
-					<value level="7">2</value>
-					<value level="8">3</value>
-					<value level="9">4</value>
-					<value level="10">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalSkillDamageBonus">
+			<effect name="PvpDamageBonus">
 				<amount>
 					<value toLevel="1" fromLevel="5">0</value>
 					<value level="6">1</value>
@@ -2826,19 +2782,7 @@
 					<value level="22">60</value>
 				</amount>
 			</effect>
-			<effect name="PvpPhysicalAttackDamageBonus">
-				<amount>
-					<value level="22">3</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalSkillDamageBonus">
-				<amount>
-					<value level="22">3</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpMagicalSkillDamageBonus">
+			<effect name="PvpDamageBonus">
 				<amount>
 					<value level="22">3</value>
 				</amount>

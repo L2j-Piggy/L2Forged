@@ -3,7 +3,11 @@
 	<option id="90400" name="Soulshot/ Spiritshot damage +2.1%">
 		<!-- Soulshot/ Spiritshot damage +2.1% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>2.1</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>2.1</amount>
 				<mode>PER</mode>
 			</effect>
@@ -12,7 +16,11 @@
 	<option id="90401" name="Soulshot/ Spiritshot damage +2.2%">
 		<!-- Soulshot/ Spiritshot damage +2.2% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>2.2</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>2.2</amount>
 				<mode>PER</mode>
 			</effect>
@@ -21,7 +29,11 @@
 	<option id="90402" name="Soulshot/ Spiritshot damage +2.3%">
 		<!-- Soulshot/ Spiritshot damage +2.3% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>2.3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>2.3</amount>
 				<mode>PER</mode>
 			</effect>
@@ -30,7 +42,11 @@
 	<option id="90403" name="Soulshot/ Spiritshot damage +2.4%">
 		<!-- Soulshot/ Spiritshot damage +2.4% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>2.4</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>2.4</amount>
 				<mode>PER</mode>
 			</effect>
@@ -39,7 +55,11 @@
 	<option id="90404" name="Soulshot/ Spiritshot damage +2.5%">
 		<!-- Soulshot/ Spiritshot damage +2.5% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>2.5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>2.5</amount>
 				<mode>PER</mode>
 			</effect>
@@ -48,7 +68,11 @@
 	<option id="90405" name="Soulshot/ Spiritshot damage +2.6%">
 		<!-- Soulshot/ Spiritshot damage +2.6% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>2.6</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>2.6</amount>
 				<mode>PER</mode>
 			</effect>
@@ -57,7 +81,11 @@
 	<option id="90406" name="Soulshot/ Spiritshot damage +2.7%">
 		<!-- Soulshot/ Spiritshot damage +2.7% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>2.7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>2.7</amount>
 				<mode>PER</mode>
 			</effect>
@@ -66,7 +94,11 @@
 	<option id="90407" name="Soulshot/ Spiritshot damage +2.8%">
 		<!-- Soulshot/ Spiritshot damage +2.8% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>2.8</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>2.8</amount>
 				<mode>PER</mode>
 			</effect>
@@ -75,7 +107,11 @@
 	<option id="90408" name="Soulshot/ Spiritshot damage +2.9%">
 		<!-- Soulshot/ Spiritshot damage +2.9% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>2.9</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>2.9</amount>
 				<mode>PER</mode>
 			</effect>
@@ -84,7 +120,11 @@
 	<option id="90409" name="Soulshot/ Spiritshot damage +3%">
 		<!-- Soulshot/ Spiritshot damage +3% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>3.0</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>3.0</amount>
 				<mode>PER</mode>
 			</effect>
@@ -93,7 +133,11 @@
 	<option id="90410" name="Soulshot/ Spiritshot damage +3.1%">
 		<!-- Soulshot/ Spiritshot damage +3.1% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>3.1</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>3.1</amount>
 				<mode>PER</mode>
 			</effect>
@@ -102,7 +146,11 @@
 	<option id="90411" name="Soulshot/ Spiritshot damage +3.2%">
 		<!-- Soulshot/ Spiritshot damage +3.2% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>3.2</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>3.2</amount>
 				<mode>PER</mode>
 			</effect>
@@ -111,7 +159,11 @@
 	<option id="90412" name="Soulshot/ Spiritshot damage +3.3%">
 		<!-- Soulshot/ Spiritshot damage +3.3% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>3.3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>3.3</amount>
 				<mode>PER</mode>
 			</effect>
@@ -120,7 +172,11 @@
 	<option id="90413" name="Soulshot/ Spiritshot damage +3.5%">
 		<!-- Soulshot/ Spiritshot damage +3.5% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>3.5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>3.5</amount>
 				<mode>PER</mode>
 			</effect>
@@ -129,7 +185,11 @@
 	<option id="90414" name="Soulshot/ Spiritshot damage +3.7%">
 		<!-- Soulshot/ Spiritshot damage +3.7% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>3.7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>3.7</amount>
 				<mode>PER</mode>
 			</effect>
@@ -138,7 +198,11 @@
 	<option id="90415" name="Soulshot/ Spiritshot damage +3.9%">
 		<!-- Soulshot/ Spiritshot damage +3.9% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>3.9</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>3.9</amount>
 				<mode>PER</mode>
 			</effect>
@@ -147,7 +211,11 @@
 	<option id="90416" name="Soulshot/ Spiritshot damage +4.1%">
 		<!-- Soulshot/ Spiritshot damage +4.1% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>4.1</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>4.1</amount>
 				<mode>PER</mode>
 			</effect>
@@ -156,7 +224,11 @@
 	<option id="90417" name="Soulshot/ Spiritshot damage +4.3%">
 		<!-- Soulshot/ Spiritshot damage +4.3% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>4.3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>4.3</amount>
 				<mode>PER</mode>
 			</effect>
@@ -165,7 +237,11 @@
 	<option id="90418" name="Soulshot/ Spiritshot damage +5%">
 		<!-- Soulshot/ Spiritshot damage +5% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>5.0</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>5.0</amount>
 				<mode>PER</mode>
 			</effect>

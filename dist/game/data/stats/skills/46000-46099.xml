@@ -16,7 +16,7 @@
 		<magicLevel>40</magicLevel>
 		<stayAfterDeath>true</stayAfterDeath>
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
 				<amount>10</amount>
 				<mode>PER</mode>
 			</effect>

@@ -424,15 +424,7 @@
 		<magicLevel>1</magicLevel>
 		<stayAfterDeath>true</stayAfterDeath>
 		<effects>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
@@ -453,15 +445,7 @@
 		<magicLevel>1</magicLevel>
 		<stayAfterDeath>true</stayAfterDeath>
 		<effects>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>10</amount>
 				<mode>PER</mode>
 			</effect>
@@ -482,15 +466,7 @@
 		<magicLevel>1</magicLevel>
 		<stayAfterDeath>true</stayAfterDeath>
 		<effects>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
@@ -511,27 +487,11 @@
 		<magicLevel>1</magicLevel>
 		<stayAfterDeath>true</stayAfterDeath>
 		<effects>
-			<effect name="PveMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpMagicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalAttackDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalSkillDamageBonus">
+			<effect name="PvpDamageBonus">
 				<amount>10</amount>
 				<mode>PER</mode>
 			</effect>

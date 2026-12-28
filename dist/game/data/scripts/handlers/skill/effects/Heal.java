@@ -116,7 +116,7 @@ public class Heal extends AbstractEffect
 		double mAtkMul = 1;
 		final boolean sps = skill.isMagic() && effector.isChargedShot(ShotType.SPIRITSHOTS);
 		final boolean bss = skill.isMagic() && effector.isChargedShot(ShotType.BLESSED_SPIRITSHOTS);
-		final double shotsBonus = effector.getStat().getValue(Stat.SHOTS_BONUS);
+		final double shotsBonus = effector.getStat().getValue(Stat.SPIRITSHOT_DAMAGE_BONUS);
 		if (((sps || bss) && (effector.isPlayer() && effector.asPlayer().isMageClass())) || effector.isSummon())
 		{
 			staticShotBonus = skill.getMpConsume(); // static bonus for spiritshots

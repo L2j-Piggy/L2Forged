@@ -690,23 +690,7 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="PvpPhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">0.5</value>
-					<value level="2">1</value>
-					<value level="3">1.5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">0.5</value>
-					<value level="2">1</value>
-					<value level="3">1.5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpMagicalSkillDamageBonus">
+			<effect name="PvpDamageBonus">
 				<amount>
 					<value level="1">0.5</value>
 					<value level="2">1</value>

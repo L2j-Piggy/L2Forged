@@ -2408,87 +2408,7 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">0</value>
-					<value level="2">1</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">2</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">3</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">0</value>
-					<value level="2">1</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">2</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">3</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">0</value>
-					<value level="2">1</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">2</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">3</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">0</value>
-					<value level="2">1</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">2</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">3</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">0</value>
-					<value level="2">1</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">2</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">3</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">0</value>
-					<value level="2">1</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">2</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">3</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">0</value>
-					<value level="2">1</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">2</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">3</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">0</value>
-					<value level="2">1</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">2</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">3</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="DamageBonus">
 				<amount>
 					<value level="1">0</value>
 					<value level="2">1</value>
@@ -3606,27 +3526,7 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
@@ -6087,52 +5987,7 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">20</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">30</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">40</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">20</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">30</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">40</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">20</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">30</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">40</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">20</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">30</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">40</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">20</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">30</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">40</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>
 					<value level="1">10</value>
 					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">20</value>

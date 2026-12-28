@@ -882,27 +882,7 @@
 				<amount>1000</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
@@ -946,27 +926,7 @@
 				<amount>1000</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
@@ -1051,27 +1011,7 @@
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>10</amount>
 				<mode>PER</mode>
 			</effect>
@@ -2226,27 +2166,7 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus" fromLevel="2" toLevel="2">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus" fromLevel="2" toLevel="2">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus" fromLevel="2" toLevel="2">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus" fromLevel="2" toLevel="2">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus" fromLevel="2" toLevel="2">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus" fromLevel="2" toLevel="2">
+			<effect name="PveDamageBonus" fromLevel="2" toLevel="2">
 				<amount>10</amount>
 				<mode>PER</mode>
 			</effect>
@@ -2397,27 +2317,7 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus" fromLevel="2" toLevel="2">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus" fromLevel="2" toLevel="2">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus" fromLevel="2" toLevel="2">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus" fromLevel="2" toLevel="2">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus" fromLevel="2" toLevel="2">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus" fromLevel="2" toLevel="2">
+			<effect name="PveDamageBonus" fromLevel="2" toLevel="2">
 				<amount>10</amount>
 				<mode>PER</mode>
 			</effect>
@@ -2618,27 +2518,7 @@
 				<amount>10</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3278,27 +3158,7 @@
 		<icon>icon.s_owner_of_water</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>12</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>12</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>12</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>12</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>12</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>12</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3422,52 +3282,7 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">5</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">5</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">5</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">5</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">5</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>
 					<value level="1">5</value>
 					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>

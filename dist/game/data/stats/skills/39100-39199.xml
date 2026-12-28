@@ -1683,15 +1683,7 @@
 				<power>49</power>
 				<percentage>3</percentage>
 			</effect>
-			<effect name="PvpPhysicalAttackDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalSkillDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpMagicalSkillDamageBonus">
+			<effect name="PvpDamageBonus">
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>

@@ -127,7 +127,11 @@
 	<option id="39313" name="Col_210">
 		<!-- Soulshot/ Spiritshot damage +1% -->
 		<effects>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>1</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>1</amount>
 				<mode>PER</mode>
 			</effect>
