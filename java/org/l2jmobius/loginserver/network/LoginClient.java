@@ -28,6 +28,7 @@ import org.l2jmobius.commons.network.Client;
 import org.l2jmobius.commons.network.Connection;
 import org.l2jmobius.commons.network.buffer.ReadBuffer;
 import org.l2jmobius.commons.network.buffer.WriteBuffer;
+import org.l2jmobius.commons.threads.ThreadPool;
 import org.l2jmobius.commons.util.Rnd;
 import org.l2jmobius.loginserver.controller.LoginController;
 import org.l2jmobius.loginserver.controller.ScrambledKeyPair;
@@ -40,6 +41,7 @@ import org.l2jmobius.loginserver.network.serverpackets.Init;
 import org.l2jmobius.loginserver.network.serverpackets.LoginFail;
 import org.l2jmobius.loginserver.network.serverpackets.LoginServerPacket;
 import org.l2jmobius.loginserver.network.serverpackets.PlayFail;
+import org.l2jmobius.loginserver.network.serverpackets.ServerList;
 
 /**
  * Represents a client connected to the {@code LoginServer}.<br>
@@ -65,6 +67,7 @@ public class LoginClient extends Client<Connection<LoginClient>>
 	private int _lastServer;
 	private SessionKey _sessionKey;
 	private boolean _joinedGS;
+	private boolean _ticketLogin;
 	private ConnectionState _connectionState = ConnectionState.CONNECTED;
 	
 	private Map<Integer, Integer> _charsOnServers;
@@ -315,6 +318,31 @@ public class LoginClient extends Client<Connection<LoginClient>>
 	public SessionKey getSessionKey()
 	{
 		return _sessionKey;
+	}
+	
+	/**
+	 * Marks this client as opened by the launcher, with a ticket.
+	 */
+	public void setTicketLogin()
+	{
+		_ticketLogin = true;
+	}
+	
+	/**
+	 * Sends the server list.<br>
+	 * A client opened by the launcher logs in by itself. If the list comes before its "Logging in..." notice is up, nothing closes the notice, so the first list waits a moment.
+	 */
+	public void sendServerList()
+	{
+		if (_ticketLogin)
+		{
+			_ticketLogin = false;
+			ThreadPool.schedule(() -> sendPacket(new ServerList(this)), 1000);
+		}
+		else
+		{
+			sendPacket(new ServerList(this));
+		}
 	}
 	
 	/**

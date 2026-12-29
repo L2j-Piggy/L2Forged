@@ -22,7 +22,6 @@ package org.l2jmobius.loginserver.network.clientpackets;
 
 import org.l2jmobius.loginserver.enums.LoginFailReason;
 import org.l2jmobius.loginserver.network.LoginClient;
-import org.l2jmobius.loginserver.network.serverpackets.ServerList;
 
 /**
  * This packet is sent by the client to request a list of available game servers.<br>
@@ -54,7 +53,7 @@ public class RequestServerList extends LoginClientPacket
 		final LoginClient client = getClient();
 		if (client.getSessionKey().checkLoginPair(_skey1, _skey2))
 		{
-			client.sendPacket(new ServerList(client));
+			client.sendServerList();
 		}
 		else
 		{

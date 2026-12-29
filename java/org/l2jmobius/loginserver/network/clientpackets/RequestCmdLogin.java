@@ -36,11 +36,10 @@ import org.l2jmobius.loginserver.network.ConnectionState;
 import org.l2jmobius.loginserver.network.LoginClient;
 import org.l2jmobius.loginserver.network.serverpackets.AccountKicked;
 import org.l2jmobius.loginserver.network.serverpackets.LoginOk;
-import org.l2jmobius.loginserver.network.serverpackets.ServerList;
 
 /**
  * Handles the login request sent from the client to the server.<br>
- * It processes credentials and initiates the authentication flow via {@code LoginController}.
+ * The launcher opens the client with {@code account=NAME password=TICKET}, so the password field carries a single use ticket and never the real password.
  */
 public class RequestCmdLogin extends LoginClientPacket
 {
@@ -84,11 +83,11 @@ public class RequestCmdLogin extends LoginClientPacket
 		}
 		
 		String user;
-		String password;
+		String ticket;
 		try
 		{
 			user = new String(decrypted, 0x40, 14).trim();
-			password = new String(decrypted, 0x60, 16).trim();
+			ticket = new String(decrypted, 0x60, 16).trim();
 		}
 		catch (Exception e)
 		{
@@ -98,10 +97,10 @@ public class RequestCmdLogin extends LoginClientPacket
 		
 		final String clientAddr = client.getIp();
 		final LoginController lc = LoginController.getInstance();
-		final AccountInfo info = lc.retriveAccountInfo(clientAddr, user, password);
+		final AccountInfo info = lc.retriveAccountInfoByTicket(clientAddr, user, ticket);
 		if (info == null)
 		{
-			// Account or password was wrong.
+			// Ticket was wrong, spent or too old.
 			client.close(LoginFailReason.REASON_USER_OR_PASS_WRONG);
 			return;
 		}
@@ -112,6 +111,7 @@ public class RequestCmdLogin extends LoginClientPacket
 			case AUTH_SUCCESS:
 			{
 				client.setAccount(login);
+				client.setTicketLogin();
 				client.setConnectionState(ConnectionState.AUTHED_LOGIN);
 				client.setSessionKey(lc.assignSessionKeyToClient(login, client));
 				lc.getCharactersOnAccount(login);
@@ -121,7 +121,7 @@ public class RequestCmdLogin extends LoginClientPacket
 				}
 				else
 				{
-					client.sendPacket(new ServerList(client));
+					client.sendServerList();
 				}
 				break;
 			}
