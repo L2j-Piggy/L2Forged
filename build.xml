@@ -35,6 +35,10 @@
 		<fileset dir="${libs}">
 			<include name="*.jar" />
 			<exclude name="**/*-sources.jar" />
+			<!-- Our own jars are deployed here too, never compile against them. -->
+			<exclude name="LoginServer.jar" />
+			<exclude name="GameServer.jar" />
+			<exclude name="Dashboard.jar" />
 		</fileset>
 	</path>
 
@@ -166,6 +170,12 @@
 				<attribute name="Main-Class" value="org.l2jmobius.tools.DatabaseInstaller" />
 			</manifest>
 		</jar>
+
+		<!-- Deploy the jars where the server launchers look for them. -->
+		<copy todir="${libs}" overwrite="true">
+			<fileset dir="${build.dist.libs}" includes="LoginServer.jar,GameServer.jar,Dashboard.jar" />
+		</copy>
+		<copy todir="${datapack}/db_installer" file="${build.dist.databaseinstaller}/DatabaseInstaller.jar" overwrite="true" />
 	</target>
 
 	<target name="adding-core" depends="jar" description="Adding the compiled jars to the Zip file.">

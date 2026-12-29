@@ -259,6 +259,7 @@ public class LoginServer
 	{
 		startGameServerListener();
 		startLoginClientListener();
+		LauncherService.start();
 	}
 	
 	/**

@@ -8,3 +8,10 @@ dist/game/data/geodata/
 .settings/
 *.tmp
 update/
+# Made by the build.
+dist/libs/LoginServer.jar
+dist/libs/GameServer.jar
+dist/libs/Dashboard.jar
+dist/db_installer/DatabaseInstaller.jar
+# Made by the login server on first run. Private.
+dist/login/launcher-session.key
