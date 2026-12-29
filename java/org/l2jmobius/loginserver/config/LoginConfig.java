@@ -22,8 +22,11 @@ package org.l2jmobius.loginserver.config;
 
 import java.io.File;
 import java.io.IOException;
+import java.util.Set;
 import java.util.logging.Level;
 import java.util.logging.Logger;
+import java.util.regex.Pattern;
+import java.util.stream.Collectors;
 
 import org.l2jmobius.commons.util.ConfigReader;
 
@@ -60,6 +63,9 @@ public class LoginConfig
 	public static int MAX_CONNECTION_PER_IP;
 	public static boolean ENABLE_CMD_LINE_LOGIN;
 	public static boolean ONLY_CMD_LINE_LOGIN;
+	public static String LAUNCHER_HOST;
+	public static int LAUNCHER_PORT;
+	public static Set<Long> LAUNCHER_TEST_SHOP_ITEMS = Set.of();
 	
 	/**
 	 * Loads the server configuration from the file system.<br>
@@ -97,5 +103,8 @@ public class LoginConfig
 		MAX_CONNECTION_PER_IP = config.getInt("MaxConnectionPerIP", 50);
 		ENABLE_CMD_LINE_LOGIN = config.getBoolean("EnableCmdLineLogin", false);
 		ONLY_CMD_LINE_LOGIN = config.getBoolean("OnlyCmdLineLogin", false);
+		LAUNCHER_HOST = config.getString("LauncherHostname", "127.0.0.1");
+		LAUNCHER_PORT = config.getInt("LauncherPort", 8790);
+		LAUNCHER_TEST_SHOP_ITEMS = Pattern.compile("\\d{1,9}").matcher(config.getString("LauncherTestShopItems", "")).results().map(result -> Long.valueOf(result.group())).collect(Collectors.toSet());
 	}
 }

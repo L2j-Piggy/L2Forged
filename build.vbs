@@ -66,7 +66,7 @@ End If
 On Error GoTo 0
 
 Sub Main()
-	Dim required, jdkHome, antHome, logFile, binDir, zipFile, result
+	Dim required, jdkHome, antHome, logFile, binDir, zipFile, file, result
 
 	required = RequiredJdk()
 
@@ -101,8 +101,13 @@ Sub Main()
 	binDir = gFso.BuildPath(gBuildDir, "bin")
 	If gFso.FolderExists(binDir) Then gFso.DeleteFolder binDir, True
 
-	zipFile = gFso.BuildPath(gBuildDir, gProjectName & ".zip")
-	If result = 0 And gFso.FileExists(zipFile) Then
+	' build.xml names the zip, not this folder.
+	zipFile = ""
+	For Each file In gFso.GetFolder(gBuildDir).Files
+		If LCase(gFso.GetExtensionName(file.Name)) = "zip" Then zipFile = file.Path
+	Next
+
+	If result = 0 And zipFile <> "" Then
 		gFso.DeleteFile logFile
 		MsgBox "Build finished." & vbCrLf & vbCrLf & zipFile, vbInformation, TITLE
 	Else

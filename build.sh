@@ -250,4 +250,5 @@ echo "Building $PROJECT_NAME with JAVA_HOME=$JAVA_HOME"
 # build.xml aims at ../build, the command line wins over the property it declares.
 "$ANT_HOME/bin/ant" -Dbuild="$BUILD_DIR" -buildfile "$BUILD_FILE"
 
-echo "Build finished: $BUILD_DIR/$PROJECT_NAME.zip"
+# build.xml names the zip, not this folder.
+echo "Build finished: $(ls -t "$BUILD_DIR"/*.zip | head -1)"
