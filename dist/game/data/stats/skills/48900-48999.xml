@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="48900" toLevel="1" name="Flame of Desire">
 		<!-- A state when Flame of Desire is obtained. Required for entering Vulcan's raid area. -->
@@ -1375,8 +1375,23 @@
 		<!-- Knocks the target back dealing heavy P. damage. -->
 		<icon>icon.skill0003</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<castRange>120</castRange>
 		<effectPoint>-250</effectPoint>
+		<hitTime>1500</hitTime>
+		<reuseDelay>3000</reuseDelay>
 		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>3500</power>
+			</effect>
+			<effect name="KnockBack">
+				<distance>120</distance>
+				<speed>400</speed>
+				<knockDown>false</knockDown>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48991" toLevel="1" name="Damage Shield of Limit">
 		<!-- A shield cast by a raid boss. For 30 min., protects from additional damage. -->
@@ -1388,10 +1403,53 @@
 	<skill id="48992" toLevel="1" name="Blue Dragon's Energy">
 		<!-- The Blue Dragon's energy will make the new year very special for you!. P. Def. +202. M. Def. +202. Atk. Spd. +4. Casting Spd. +4. Acquired XP/ SP +4%. <font color="FF0000">Note!</font>. You cannot get Blue Dragon's Energy, if you already have Blue Dragon's Magic Energy. The effect remains after death. You can cancel the effect by yourself. -->
 		<icon>icon.s_npc_ev_newyear_dragon_buff</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>TARGET</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>14400</abnormalTime>
+		<abnormalType>BR_EVENT_BUF1</abnormalType>
+		<basicProperty>NONE</basicProperty>
 		<effectPoint>1</effectPoint>
 		<hitTime>1000</hitTime>
+		<isMagic>4</isMagic>
 		<reuseDelay>5000</reuseDelay>
+		<stayAfterDeath>true</stayAfterDeath>
+		<conditions>
+			<condition name="OpNotAffectedBySkill">
+				<skillId>49621</skillId> <!-- Blue Dragon's Magic Energy - Recovery -->
+			</condition>
+			<condition name="OpNotAffectedBySkill">
+				<skillId>49623</skillId> <!-- Blue Dragon's Magic Energy - Defense -->
+			</condition>
+			<condition name="OpNotAffectedBySkill">
+				<skillId>49625</skillId> <!-- Blue Dragon's Magic Energy - Attack -->
+			</condition>
+		</conditions>
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>202</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>202</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>4</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>4</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>4</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>4</amount>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="48993" toLevel="1" name="Summon Blue Dragon's Statue">
 		<!-- A skill for summoning NPC Blue Dragon's Statue during the event. -->

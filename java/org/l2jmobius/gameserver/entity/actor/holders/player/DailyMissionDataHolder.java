@@ -215,6 +215,18 @@ public class DailyMissionDataHolder
 			return false;
 		}
 		
+		// Hide Fire Lord event missions (9550, 9551, 9552) when the Fire Lord event is inactive.
+		if (((_id == 9550) || (_id == 9551) || (_id == 9552)) && !AbstractDailyMissionHandler.isFireLordEventEnabled())
+		{
+			return false;
+		}
+		
+		// Hide Blue Dragon's Protection event missions (9560, 9561) when the event is inactive.
+		if (((_id == 9560) || (_id == 9561)) && !AbstractDailyMissionHandler.isBlueDragonEventEnabled())
+		{
+			return false;
+		}
+		
 		// Check if it is main class only.
 		if (isMainClassOnly() && (player.isSubClassActive() || player.isDualClassActive()))
 		{

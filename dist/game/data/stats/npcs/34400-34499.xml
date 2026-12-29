@@ -1919,7 +1919,6 @@
 		</skillList>
 	</npc>
 	<npc id="34487" level="70" type="Folk" name="Minon" title="Blue Dragon's Forerunner">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>HUMAN</race>
 		<sex>FEMALE</sex>
 		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
@@ -1941,7 +1940,6 @@
 		</skillList>
 	</npc>
 	<npc id="34488" level="85" type="Folk" name="Blue Dragon's Statue">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
 		<race>ETC</race>
 		<sex>FEMALE</sex>
 		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">

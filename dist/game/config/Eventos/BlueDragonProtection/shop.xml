@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list enabled="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../data/xsd/LimitShop.xsd">
+	<!-- Blue Dragon's Protection Event L-Coin Store (registered/unregistered dynamically with the event) -->
+	<!-- category 5 = Events and Offers tab -->
+	<product id="326092820" category="5"> <!-- Blue Dragon's Protection (Time-limited) -->
+		<ingredient id="91663" count="100" /> <!-- L-Coin -->
+		<production id="101564" count="1" accountBuyLimit="32" /> <!-- Blue Dragon's Protection (Time-limited) -->
+	</product>
+</list>

@@ -60,6 +60,8 @@ public abstract class AbstractDailyMissionHandler extends ListenersContainer
 	private static final int CLAN_EXP = 94481;
 	private static final int CHRISTMAS_GOLDEN_KEY = 103330;
 	private static volatile boolean _christmasGoldenKeyEnabled = false;
+	private static volatile boolean _fireLordEventEnabled = false;
+	private static volatile boolean _blueDragonEventEnabled = false;
 	
 	public static void setChristmasGoldenKeyEnabled(boolean enabled)
 	{
@@ -69,6 +71,26 @@ public abstract class AbstractDailyMissionHandler extends ListenersContainer
 	public static boolean isChristmasGoldenKeyEnabled()
 	{
 		return _christmasGoldenKeyEnabled;
+	}
+	
+	public static void setFireLordEventEnabled(boolean enabled)
+	{
+		_fireLordEventEnabled = enabled;
+	}
+	
+	public static boolean isFireLordEventEnabled()
+	{
+		return _fireLordEventEnabled;
+	}
+	
+	public static void setBlueDragonEventEnabled(boolean enabled)
+	{
+		_blueDragonEventEnabled = enabled;
+	}
+	
+	public static boolean isBlueDragonEventEnabled()
+	{
+		return _blueDragonEventEnabled;
 	}
 	
 	private static final String REPLACE_ENTRY_SQL = "REPLACE INTO character_daily_rewards (charId, rewardId, status, progress, lastCompleted) VALUES (?, ?, ?, ?, ?)";

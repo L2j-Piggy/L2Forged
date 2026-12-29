@@ -965,6 +965,69 @@
 			<item id="106880" count="1" /> <!-- Giran Warrior's Trophies (Time-limited) - Sealed -->
 		</items>
 	</reward>
+	<reward id="9550" reward_id="9550" name="Kill Fire Lord Blaze" requiredCompletion="1" dailyReset="true" duration="DAY" isOneTime="false" isPerAccount="true">
+		<!-- Fire Lord event mission (once per account). Kill Fire Lord Blaze (18530) in the Blazing Swamp. -->
+		<handler name="monster">
+			<param name="minLevel">80</param>
+			<param name="maxLevel">99</param>
+			<param name="minPlayerLevel">76</param>
+			<param name="ids">18530</param>
+		</handler>
+		<items>
+			<item id="95426" count="1" /> <!-- Pure Flame Cube (Time-limited) - Sealed -->
+		</items>
+	</reward>
+	<reward id="9551" reward_id="9551" name="Battle in the Blazing Swamp" requiredCompletion="1" dailyReset="true" duration="DAY" isOneTime="false">
+		<!-- Fire Lord event mission (per character). Kill a Fire Lord subordinate in the Blazing Swamp. -->
+		<handler name="monster">
+			<param name="minLevel">80</param>
+			<param name="maxLevel">99</param>
+			<param name="minPlayerLevel">76</param>
+			<param name="ids">18531,18532,18533,18534,18535</param>
+		</handler>
+		<items>
+			<item id="93068" count="1" /> <!-- Red Lantern - Sealed -->
+			<item id="94814" count="1" /> <!-- Aden Random Transformation Scroll (Time-limited) - Sealed -->
+		</items>
+	</reward>
+	<reward id="9552" reward_id="9552" name="Kill Blaze's Follower Lava" requiredCompletion="1" dailyReset="true" duration="DAY" isOneTime="false">
+		<!-- Fire Lord event mission (per character, clan member). Kill Blaze's Follower Lava (18533) in the Blazing Swamp. -->
+		<handler name="monster">
+			<param name="minLevel">80</param>
+			<param name="maxLevel">99</param>
+			<param name="minPlayerLevel">76</param>
+			<param name="ids">18533</param>
+		</handler>
+		<items>
+			<item id="94481" count="10" /> <!-- Clan XP - Sealed -->
+		</items>
+	</reward>
+	<reward id="9560" reward_id="9560" name="Protect the Egg Bursting with Blue Energy" requiredCompletion="20" dailyReset="false" duration="WEEK" isOneTime="false" isPerAccount="true">
+		<!-- Blue Dragon's Protection event weekly mission (once per account). Kill Wrathful Dragons (19142/19145) and Greedy Dragons (19143/19146). -->
+		<handler name="monster">
+			<param name="minLevel">80</param>
+			<param name="maxLevel">99</param>
+			<param name="minPlayerLevel">80</param>
+			<param name="ids">19142,19143,19145,19146</param>
+		</handler>
+		<items>
+			<item id="98946" count="3" /> <!-- Special Zone's Time Stone Coupon (Time-limited) - Sealed -->
+			<item id="100722" count="1" /> <!-- Dye Booster - Sealed -->
+			<item id="97147" count="1" /> <!-- Hidden Power Booster / Dye Powder - Sealed -->
+		</items>
+	</reward>
+	<reward id="9561" reward_id="9561" name="Confront Black Flame Dragon" requiredCompletion="1" dailyReset="true" duration="DAY" isOneTime="false" isPerAccount="true">
+		<!-- Blue Dragon's Protection event daily mission (once per account). Kill Black Flame Dragon of Calamity (19144/19147). -->
+		<handler name="monster">
+			<param name="minLevel">80</param>
+			<param name="maxLevel">99</param>
+			<param name="minPlayerLevel">80</param>
+			<param name="ids">19144,19147</param>
+		</handler>
+		<items>
+			<item id="101545" count="1" /> <!-- Blue Dragon's Pack (Time-limited) - Sealed -->
+		</items>
+	</reward>
 	<!--
 	<reward id="1536" reward_id="1536" name="Eliminate Invading Monsters" requiredCompletion="150" isOneTime="false">
 		Daily mission (once per account). A reward is given for teleporting to a monster-invaded hunting zone and killing 150 monsters there.

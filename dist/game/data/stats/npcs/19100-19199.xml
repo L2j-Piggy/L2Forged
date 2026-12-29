@@ -1112,8 +1112,7 @@
 			<height normal="0.1" />
 		</collision>
 	</npc>
-	<npc id="19141" level="85" type="Monster" name="Dandy" title="Blue Team">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+	<npc id="19141" level="85" type="Folk" name="Dandy" title="Blue Team">
 		<race>DRAGON</race>
 		<sex>MALE</sex>
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
@@ -1126,7 +1125,7 @@
 			</speed>
 			<hitTime>600</hitTime>
 		</stats>
-		<status attackable="true" />
+		<status attackable="false" />
 		<collision>
 			<radius normal="40" />
 			<height normal="63" />
@@ -1134,15 +1133,16 @@
 		<skillList>
 			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="4408" level="18" /> <!-- HP Increase (10x) -->
+			<skill id="49615" level="1" /> <!-- Dandy's Swing -->
+			<skill id="49617" level="1" /> <!-- Dandy's Buff -->
 		</skillList>
 	</npc>
 	<npc id="19142" level="85" type="Monster" name="Wrathful Dragon">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
-		<race>ELEMENTAL</race>
+		<race>DRAGON</race>
 		<sex>MALE</sex>
-		<acquire exp="13005" sp="129" />
+		<acquire exp="65025" sp="645" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
-			<vitals hp="6280" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<vitals hp="125600" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
 			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
 			<defence physical="998.10183" magical="730.36761" />
 			<speed>
@@ -1157,20 +1157,20 @@
 			<height normal="36.9" />
 		</collision>
 		<skillList>
-			<skill id="4416" level="7" /> <!-- Spirits -->
+			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48587" level="4" /> <!-- Bow/ Firearms Resistance -->
 			<skill id="4116" level="4" /> <!-- Magic Damage Resistance -->
 			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4087" level="9" /> <!-- Blaze -->
 		</skillList>
 	</npc>
 	<npc id="19143" level="85" type="Monster" name="Greedy Dragon" title="Filled with XP">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
-		<race>ELEMENTAL</race>
+		<race>DRAGON</race>
 		<sex>MALE</sex>
-		<acquire exp="325125" sp="3249" />
+		<acquire exp="1625625" sp="16245" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
-			<vitals hp="31400" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<vitals hp="251200" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
 			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
 			<defence physical="998.10183" magical="730.36761" />
 			<speed>
@@ -1185,22 +1185,22 @@
 			<height normal="82.5" />
 		</collision>
 		<skillList>
-			<skill id="4416" level="7" /> <!-- Spirits -->
+			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48587" level="4" /> <!-- Bow/ Firearms Resistance -->
 			<skill id="4116" level="4" /> <!-- Magic Damage Resistance -->
 			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4078" level="9" /> <!-- Flame Strike -->
 		</skillList>
 	</npc>
-	<npc id="19144" level="85" type="Monster" name="Black Flame Dragon" title="Calamity Bearer">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
-		<race>ELEMENTAL</race>
+	<npc id="19144" level="85" type="RaidBoss" name="Black Flame Dragon" title="Calamity Bearer">
+		<race>DRAGON</race>
 		<sex>MALE</sex>
-		<acquire exp="1690650" sp="16905" />
+		<acquire exp="8453250" sp="84525" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
-			<vitals hp="942000" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
-			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="998.10183" magical="730.36761" />
+			<vitals hp="18840000" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="2626.2521499701" magical="1820.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1198.10183" magical="830.36761" />
 			<speed>
 				<walk ground="40" />
 				<run ground="170" />
@@ -1213,20 +1213,21 @@
 			<height normal="112.8" />
 		</collision>
 		<skillList>
-			<skill id="4416" level="7" /> <!-- Spirits -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4416" level="10" /> <!-- Dragons -->
+			<skill id="4045" level="1" /> <!-- Resist Full Magic Attack -->
 			<skill id="48587" level="4" /> <!-- Bow/ Firearms Resistance -->
 			<skill id="4116" level="4" /> <!-- Magic Damage Resistance -->
-			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
-			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4078" level="9" /> <!-- Flame Strike -->
+			<skill id="4087" level="9" /> <!-- Blaze -->
 		</skillList>
 	</npc>
 	<npc id="19145" level="80" type="Monster" name="Wrathful Dragon">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
-		<race>ELEMENTAL</race>
+		<race>DRAGON</race>
 		<sex>MALE</sex>
-		<acquire exp="3246" sp="30" />
+		<acquire exp="32460" sp="300" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
-			<vitals hp="6280" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<vitals hp="62800" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
 			<attack physical="1552.864" magical="795.304" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
 			<defence physical="409.65" magical="258.5499" />
 			<speed>
@@ -1241,20 +1242,20 @@
 			<height normal="36.9" />
 		</collision>
 		<skillList>
-			<skill id="4416" level="7" /> <!-- Spirits -->
+			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48587" level="4" /> <!-- Bow/ Firearms Resistance -->
 			<skill id="4116" level="4" /> <!-- Magic Damage Resistance -->
 			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4087" level="8" /> <!-- Blaze -->
 		</skillList>
 	</npc>
 	<npc id="19146" level="80" type="Monster" name="Greedy Dragon" title="Filled with XP">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
-		<race>ELEMENTAL</race>
+		<race>DRAGON</race>
 		<sex>MALE</sex>
-		<acquire exp="54144" sp="540" />
+		<acquire exp="541440" sp="5400" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
-			<vitals hp="31400" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<vitals hp="125600" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
 			<attack physical="1552.864" magical="795.304" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
 			<defence physical="409.65" magical="258.5499" />
 			<speed>
@@ -1269,22 +1270,22 @@
 			<height normal="82.5" />
 		</collision>
 		<skillList>
-			<skill id="4416" level="7" /> <!-- Spirits -->
+			<skill id="4416" level="10" /> <!-- Dragons -->
 			<skill id="48587" level="4" /> <!-- Bow/ Firearms Resistance -->
 			<skill id="4116" level="4" /> <!-- Magic Damage Resistance -->
 			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4078" level="8" /> <!-- Flame Strike -->
 		</skillList>
 	</npc>
-	<npc id="19147" level="80" type="Monster" name="Black Flame Dragon" title="Calamity Bearer">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
-		<race>ELEMENTAL</race>
+	<npc id="19147" level="80" type="RaidBoss" name="Black Flame Dragon" title="Calamity Bearer">
+		<race>DRAGON</race>
 		<sex>MALE</sex>
-		<acquire exp="281547" sp="2814" />
+		<acquire exp="2815470" sp="28140" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
-			<vitals hp="753600" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
-			<attack physical="1552.864" magical="795.304" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
-			<defence physical="409.65" magical="258.5499" />
+			<vitals hp="9420000" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="1852.864" magical="1095.304" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="609.65" magical="458.5499" />
 			<speed>
 				<walk ground="40" />
 				<run ground="170" />
@@ -1297,19 +1298,20 @@
 			<height normal="112.8" />
 		</collision>
 		<skillList>
-			<skill id="4416" level="7" /> <!-- Spirits -->
+			<skill id="4494" level="1" /> <!-- Raid Boss -->
+			<skill id="4416" level="10" /> <!-- Dragons -->
+			<skill id="4045" level="1" /> <!-- Resist Full Magic Attack -->
 			<skill id="48587" level="4" /> <!-- Bow/ Firearms Resistance -->
 			<skill id="4116" level="4" /> <!-- Magic Damage Resistance -->
-			<skill id="5620" level="3" /> <!-- Melee Attack Vulnerability -->
-			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4078" level="8" /> <!-- Flame Strike -->
+			<skill id="4087" level="8" /> <!-- Blaze -->
 		</skillList>
 	</npc>
 	<npc id="19148" level="85" type="Folk" name="Egg" title="Bursting with Blue Energy">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
-		<race>ELEMENTAL</race>
+		<race>DRAGON</race>
 		<sex>FEMALE</sex>
 		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
-			<vitals hp="1846.4615384615386" hpRegen="10.5" mp="18000" mpRegen="3.6" />
+			<vitals hp="500000" hpRegen="10.5" mp="18000" mpRegen="3.6" />
 			<speed>
 				<walk ground="60" />
 				<run ground="170" />
@@ -1323,7 +1325,7 @@
 			<height normal="69" />
 		</collision>
 		<skillList>
-			<skill id="4416" level="7" /> <!-- Spirits -->
+			<skill id="4416" level="10" /> <!-- Dragons -->
 		</skillList>
 	</npc>
 	<npc id="19149" level="85" type="Folk" name="">

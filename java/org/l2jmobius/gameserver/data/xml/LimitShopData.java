@@ -25,6 +25,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
 import java.util.logging.Logger;
 
 import org.w3c.dom.Document;
@@ -49,6 +50,8 @@ public class LimitShopData implements IXmlReader
 	
 	private final List<LimitShopProductHolder> _products = new ArrayList<>();
 	private final Map<Integer, List<LimitShopProductHolder>> _relayProducts = new HashMap<>();
+	private final Map<String, List<LimitShopProductHolder>> _eventProducts = new ConcurrentHashMap<>();
+	private final Map<String, Map<Integer, List<LimitShopProductHolder>>> _eventRelayProducts = new ConcurrentHashMap<>();
 	
 	/**
 	 * Constructs a new {@code LimitShopData} object.<br>
@@ -91,6 +94,68 @@ public class LimitShopData implements IXmlReader
 	 */
 	@Override
 	public void parseDocument(Document document, File file)
+	{
+		parseDocumentInto(document, _products, _relayProducts);
+	}
+	
+	/**
+	 * Loads and registers L-Coin Store products from an event-specific {@code shop.xml} file.<br>
+	 * If the file does not exist, this method does nothing.
+	 * @param eventName The unique event name (e.g. {@code BlueDragonProtection}).
+	 * @param relativePath Datapack-relative path (e.g. {@code config/Eventos/BlueDragonProtection/shop.xml}).
+	 */
+	public void registerEventProducts(String eventName, String relativePath)
+	{
+		final File shopFile = new File(".", relativePath);
+		if (!shopFile.isFile())
+		{
+			return;
+		}
+		
+		final List<LimitShopProductHolder> eventList = new ArrayList<>();
+		final Map<Integer, List<LimitShopProductHolder>> eventRelays = new HashMap<>();
+		final IXmlReader reader = new IXmlReader()
+		{
+			@Override
+			public void load()
+			{
+				// Unused.
+			}
+			
+			@Override
+			public void parseDocument(Document document, File file)
+			{
+				parseDocumentInto(document, eventList, eventRelays);
+			}
+		};
+		
+		reader.parseFile(shopFile);
+		if (!eventList.isEmpty())
+		{
+			_eventProducts.put(eventName, eventList);
+			if (!eventRelays.isEmpty())
+			{
+				_eventRelayProducts.put(eventName, eventRelays);
+			}
+			LOGGER.info(getClass().getSimpleName() + ": Registered " + eventList.size() + " shop items for event " + eventName + ".");
+		}
+	}
+	
+	/**
+	 * Unregisters all L-Coin Store products previously registered by an event.
+	 * @param eventName The unique event name.
+	 */
+	public void unregisterEventProducts(String eventName)
+	{
+		final List<LimitShopProductHolder> removed = _eventProducts.remove(eventName);
+		_eventRelayProducts.remove(eventName);
+		if ((removed != null) && !removed.isEmpty())
+		{
+			LOGGER.info(getClass().getSimpleName() + ": Unregistered " + removed.size() + " shop items for event " + eventName + ".");
+		}
+	}
+	
+	private void parseDocumentInto(Document document, List<LimitShopProductHolder> target, Map<Integer, List<LimitShopProductHolder>> targetRelays)
 	{
 		for (Node n = document.getFirstChild(); n != null; n = n.getNextSibling())
 		{
@@ -212,12 +277,12 @@ public class LimitShopData implements IXmlReader
 					{
 						relaySteps.add(new LimitShopProductHolder(id, category, minLevel, maxLevel, ingredientIds, ingredientQuantities, ingredientEnchants, prod[0], prod[1], 100, false, 0, 0, prod[2], 0, 0, false, 0, 0, 0, 0, false, 0, 0, 0, 0, false, 0, 0, 0, 0f, false, prod[3], prod[4], prod[5], prod[6], false, 0L, null, null));
 					}
-					_products.add(relaySteps.get(0));
-					_relayProducts.put(id, relaySteps);
+					target.add(relaySteps.get(0));
+					targetRelays.put(id, relaySteps);
 				}
 				else
 				{
-					_products.add(new LimitShopProductHolder(id, category, minLevel, maxLevel, ingredientIds, ingredientQuantities, ingredientEnchants, productionId, productionCount, 100, false, 0, 0, productionEnchant2, 0, 0, false, 0, 0, 0, 0, false, 0, 0, 0, 0, false, 0, 0, 0, 0f, false, accountDailyLimit, accountWeeklyLimit, accountMonthlyLimit, accountBuyLimit, false, 0L, null, null));
+					target.add(new LimitShopProductHolder(id, category, minLevel, maxLevel, ingredientIds, ingredientQuantities, ingredientEnchants, productionId, productionCount, 100, false, 0, 0, productionEnchant2, 0, 0, false, 0, 0, 0, 0, false, 0, 0, 0, 0, false, 0, 0, 0, 0f, false, accountDailyLimit, accountWeeklyLimit, accountMonthlyLimit, accountBuyLimit, false, 0L, null, null));
 				}
 			}
 		}
@@ -239,17 +304,38 @@ public class LimitShopData implements IXmlReader
 			}
 		}
 		
+		for (List<LimitShopProductHolder> eventList : _eventProducts.values())
+		{
+			for (LimitShopProductHolder product : eventList)
+			{
+				if (product.getId() == id)
+				{
+					return product;
+				}
+			}
+		}
+		
 		return null;
 	}
 	
 	/**
-	 * Retrieves the list of all products from the limit shop.<br>
+	 * Retrieves the list of all products from the limit shop, including currently active event products.<br>
 	 * This method returns the internal collection of {@code LimitShopProductHolder} objects.
 	 * @return a {@code List} containing all loaded {@code LimitShopProductHolder} items.
 	 */
 	public List<LimitShopProductHolder> getProducts()
 	{
-		return _products;
+		if (_eventProducts.isEmpty())
+		{
+			return _products;
+		}
+		
+		final List<LimitShopProductHolder> all = new ArrayList<>(_products);
+		for (List<LimitShopProductHolder> eventList : _eventProducts.values())
+		{
+			all.addAll(eventList);
+		}
+		return all;
 	}
 	
 	/**
@@ -261,7 +347,18 @@ public class LimitShopData implements IXmlReader
 	 */
 	public LimitShopProductHolder getCurrentRelayProduct(Player player, LimitShopProductHolder product)
 	{
-		final List<LimitShopProductHolder> steps = _relayProducts.get(product.getId());
+		List<LimitShopProductHolder> steps = _relayProducts.get(product.getId());
+		if ((steps == null) || steps.isEmpty())
+		{
+			for (Map<Integer, List<LimitShopProductHolder>> eventRelays : _eventRelayProducts.values())
+			{
+				steps = eventRelays.get(product.getId());
+				if ((steps != null) && !steps.isEmpty())
+				{
+					break;
+				}
+			}
+		}
 		if ((steps == null) || steps.isEmpty())
 		{
 			return product;

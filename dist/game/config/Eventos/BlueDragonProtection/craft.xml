@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list enabled="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../data/xsd/LimitShop.xsd">
+	<!-- Blue Dragon's Protection Event Craft (registered/unregistered dynamically with the event) -->
+	<product id="8201" category="6"> <!-- Doll Summon Coupon (Common - Superior) - 11-time (Time-limited) -->
+		<ingredient id="101565" count="4" /> <!-- Blue Dragon's Coin (Time-limited) -->
+		<production id="101314" count="1" chance="100" accountBuyLimit="8" />
+	</product>
+</list>
