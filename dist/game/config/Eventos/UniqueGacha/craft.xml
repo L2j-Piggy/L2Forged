@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list enabled="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../data/xsd/LimitShop.xsd">
+	<!-- Veruti's Game (UniqueGacha) Special Craft Recipes -->
+	<!-- Tab 1: PECULIAR TICKET -->
+	<product id="8090" category="6"> <!-- 100% Return Gift - Black (Time-limited) -->
+		<ingredient id="106756" count="20" />
+		<production id="107054" count="1" chance="100" accountBuyLimit="1" />
+	</product>
+	<product id="8091" category="6"> <!-- 100% Return Gift - Gold (Time-limited) -->
+		<ingredient id="106756" count="10" />
+		<production id="107055" count="1" chance="100" accountBuyLimit="1" />
+	</product>
+
+	<!-- Tab 2: FROST LORD'S & BOSS WEAPONS -->
+	<product id="8092" category="6"> <!-- +7 Frost Lord's Weapon Coupon (Sealed) (Time-limited) -->
+		<ingredient id="106756" count="5" />
+		<ingredient id="100316" count="1" />
+		<production id="99844" count="1" chance="100" />
+	</product>
+	<product id="8093" category="6"> <!-- +8 Frost Lord's Weapon Coupon (Sealed) (Time-limited) -->
+		<ingredient id="106756" count="5" />
+		<ingredient id="99844" count="1" />
+		<production id="100074" count="1" chance="40" id2="99844" count2="1" chance2="60" />
+	</product>
+	<product id="8094" category="6"> <!-- +9 Frost Lord's Weapon Coupon (Sealed) (Time-limited) -->
+		<ingredient id="106756" count="5" />
+		<ingredient id="100074" count="1" />
+		<production id="105070" count="1" chance="20" id2="100074" count2="1" chance2="80" />
+	</product>
+	<product id="8095" category="6"> <!-- +7 Frost Lord's Weapon Coupon (Time-limited) -->
+		<ingredient id="106756" count="7" />
+		<ingredient id="100225" count="1" />
+		<production id="97924" count="1" chance="100" />
+	</product>
+	<product id="8096" category="6"> <!-- +8 Frost Lord's Weapon Coupon (Time-limited) -->
+		<ingredient id="106756" count="7" />
+		<ingredient id="97924" count="1" />
+		<production id="100343" count="1" chance="40" id2="97924" count2="1" chance2="60" />
+	</product>
+	<product id="8097" category="6"> <!-- +9 Frost Lord's Weapon Coupon (Time-limited) -->
+		<ingredient id="106756" count="7" />
+		<ingredient id="100343" count="1" />
+		<production id="105056" count="1" chance="20" id2="100343" count2="1" chance2="80" />
+	</product>
+	<product id="8098" category="6"> <!-- +8 Boss Weapon Coupon (Sealed) (Time-limited) -->
+		<ingredient id="106756" count="3" />
+		<ingredient id="98679" count="1" />
+		<production id="105120" count="1" chance="100" />
+	</product>
+	<product id="8099" category="6"> <!-- +9 Boss Weapon Coupon (Sealed) (Time-limited) -->
+		<ingredient id="106756" count="3" />
+		<ingredient id="105120" count="1" />
+		<production id="105694" count="1" chance="30" id2="105120" count2="1" chance2="70" />
+	</product>
+	<product id="8100" category="6"> <!-- +10 Boss Weapon Coupon (Sealed) (Time-limited) -->
+		<ingredient id="106756" count="7" />
+		<ingredient id="105694" count="1" />
+		<production id="107056" count="1" chance="5" id2="105694" count2="1" chance2="95" />
+	</product>
+	<product id="8101" category="6"> <!-- +8 Boss Weapon Coupon (Time-limited) -->
+		<ingredient id="106756" count="5" />
+		<ingredient id="97808" count="1" />
+		<production id="105107" count="1" chance="100" />
+	</product>
+	<product id="8102" category="6"> <!-- +9 Boss Weapon Coupon (Time-limited) -->
+		<ingredient id="106756" count="5" />
+		<ingredient id="105107" count="1" />
+		<production id="106325" count="1" chance="30" id2="105107" count2="1" chance2="70" />
+	</product>
+	<product id="8103" category="6"> <!-- +10 Boss Weapon Coupon (Time-limited) -->
+		<ingredient id="106756" count="10" />
+		<ingredient id="106325" count="1" />
+		<production id="106326" count="1" chance="5" id2="106325" count2="1" chance2="95" />
+	</product>
+
+	<!-- Tab 3: SEAL OF GIRAN -->
+	<product id="8140" category="6"> <!-- Venir's Transcendent Talisman -->
+		<ingredient id="92314" count="26" />
+		<production id="104065" count="1" chance="0.5" id2="92314" count2="1" chance2="99.5" />
+	</product>
+	<product id="8141" category="6"> <!-- Package: Heavenly Cloak -->
+		<ingredient id="92314" count="979" />
+		<production id="99955" count="1" chance="15" id2="92314" count2="49" chance2="85" />
+	</product>
+	<product id="8142" category="6"> <!-- Package: Agathion Valakas -->
+		<ingredient id="92314" count="979" />
+		<production id="99954" count="1" chance="15" id2="92314" count2="49" chance2="85" />
+	</product>
+	<product id="8126" category="6"> <!-- Legendary Spellbook Coupon -->
+		<ingredient id="92314" count="10" />
+		<production id="103519" count="1" chance="0.1" id2="92314" count2="1" chance2="99.9" accountBuyLimit="2" />
+	</product>
+	<product id="8127" category="6"> <!-- Package: Transcendent Talisman of Hellbound -->
+		<ingredient id="92314" count="25" />
+		<production id="106321" count="1" chance="0.1" id2="92314" count2="25" chance2="99.9" accountBuyLimit="1" />
+	</product>
+	<product id="8128" category="6"> <!-- Package: Gran Kain's Pendant -->
+		<ingredient id="92314" count="979" />
+		<production id="99953" count="1" chance="15" id2="92314" count2="49" chance2="85" />
+	</product>
+	<product id="8129" category="6"> <!-- Package: Scroll of Blessing - Weapon (50 pcs.) (Time-limited) -->
+		<ingredient id="92314" count="39" />
+		<production id="102404" count="1" chance="20" id2="92314" count2="2" chance2="80" />
+	</product>
+	<product id="8130" category="6"> <!-- Package: Scroll of Blessing - Armor (50 pcs.) (Time-limited) -->
+		<ingredient id="92314" count="39" />
+		<production id="102399" count="1" chance="20" id2="92314" count2="2" chance2="80" />
+	</product>
+	<product id="8131" category="6"> <!-- Augmenting Stone Coupon (Time-limited) -->
+		<ingredient id="92314" count="2" />
+		<production id="98239" count="1" chance="100" />
+	</product>
+	<product id="8132" category="6"> <!-- Hidden Power Booster -->
+		<ingredient id="92314" count="10" />
+		<production id="97147" count="20" chance="100" accountBuyLimit="30" />
+	</product>
+	<product id="8133" category="6"> <!-- Hidden Power Upgrade Reset Ticket (Time-limited) -->
+		<ingredient id="92314" count="15" />
+		<production id="100971" count="1" chance="100" accountBuyLimit="30" />
+	</product>
+	<product id="8134" category="6"> <!-- Superior Dye Booster -->
+		<ingredient id="92314" count="12" />
+		<production id="100725" count="10" chance="100" accountBuyLimit="50" />
+	</product>
+	<product id="8135" category="6"> <!-- Elixir Powder -->
+		<ingredient id="92314" count="12" />
+		<production id="94328" count="1" chance="100" accountBuyLimit="50" />
+	</product>
+	<product id="8136" category="6"> <!-- Spellbook: Expanded Potential of Dyes -->
+		<ingredient id="92314" count="195" />
+		<production id="96614" count="1" chance="20" id2="92314" count2="9" chance2="80" accountBuyLimit="1" />
+	</product>
+
+	<!-- Tab 4: OTHER -->
+	<product id="8110" category="6"> <!-- Peculiar Ticket (Time-limited) -->
+		<ingredient id="92314" count="250" />
+		<production id="106756" count="1" chance="100" accountWeeklyLimit="15" />
+	</product>
+	<product id="8111" category="6"> <!-- Peculiar Jewelry Box Coupon Lv. 7 (Time-limited) -->
+		<ingredient id="97597" count="15000" />
+		<production id="106827" count="1" chance="100" />
+	</product>
+	<product id="8112" category="6"> <!-- Selected Jewel Coupon -->
+		<ingredient id="92314" count="35" />
+		<production id="97597" count="1000" chance="100" />
+	</product>
+	<product id="8104" category="6"> <!-- Package: +5 Talisman of Baium (Sealed) -->
+		<ingredient id="106756" count="4" />
+		<ingredient id="100553" count="1" />
+		<production id="100554" count="1" chance="100" />
+	</product>
+	<product id="8105" category="6"> <!-- Package: +6 Talisman of Baium (Sealed) -->
+		<ingredient id="106756" count="4" />
+		<ingredient id="100554" count="1" />
+		<production id="101501" count="1" chance="35" id2="100554" count2="1" chance2="65" />
+	</product>
+	<product id="8106" category="6"> <!-- Package: +7 Talisman of Baium (Sealed) -->
+		<ingredient id="106756" count="4" />
+		<ingredient id="101501" count="1" />
+		<production id="107057" count="1" chance="8" id2="101501" count2="1" chance2="92" />
+	</product>
+	<product id="8107" category="6"> <!-- Package: +5 Talisman of Baium -->
+		<ingredient id="106756" count="6" />
+		<ingredient id="104710" count="1" />
+		<production id="104711" count="1" chance="100" />
+	</product>
+	<product id="8108" category="6"> <!-- Package: +6 Talisman of Baium -->
+		<ingredient id="106756" count="6" />
+		<ingredient id="104711" count="1" />
+		<production id="104712" count="1" chance="35" id2="104711" count2="1" chance2="65" />
+	</product>
+	<product id="8109" category="6"> <!-- Package: +7 Talisman of Baium -->
+		<ingredient id="106756" count="6" />
+		<ingredient id="104712" count="1" />
+		<production id="104713" count="1" chance="8" id2="104712" count2="1" chance2="92" />
+	</product>
+	<product id="8113" category="6"> <!-- Doll Summon Coupon (Legendary) - 1-time (Time-limited) -->
+		<ingredient id="107062" count="1" />
+		<production id="106860" count="1" chance="2.5" announce="true" id2="106728" count2="1" chance2="12.5" id3="106861" count3="1" chance3="85" />
+	</product>
+</list>

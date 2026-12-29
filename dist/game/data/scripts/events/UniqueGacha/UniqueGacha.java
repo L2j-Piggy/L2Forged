@@ -62,7 +62,7 @@ public class UniqueGacha extends LongTimeEvent implements IXmlReader
 	@Override
 	public void load()
 	{
-		parseDatapackFile("data/scripts/events/UniqueGacha/rewards.xml");
+		parseDatapackFile("config/Eventos/UniqueGacha/rewards.xml");
 	}
 	
 	/**

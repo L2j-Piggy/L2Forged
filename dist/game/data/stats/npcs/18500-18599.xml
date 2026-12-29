@@ -778,17 +778,17 @@
 		</skillList>
 	</npc>
 	<npc id="18529" level="80" type="Monster" name="Blaze's Sky Lantern" element="FIRE">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<!-- Fire Lord Event: Red Lantern (direct inventory reward via FireLord.java) -->
 		<race>ETC</race>
 		<sex>MALE</sex>
 		<acquire exp="345" sp="3" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="2916.8384" hpRegen="10.2" mp="2512.2" mpRegen="3.6" />
-			<attack physical="1552.864" magical="795.304" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<attack physical="1" magical="1" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
 			<defence physical="409.65" magical="258.5499" />
 			<speed>
-				<walk ground="35" />
-				<run ground="120" />
+				<walk ground="20" />
+				<run ground="40" />
 			</speed>
 			<hitTime>600</hitTime>
 		</stats>
@@ -803,11 +803,11 @@
 		</skillList>
 	</npc>
 	<npc id="18530" level="80" type="RaidBoss" name="Blaze" title="Fire Monarch" element="FIRE">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
-		<race>BEAST</race>
+		<!-- Fire Lord Event: Main RaidBoss (no direct loot/EXP; rewards come from Lanterns and Daily Mission 9550) -->
+		<race>ELEMENTAL</race>
 		<sex>MALE</sex>
 		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
-			<vitals hp="57600000" hpRegen="10.2" mp="12240" mpRegen="3.6" />
+			<vitals hp="129600000" hpRegen="10.2" mp="12240" mpRegen="3.6" />
 			<attack physical="6211.456" magical="3181.216" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
 			<defence physical="1638.6" magical="1034.1996" />
 			<speed>
@@ -823,14 +823,18 @@
 		</collision>
 		<skillList>
 			<skill id="4494" level="1" /> <!-- Raid Boss -->
-			<skill id="4416" level="3" /> <!-- Beasts -->
+			<skill id="4416" level="7" /> <!-- Spirits (Elemental) -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance (debuff immunity) -->
+			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="4078" level="9" /> <!-- Flame Strike (Lv. 80 AoE) -->
+			<skill id="4087" level="9" /> <!-- Blaze (Lv. 80) -->
 		</skillList>
 	</npc>
 	<npc id="18531" level="80" type="Monster" name="Lavasaurus" element="FIRE">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<!-- Fire Lord Event: Subordinate -->
 		<race>ETC</race>
 		<sex>MALE</sex>
-		<acquire exp="15750" sp="156" />
+		<acquire exp="15750" sp="156" attributeExp="1040" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="41755.06329" hpRegen="10.2" mp="1674.8" mpRegen="3.6" />
 			<attack physical="1552.864" magical="795.304" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
@@ -848,10 +852,12 @@
 		</collision>
 		<skillList>
 			<skill id="4416" level="2" /> <!-- Magical Creatures -->
+			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="4087" level="9" /> <!-- Blaze (Lv. 80) -->
 		</skillList>
 	</npc>
 	<npc id="18532" level="80" type="Monster" name="Scarlet Worker" element="FIRE">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<!-- Fire Lord Event: Subordinate -->
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="235" /> <!-- Bloody Orchid -->
@@ -875,10 +881,11 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4087" level="8" /> <!-- Blaze -->
 		</skillList>
 	</npc>
 	<npc id="18533" level="80" type="Monster" name="Lava" title="Blaze's Adept" element="FIRE">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<!-- Fire Lord Event: Blaze's Follower Lava (70% kills summon Blaze; Daily Mission 9552) -->
 		<race>ELEMENTAL</race>
 		<sex>MALE</sex>
 		<acquire exp="31500" sp="312" attributeExp="1040" />
@@ -901,10 +908,12 @@
 			<skill id="4416" level="7" /> <!-- Spirits -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="4078" level="9" /> <!-- Flame Strike (Lv. 80 AoE) -->
+			<skill id="4157" level="9" /> <!-- Blaze (long-range) -->
 		</skillList>
 	</npc>
 	<npc id="18534" level="80" type="Monster" name="Scarlet Stakato Noble" element="FIRE">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<!-- Fire Lord Event: Subordinate -->
 		<race>HUMANOID</race>
 		<sex>MALE</sex>
 		<equipment rhand="235" /> <!-- Bloody Orchid -->
@@ -928,10 +937,11 @@
 			<skill id="4416" level="6" /> <!-- Humanoids -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4087" level="8" /> <!-- Blaze -->
 		</skillList>
 	</npc>
 	<npc id="18535" level="80" type="Monster" name="Evil Spirit Wizard of Destruction" element="FIRE">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<!-- Fire Lord Event: Subordinate (ranged fire caster) -->
 		<race>DEMONIC</race>
 		<sex>MALE</sex>
 		<acquire exp="2880" sp="27" attributeExp="1040" />
@@ -954,20 +964,22 @@
 			<skill id="4416" level="9" /> <!-- Demons -->
 			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
 			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="4157" level="9" /> <!-- Blaze (long-range) -->
+			<skill id="4078" level="9" /> <!-- Flame Strike (Lv. 80 AoE) -->
 		</skillList>
 	</npc>
 	<npc id="18536" level="80" type="Monster" name="Blaze's Sky Lantern" element="FIRE">
-		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<!-- Fire Lord Event: Sky Lantern (ground drops without auto-loot via FireLord.java) -->
 		<race>ETC</race>
 		<sex>MALE</sex>
 		<acquire exp="345" sp="3" attributeExp="1040" />
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
 			<vitals hp="2916.8384" hpRegen="10.2" mp="2512.2" mpRegen="3.6" />
-			<attack physical="1552.864" magical="795.304" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<attack physical="1" magical="1" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
 			<defence physical="409.65" magical="258.5499" />
 			<speed>
-				<walk ground="35" />
-				<run ground="120" />
+				<walk ground="20" />
+				<run ground="40" />
 			</speed>
 			<hitTime>600</hitTime>
 		</stats>

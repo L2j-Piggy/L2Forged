@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list enabled="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../data/xsd/LimitShop.xsd">
+	<!-- Event Craft Misc (1 recipes) - migrated from LimitShopCraft.xml -->
+	<product id="8089" category="6"> <!-- Transformation Scroll (Time-limited) -->
+		<ingredient id="102058" count="1" />
+		<ingredient id="57" count="100000" />
+		<production id="94814" count="1" chance="100" />
+	</product>
+</list>

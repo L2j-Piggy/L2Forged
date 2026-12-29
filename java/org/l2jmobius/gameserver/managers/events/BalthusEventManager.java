@@ -106,8 +106,13 @@ public class BalthusEventManager
 	 */
 	public void init()
 	{
+		if (!isValidPeriod())
+		{
+			return;
+		}
+		
 		final Date currentDate = new Date();
-		if (!isValidPeriod() || currentDate.before(_eventStartDate) || currentDate.after(_eventEndDate))
+		if (currentDate.before(_eventStartDate) || currentDate.after(_eventEndDate))
 		{
 			if (currentDate.after(_eventEndDate))
 			{

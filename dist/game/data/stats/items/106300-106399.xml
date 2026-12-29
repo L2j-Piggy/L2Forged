@@ -344,7 +344,7 @@
 		<set name="is_freightable" val="true" />
 		<set name="is_stackable" val="true" />
 		<skills>
-			<skill id="50466" level="11" /> <!-- Transcendent Talisman of Hellbound -->
+			<skill id="50466" level="11" type="ON_ENCHANT" type_value="0" /> <!-- Transcendent Talisman of Hellbound -->
 			<skill id="50466" level="12" type="ON_ENCHANT" type_value="1" /> <!-- +1 Transcendent Talisman of Hellbound -->
 			<skill id="50466" level="13" type="ON_ENCHANT" type_value="2" /> <!-- +2 Transcendent Talisman of Hellbound -->
 			<skill id="50466" level="14" type="ON_ENCHANT" type_value="3" /> <!-- +3 Transcendent Talisman of Hellbound -->
@@ -367,7 +367,7 @@
 		<set name="is_freightable" val="true" />
 		<set name="is_stackable" val="true" />
 		<skills>
-			<skill id="50466" level="11" /> <!-- Transcendent Talisman of Hellbound -->
+			<skill id="50466" level="11" type="ON_ENCHANT" type_value="0" /> <!-- Transcendent Talisman of Hellbound -->
 			<skill id="50466" level="12" type="ON_ENCHANT" type_value="1" /> <!-- +1 Transcendent Talisman of Hellbound -->
 			<skill id="50466" level="13" type="ON_ENCHANT" type_value="2" /> <!-- +2 Transcendent Talisman of Hellbound -->
 			<skill id="50466" level="14" type="ON_ENCHANT" type_value="3" /> <!-- +3 Transcendent Talisman of Hellbound -->

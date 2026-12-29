@@ -55,12 +55,12 @@ import org.l2jmobius.gameserver.network.serverpackets.dailymission.ExOneDayRecei
 
 /**
  * Christmas Gift Box & Santa's Sleigh event.<br>
- * Configured via {@code ./config/Custom/ChristmasGiftBox.ini} with enable flag and phase dates.
+ * Configured via {@code ./config/Eventos/ChristmasGiftBox.ini} with enable flag and phase dates.
  */
 public class ChristmasGiftBox extends Script
 {
 	private static final Logger LOGGER = Logger.getLogger(ChristmasGiftBox.class.getName());
-	private static final String CONFIG_FILE = "./config/Custom/ChristmasGiftBox.ini";
+	private static final String CONFIG_FILE = "./config/Eventos/ChristmasGiftBox.ini";
 	private static final DateTimeFormatter DATE_FORMAT = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm");
 	
 	// NPCs

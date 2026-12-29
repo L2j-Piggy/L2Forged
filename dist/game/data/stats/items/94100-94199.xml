@@ -310,7 +310,7 @@
 			<player level="60" />
 		</conditions>
 		<skills>
-			<skill id="50191" level="1" /> <!-- Talisman of Baium -->
+			<skill id="50191" level="1" type="ON_ENCHANT" type_value="0" /> <!-- Talisman of Baium -->
 			<skill id="50191" level="2" type="ON_ENCHANT" type_value="1" /> <!-- +1 Talisman of Baium -->
 			<skill id="50191" level="3" type="ON_ENCHANT" type_value="2" /> <!-- +2 Talisman of Baium -->
 			<skill id="50191" level="4" type="ON_ENCHANT" type_value="3" /> <!-- +3 Talisman of Baium -->

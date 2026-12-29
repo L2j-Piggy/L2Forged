@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list enabled="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../data/xsd/LimitShop.xsd">
+	<!-- Event Craft Sep 2026 (46 recipes) - migrated from LimitShopCraft.xml -->
+	<product id="426092111" category="6"> <!-- Aden's Blessing -->
+		<ingredient id="92314" count="456" />
+		<production id="103060" count="1" chance="25" id2="92314" count2="23" chance2="75" />
+	</product>
+	<product id="426092112" category="6"> <!-- Purified Sphere of Immortality -->
+		<ingredient id="92314" count="1875" />
+		<production id="98152" count="1" chance="10" id2="92314" count2="100" chance2="90" accountBuyLimit="1" />
+	</product>
+	<product id="426092113" category="6"> <!-- Purified Sphere of Immortality -->
+		<ingredient id="57" count="10000000000" />
+		<production id="98152" count="1" chance="10" id2="105520" count2="1" chance2="90" accountBuyLimit="1" />
+	</product>
+	<product id="426092128" category="6"> <!-- Doll Summon Coupon (Legendary) - 1-time -->
+		<ingredient id="92314" count="390" />
+		<production id="106706" count="1" chance="10" id2="92314" count2="20" chance2="90" accountBuyLimit="5" />
+	</product>
+	<product id="426092165" category="6"> <!-- Doll Summon Coupon (Legendary) - 1-time -->
+		<ingredient id="92314" count="390" />
+		<production id="106706" count="1" chance="25" id2="92314" count2="20" chance2="75" accountBuyLimit="1" />
+	</product>
+	<product id="426092129" category="6"> <!-- Doll Summon Coupon (Heroic) - 1 time -->
+		<ingredient id="92314" count="310" />
+		<production id="106705" count="1" chance="100" accountBuyLimit="5" />
+	</product>
+	<product id="426092170" category="6"> <!-- Hardin's Soul Crystal Lv. 20 -->
+		<ingredient id="92314" count="313" />
+		<production id="95822" count="1" chance="10" id2="95803" count2="100" chance2="90" accountBuyLimit="3" />
+	</product>
+	<product id="426092173" category="6"> <!-- Package: +4 Talisman of Baium (Sealed) -->
+		<ingredient id="92314" count="175" />
+		<production id="100553" count="1" chance="25" id2="92314" count2="9" chance2="75" />
+	</product>
+	<product id="426092174" category="6"> <!-- Selection Coupon: Augmenting Stone (Time-limited) -->
+		<ingredient id="92314" count="2" />
+		<production id="106006" count="1" chance="100" />
+	</product>
+	<product id="426092175" category="6"> <!-- Hidden Power Booster -->
+		<ingredient id="92314" count="10" />
+		<production id="97147" count="20" chance="100" accountBuyLimit="30" />
+	</product>
+	<product id="426092176" category="6"> <!-- Hidden Power Upgrade Reset Ticket (Time-limited) -->
+		<ingredient id="92314" count="15" />
+		<production id="100971" count="1" chance="100" accountBuyLimit="30" />
+	</product>
+	<product id="426092177" category="6"> <!-- Superior Dye Booster -->
+		<ingredient id="92314" count="12" />
+		<production id="100725" count="10" chance="100" accountBuyLimit="50" />
+	</product>
+	<product id="426092178" category="6"> <!-- Elixir Powder -->
+		<ingredient id="92314" count="12" />
+		<production id="94328" count="1" chance="100" accountBuyLimit="50" />
+	</product>
+	<product id="426092139" category="6"> <!-- Rare - Heroic Doll Coupon (Time-limited) -->
+		<ingredient id="106885" count="5" />
+		<production id="106891" count="1" chance="100" accountBuyLimit="2" />
+	</product>
+	<product id="426092114" category="6"> <!-- Heroic Spellbook Coupon (Time-limited) -->
+		<ingredient id="106898" count="10" />
+		<production id="97124" count="1" chance="100" />
+	</product>
+	<product id="426092115" category="6"> <!-- Rare Spellbook (Time-limited) -->
+		<ingredient id="106898" count="311" />
+		<production id="105286" count="1" chance="100" accountBuyLimit="1" />
+	</product>
+	<product id="426092116" category="6"> <!-- Superior Spellbook (Time-limited) -->
+		<ingredient id="106898" count="103" />
+		<production id="105282" count="1" chance="100" accountBuyLimit="1" />
+	</product>
+	<product id="426092117" category="6"> <!-- Enhanced Spellbook (Time-limited) -->
+		<ingredient id="106898" count="64" />
+		<production id="105278" count="1" chance="100" accountBuyLimit="1" />
+	</product>
+	<product id="426092118" category="6"> <!-- Charging Stone: Rare Skill Enchant (Time-limited) -->
+		<ingredient id="106898" count="715" />
+		<production id="104234" count="1" chance="100" />
+	</product>
+	<product id="426092119" category="6"> <!-- Charging Stone: Superior Skill Enchant (Time-limited) -->
+		<ingredient id="106898" count="237" />
+		<production id="104233" count="1" chance="100" />
+	</product>
+	<product id="426092120" category="6"> <!-- Charging Stone: Enhanced Skill Enchant (Time-limited) -->
+		<ingredient id="106898" count="128" />
+		<production id="104232" count="1" chance="100" />
+	</product>
+	<product id="426092121" category="6"> <!-- +9 ~ +10 Special Equipment Coupon Pack -->
+		<ingredient id="106904" count="1" />
+		<production id="106907" count="1" chance="100" />
+	</product>
+	<product id="426092122" category="6"> <!-- +9 ~ +10 Special Equipment Coupon Pack -->
+		<ingredient id="106904" count="7" />
+		<production id="106907" count="1" chance="100" />
+	</product>
+	<product id="426092123" category="6"> <!-- +9 ~ +10 Special Equipment Coupon Pack -->
+		<ingredient id="106904" count="14" />
+		<production id="106907" count="1" chance="100" />
+	</product>
+	<product id="426092124" category="6"> <!-- +9 ~ +10 Special Equipment Coupon Pack -->
+		<ingredient id="106904" count="21" />
+		<production id="106907" count="1" chance="100" />
+	</product>
+	<product id="426092125" category="6"> <!-- Master's Ticket (Time-limited) -->
+		<ingredient id="106898" count="400" />
+		<production id="106904" count="1" chance="100" accountBuyLimit="1" />
+	</product>
+	<product id="426092126" category="6"> <!-- +7 ~ +9 Frost Lord's Weapon Coupon Pack (Sealed) (Time-limited) -->
+		<ingredient id="92314" count="20" />
+		<production id="106823" count="1" chance="100" />
+	</product>
+	<product id="426092127" category="6"> <!-- +7 ~ +9 Armor of Protection Coupon Pack (Sealed) (Time-limited) -->
+		<ingredient id="92314" count="12" />
+		<production id="106824" count="1" chance="100" />
+	</product>
+	<product id="426092130" category="6"> <!-- Package: Stable Scroll: Enchant Weapon (Sealed) (5 pcs.) (Time-limited) -->
+		<ingredient id="92314" count="290" />
+		<production id="106717" count="1" chance="100" />
+	</product>
+	<product id="426092131" category="6"> <!-- Package: Stable Scroll: Enchant Armor (Sealed) (5 pcs.) (Time-limited) -->
+		<ingredient id="92314" count="290" />
+		<production id="106718" count="1" chance="100" />
+	</product>
+	<product id="426092132" category="6"> <!-- Challenge Pack: Shining Ore Fragment (5000 pcs.) (Time-limited) -->
+		<ingredient id="92314" count="230" />
+		<production id="106903" count="1" chance="100" accountBuyLimit="1" />
+	</product>
+	<product id="426092166" category="6"> <!-- Master's Work Chest (Time-limited) -->
+		<ingredient id="106895" count="80" />
+		<production id="106909" count="1" chance="100" />
+	</product>
+	<product id="426092167" category="6"> <!-- Master's Work Chest (Time-limited) -->
+		<ingredient id="106895" count="3" />
+		<production id="106909" count="1" chance="100" />
+	</product>
+	<product id="426092168" category="6"> <!-- Package: Giran Seal (500 pcs.) -->
+		<ingredient id="106898" count="500" />
+		<production id="94329" count="1" chance="100" accountBuyLimit="1" />
+	</product>
+	<product id="426092169" category="6"> <!-- Selection Coupon: +5 Sealed Berserker's Shield/ Sigil (Time-limited) -->
+		<ingredient id="106898" count="1000" />
+		<production id="105186" count="1" chance="100" accountBuyLimit="1" />
+	</product>
+	<product id="426092171" category="6"> <!-- Package: +6 ~ +7 Berserker's Sigil (Sealed) (Time-limited) -->
+		<ingredient id="92314" count="196" />
+		<production id="106910" count="1" chance="100" />
+	</product>
+	<product id="426092172" category="6"> <!-- Package: +6 ~ +7 Berserker's Shield (Sealed) (Time-limited) -->
+		<ingredient id="92314" count="196" />
+		<production id="106911" count="1" chance="100" />
+	</product>
+	<product id="426092133" category="6"> <!-- Giran Warrior's Growth Ticket (Time-limited) -->
+		<ingredient id="57" count="1000000" />
+		<production id="106885" count="1" chance="100" />
+	</product>
+	<product id="426092134" category="6"> <!-- Upgrade Stone Coupon (Time-limited) -->
+		<ingredient id="106885" count="3" />
+		<production id="106886" count="1" chance="100" accountBuyLimit="1" />
+	</product>
+	<product id="426092135" category="6"> <!-- +0 ~ +3 Rare Accessory Pack Coupon (Sealed) (Time-limited) -->
+		<ingredient id="106885" count="5" />
+		<production id="106888" count="1" chance="100" accountBuyLimit="1" />
+	</product>
+	<product id="426092136" category="6"> <!-- +0 ~ +7 Boss Weapon Coupon (Time-limited) -->
+		<ingredient id="106885" count="5" />
+		<production id="106620" count="1" chance="100" accountBuyLimit="1" />
+	</product>
+	<product id="426092137" category="6"> <!-- +0 ~ +7 Special Armor Coupon (Sealed) (Time-limited) -->
+		<ingredient id="106885" count="5" />
+		<production id="106621" count="1" chance="100" accountBuyLimit="1" />
+	</product>
+	<product id="426092138" category="6"> <!-- Enchanted Special Equipment Coupon (Time-limited) -->
+		<ingredient id="106885" count="5" />
+		<production id="106890" count="1" chance="100" accountBuyLimit="1" />
+	</product>
+	<product id="426092140" category="6"> <!-- Hidden Power Booster -->
+		<ingredient id="106885" count="1" />
+		<production id="97147" count="20" chance="100" accountBuyLimit="1" />
+	</product>
+	<product id="426092150" category="6"> <!-- Class Change Coupon (Time-limited) -->
+		<ingredient id="106854" count="1" />
+		<production id="103209" count="1" chance="100" accountBuyLimit="1" />
+	</product>
+	<product id="426092151" category="6"> <!-- Class Change Coupon (Time-limited) -->
+		<ingredient id="106854" count="1" />
+		<ingredient id="57" count="200000000" />
+		<production id="103209" count="1" chance="100" accountBuyLimit="1" />
+	</product>
+</list>

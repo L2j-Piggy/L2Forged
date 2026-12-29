@@ -298,7 +298,7 @@
 		<set name="enchant_enabled" val="true" />
 		<set name="is_freightable" val="true" />
 		<skills>
-			<skill id="50193" level="1" /> <!-- Talisman of Eva -->
+			<skill id="50193" level="1" type="ON_ENCHANT" type_value="0" /> <!-- Talisman of Eva -->
 			<skill id="50193" level="3" type="ON_ENCHANT" type_value="1" /> <!-- +1 Talisman of Eva -->
 			<skill id="50193" level="5" type="ON_ENCHANT" type_value="2" /> <!-- +2 Talisman of Eva -->
 			<skill id="50193" level="7" type="ON_ENCHANT" type_value="3" /> <!-- +3 Talisman of Eva -->

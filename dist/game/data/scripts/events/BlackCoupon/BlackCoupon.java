@@ -77,7 +77,7 @@ public class BlackCoupon extends LongTimeEvent implements IXmlReader
 	{
 		if (isEventPeriod())
 		{
-			parseDatapackFile("data/scripts/events/BlackCoupon/eventDetails.xml");
+			parseDatapackFile("config/Eventos/BlackCoupon/eventDetails.xml");
 		}
 	}
 	

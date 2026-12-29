@@ -23,6 +23,8 @@ package org.l2jmobius.gameserver.data.xml;
 import java.io.File;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
 import java.util.logging.Logger;
 
 import org.w3c.dom.Document;
@@ -44,6 +46,7 @@ public class LimitShopCraftData implements IXmlReader
 	private static final Logger LOGGER = Logger.getLogger(LimitShopCraftData.class.getName());
 	
 	private final List<LimitShopProductHolder> _products = new ArrayList<>();
+	private final Map<String, List<LimitShopProductHolder>> _eventProducts = new ConcurrentHashMap<>();
 	
 	/**
 	 * Initializes a new instance of the {@code LimitShopCraftData} class.<br>
@@ -84,6 +87,62 @@ public class LimitShopCraftData implements IXmlReader
 	 */
 	@Override
 	public void parseDocument(Document document, File file)
+	{
+		parseDocumentInto(document, _products);
+	}
+	
+	/**
+	 * Loads and registers Special Craft recipes from an event-specific {@code craft.xml} file.<br>
+	 * If the file does not exist, this method does nothing.
+	 * @param eventName The unique event name (e.g. {@code UniqueGacha}).
+	 * @param relativePath Datapack-relative path (e.g. {@code config/Eventos/UniqueGacha/craft.xml}).
+	 */
+	public void registerEventCrafts(String eventName, String relativePath)
+	{
+		final File craftFile = new File(".", relativePath);
+		if (!craftFile.isFile())
+		{
+			return;
+		}
+		
+		final List<LimitShopProductHolder> eventList = new ArrayList<>();
+		final IXmlReader reader = new IXmlReader()
+		{
+			@Override
+			public void load()
+			{
+				// Unused.
+			}
+			
+			@Override
+			public void parseDocument(Document document, File file)
+			{
+				parseDocumentInto(document, eventList);
+			}
+		};
+		
+		reader.parseFile(craftFile);
+		if (!eventList.isEmpty())
+		{
+			_eventProducts.put(eventName, eventList);
+			LOGGER.info(getClass().getSimpleName() + ": Registered " + eventList.size() + " craft items for event " + eventName + ".");
+		}
+	}
+	
+	/**
+	 * Unregisters all Special Craft recipes previously registered by an event.
+	 * @param eventName The unique event name.
+	 */
+	public void unregisterEventCrafts(String eventName)
+	{
+		final List<LimitShopProductHolder> removed = _eventProducts.remove(eventName);
+		if ((removed != null) && !removed.isEmpty())
+		{
+			LOGGER.info(getClass().getSimpleName() + ": Unregistered " + removed.size() + " craft items for event " + eventName + ".");
+		}
+	}
+	
+	private void parseDocumentInto(Document document, List<LimitShopProductHolder> target)
 	{
 		for (Node n = document.getFirstChild(); n != null; n = n.getNextSibling())
 		{
@@ -361,7 +420,7 @@ public class LimitShopCraftData implements IXmlReader
 								}
 							}
 							
-							_products.add(new LimitShopProductHolder(id, category, minLevel, maxLevel, ingredientIds, ingredientQuantities, ingredientEnchants, productionId, count, chance, announce, enchant, productionId2, enchant2, count2, chance2, announce2, productionId3, enchant3, count3, chance3, announce3, productionId4, enchant4, count4, chance4, announce4, productionId5, enchant5, count5, chance5, announce5, accountDailyLimit, accountWeeklyLimit, accountMonthlyLimit, accountBuyLimit, keepOption, keepOptionFeeAmount, isMultiChoice, multiChoiceSlotMapping));
+							target.add(new LimitShopProductHolder(id, category, minLevel, maxLevel, ingredientIds, ingredientQuantities, ingredientEnchants, productionId, count, chance, announce, enchant, productionId2, enchant2, count2, chance2, announce2, productionId3, enchant3, count3, chance3, announce3, productionId4, enchant4, count4, chance4, announce4, productionId5, enchant5, count5, chance5, announce5, accountDailyLimit, accountWeeklyLimit, accountMonthlyLimit, accountBuyLimit, keepOption, keepOptionFeeAmount, isMultiChoice, multiChoiceSlotMapping));
 						}
 					}
 				}
@@ -385,17 +444,38 @@ public class LimitShopCraftData implements IXmlReader
 			}
 		}
 		
+		for (List<LimitShopProductHolder> eventList : _eventProducts.values())
+		{
+			for (LimitShopProductHolder product : eventList)
+			{
+				if (product.getId() == id)
+				{
+					return product;
+				}
+			}
+		}
+		
 		return null;
 	}
 	
 	/**
-	 * Retrieves the list of all products from the limit shop.<br>
-	 * This method returns the internal collection of {@code LimitShopProductHolder} objects.
+	 * Retrieves the list of all products from the limit shop, including currently active event crafts.<br>
+	 * This method returns the combined collection of {@code LimitShopProductHolder} objects.
 	 * @return a {@code List} containing all {@code LimitShopProductHolder} instances.
 	 */
 	public List<LimitShopProductHolder> getProducts()
 	{
-		return _products;
+		if (_eventProducts.isEmpty())
+		{
+			return _products;
+		}
+		
+		final List<LimitShopProductHolder> all = new ArrayList<>(_products);
+		for (List<LimitShopProductHolder> eventList : _eventProducts.values())
+		{
+			all.addAll(eventList);
+		}
+		return all;
 	}
 	
 	/**

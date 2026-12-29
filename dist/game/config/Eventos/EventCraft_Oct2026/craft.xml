@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list enabled="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../data/xsd/LimitShop.xsd">
+	<!-- Event Craft Oct 2026 (3 recipes) - migrated from LimitShopCraft.xml -->
+	<product id="426102802" category="6"> <!-- Spirit Ruler Agathion Pack (Time-limited) -->
+		<ingredient id="92314" count="875" />
+		<production id="106222" count="1" chance="25" id2="92314" count2="40" chance2="75" />
+	</product>
+	<product id="426102837" category="6"> <!-- Summon Coupon: Legendary Tempest Doll -->
+		<ingredient id="92314" count="1" />
+		<production id="106675" count="1" chance="1" id2="106674" count2="1" chance2="4" id3="106673" count3="1" chance3="15" id4="106820" count4="1" chance4="30" id5="107028" count5="1" chance5="50" accountBuyLimit="1" />
+	</product>
+	<product id="426102842" category="6"> <!-- Higher-rate Summon Coupon: Tempest Doll (Common - Heroic) - 11-time (Time-limited) -->
+		<ingredient id="107028" count="10" />
+		<ingredient id="57" count="2000000" />
+		<production id="106820" count="1" chance="100" />
+	</product>
+</list>

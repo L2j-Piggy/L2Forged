@@ -26,8 +26,10 @@ import java.sql.PreparedStatement;
 import java.sql.SQLException;
 import java.time.Duration;
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 import java.time.ZoneId;
 import java.time.format.DateTimeFormatter;
+import java.time.format.DateTimeParseException;
 import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.Date;
@@ -44,9 +46,11 @@ import org.w3c.dom.Node;
 import org.l2jmobius.commons.database.DatabaseFactory;
 import org.l2jmobius.commons.threads.ThreadPool;
 import org.l2jmobius.commons.time.TimeUtil;
+import org.l2jmobius.commons.util.ConfigReader;
 import org.l2jmobius.commons.util.IXmlReader;
 import org.l2jmobius.gameserver.data.sql.AnnouncementsTable;
 import org.l2jmobius.gameserver.data.xml.ItemData;
+import org.l2jmobius.gameserver.data.xml.LimitShopCraftData;
 import org.l2jmobius.gameserver.data.xml.NpcData;
 import org.l2jmobius.gameserver.entity.Location;
 import org.l2jmobius.gameserver.entity.World;
@@ -71,6 +75,8 @@ import org.l2jmobius.gameserver.mechanics.events.listeners.ConsumerEventListener
 public class LongTimeEvent extends Script
 {
 	private static final DateTimeFormatter DATE_FORMAT = DateTimeFormatter.ofPattern("dd MM yyyy", Locale.US);
+	private static final DateTimeFormatter INI_DATE_FORMAT = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm");
+	private static final String EVENT_CONFIG_DIR = "./config/Eventos/";
 	
 	protected String _eventName;
 	protected Date _startDate = null;
@@ -80,6 +86,16 @@ public class LongTimeEvent extends Script
 	protected boolean _initialized = false;
 	protected boolean _active = false;
 	protected boolean _enableShrines = false;
+	protected boolean _hasIniOverride = false;
+	protected boolean _iniEnabled = false;
+	protected boolean _iniUseDateWindow = false;
+	protected boolean _disabledByIni = false;
+	protected boolean _destroyItemsOnEndEnabled = true;
+	protected Boolean _iniEnableShrines = null;
+	protected Date _iniStartDate = null;
+	protected Date _iniEndDate = null;
+	protected String _iniMessageOnEnter = null;
+	protected String _iniMessageOnEnd = null;
 	
 	// Messages
 	protected String _onEnterMsg = "";
@@ -119,7 +135,16 @@ public class LongTimeEvent extends Script
 	{
 		loadConfig();
 		
-		if ((_startDate != null) && (_endDate != null))
+		if (_disabledByIni)
+		{
+			if (_destroyItemsOnEndEnabled)
+			{
+				destroyItemsOnEnd();
+				clearVariablesOnEnd();
+			}
+			LOGGER.info("Event " + _eventName + " disabled via config/Eventos/" + getName() + ".ini");
+		}
+		else if ((_startDate != null) && (_endDate != null))
 		{
 			final Date now = new Date();
 			if (isWithinRange(now))
@@ -136,7 +161,10 @@ public class LongTimeEvent extends Script
 			else
 			{
 				// Destroy items that must exist only on event period.
-				destroyItemsOnEnd();
+				if (_destroyItemsOnEndEnabled)
+				{
+					destroyItemsOnEnd();
+				}
 				// Clear leftover player variables from a previous run of this event.
 				clearVariablesOnEnd();
 				LOGGER.info("Event " + _eventName + " has passed... Ignored ");
@@ -220,10 +248,81 @@ public class LongTimeEvent extends Script
 	}
 	
 	/**
+	 * Loads optional per-event overrides from {@code ./config/Eventos/<EventName>/<EventName>.ini}
+	 * or {@code ./config/Eventos/<EventName>.ini}.
+	 */
+	private void loadIniConfig()
+	{
+		File iniFile = new File(EVENT_CONFIG_DIR + getName() + "/" + getName() + ".ini");
+		if (!iniFile.exists())
+		{
+			iniFile = new File(EVENT_CONFIG_DIR + getName() + ".ini");
+		}
+		if (!iniFile.exists())
+		{
+			return;
+		}
+		
+		final ConfigReader config = new ConfigReader(iniFile.getPath());
+		_hasIniOverride = true;
+		_iniEnabled = config.getBoolean("Enabled", false);
+		_iniUseDateWindow = config.getBoolean("UseDateWindow", false);
+		_destroyItemsOnEndEnabled = config.getBoolean("DestroyItemsOnEnd", false);
+		
+		final String shrinesValue = config.getString("EnableShrines", "").trim();
+		if (!shrinesValue.isEmpty())
+		{
+			_iniEnableShrines = Boolean.parseBoolean(shrinesValue);
+		}
+		
+		final String enterMsg = config.getString("MessageOnEnter", "").trim();
+		if (!enterMsg.isEmpty())
+		{
+			_iniMessageOnEnter = enterMsg;
+		}
+		
+		final String endMsg = config.getString("MessageOnEnd", "").trim();
+		if (!endMsg.isEmpty())
+		{
+			_iniMessageOnEnd = endMsg;
+		}
+		
+		if (_iniEnabled && _iniUseDateWindow)
+		{
+			final String startStr = config.getString("StartDate", "").trim();
+			final String endStr = config.getString("EndDate", "").trim();
+			try
+			{
+				if (!startStr.isEmpty() && !endStr.isEmpty())
+				{
+					final LocalDateTime startLdt = LocalDateTime.parse(startStr, INI_DATE_FORMAT);
+					final LocalDateTime endLdt = LocalDateTime.parse(endStr, INI_DATE_FORMAT);
+					final Date start = Date.from(startLdt.atZone(ZoneId.systemDefault()).toInstant());
+					final Date end = Date.from(endLdt.atZone(ZoneId.systemDefault()).toInstant());
+					if (start.before(end))
+					{
+						_iniStartDate = start;
+						_iniEndDate = end;
+					}
+					else
+					{
+						LOGGER.warning(getName() + " event: StartDate must be before EndDate in " + iniFile.getPath());
+					}
+				}
+			}
+			catch (DateTimeParseException e)
+			{
+				LOGGER.warning(getName() + " event: Invalid StartDate/EndDate format in " + iniFile.getPath() + " (expected yyyy-MM-dd HH:mm): " + e.getMessage());
+			}
+		}
+	}
+	
+	/**
 	 * Loads the active and drop periods, shrine settings, drops, spawns, messages and destroy-on-end items from the XML config.
 	 */
 	private void loadConfig()
 	{
+		loadIniConfig();
 		new IXmlReader()
 		{
 			@Override
@@ -306,14 +405,82 @@ public class LongTimeEvent extends Script
 				}
 				
 				// Check that drop period is inside active period.
-				if (((_dropStartDate != null) && _dropStartDate.before(_startDate)) || ((_dropEndDate != null) && _dropEndDate.after(_endDate)))
+				if (!_hasIniOverride)
 				{
-					throw new NullPointerException("WARNING!!! " + getName() + " event: drop period must be within the active period");
+					if (((_dropStartDate != null) && _dropStartDate.before(_startDate)) || ((_dropEndDate != null) && _dropEndDate.after(_endDate)))
+					{
+						throw new NullPointerException("WARNING!!! " + getName() + " event: drop period must be within the active period");
+					}
+					
+					if (!isValidPeriod())
+					{
+						throw new NullPointerException("WARNING!!! " + getName() + " event: illegal event period");
+					}
 				}
-				
-				if (!isValidPeriod())
+				else
 				{
-					throw new NullPointerException("WARNING!!! " + getName() + " event: illegal event period");
+					if (!_iniEnabled)
+					{
+						_disabledByIni = true;
+						_startDate = null;
+						_endDate = null;
+						_dropStartDate = null;
+						_dropEndDate = null;
+						if (_destroyItemsOnEndEnabled)
+						{
+							for (Node n = document.getDocumentElement().getFirstChild(); n != null; n = n.getNextSibling())
+							{
+								if (n.getNodeName().equalsIgnoreCase("destroyItemsOnEnd"))
+								{
+									for (Node d = n.getFirstChild(); d != null; d = d.getNextSibling())
+									{
+										if (d.getNodeName().equalsIgnoreCase("item"))
+										{
+											try
+											{
+												final int itemId = Integer.parseInt(d.getAttributes().getNamedItem("id").getNodeValue());
+												if (ItemData.getInstance().getTemplate(itemId) != null)
+												{
+													_destroyItemsOnEnd.add(itemId);
+												}
+											}
+											catch (NumberFormatException nfe)
+											{
+												LOGGER.warning("Wrong number format in config.xml destroyItemsOnEnd block for " + getName() + " event");
+											}
+										}
+									}
+								}
+							}
+						}
+						return;
+					}
+					
+					if (_iniUseDateWindow && (_iniStartDate != null) && (_iniEndDate != null))
+					{
+						_startDate = _iniStartDate;
+						_endDate = _iniEndDate;
+						_dropStartDate = _startDate;
+						_dropEndDate = _endDate;
+					}
+					else if (!_iniUseDateWindow)
+					{
+						final long nowMs = System.currentTimeMillis();
+						_startDate = new Date(nowMs - 1000L);
+						_endDate = new Date(nowMs + 315360000000L);
+						_dropStartDate = _startDate;
+						_dropEndDate = _endDate;
+					}
+					
+					if (_iniEnableShrines != null)
+					{
+						_enableShrines = _iniEnableShrines;
+					}
+					
+					if (!isValidPeriod())
+					{
+						throw new NullPointerException("WARNING!!! " + getName() + " event: illegal event period");
+					}
 				}
 				
 				final Date today = new Date();
@@ -440,36 +607,49 @@ public class LongTimeEvent extends Script
 					}
 				}
 				
-				// Load destroy item list at all times.
-				for (Node n = document.getDocumentElement().getFirstChild(); n != null; n = n.getNextSibling())
+				// Apply optional message overrides from config/Eventos/<EventName>.ini.
+				if (_iniMessageOnEnter != null)
 				{
-					if (n.getNodeName().equalsIgnoreCase("destroyItemsOnEnd"))
+					_onEnterMsg = _iniMessageOnEnter;
+				}
+				if (_iniMessageOnEnd != null)
+				{
+					_endMsg = _iniMessageOnEnd;
+				}
+				
+				// Load destroy item list at all times (unless disabled via .ini).
+				if (_destroyItemsOnEndEnabled)
+				{
+					for (Node n = document.getDocumentElement().getFirstChild(); n != null; n = n.getNextSibling())
 					{
-						final long endtime = _endDate.getTime();
-						for (Node d = n.getFirstChild(); d != null; d = d.getNextSibling())
+						if (n.getNodeName().equalsIgnoreCase("destroyItemsOnEnd"))
 						{
-							if (d.getNodeName().equalsIgnoreCase("item"))
+							final long endtime = _endDate.getTime();
+							for (Node d = n.getFirstChild(); d != null; d = d.getNextSibling())
 							{
-								try
+								if (d.getNodeName().equalsIgnoreCase("item"))
 								{
-									final int itemId = Integer.parseInt(d.getAttributes().getNamedItem("id").getNodeValue());
-									if (ItemData.getInstance().getTemplate(itemId) == null)
+									try
 									{
-										LOGGER.warning(getName() + " event: Item " + itemId + " does not exist.");
-										continue;
+										final int itemId = Integer.parseInt(d.getAttributes().getNamedItem("id").getNodeValue());
+										if (ItemData.getInstance().getTemplate(itemId) == null)
+										{
+											LOGGER.warning(getName() + " event: Item " + itemId + " does not exist.");
+											continue;
+										}
+										
+										_destroyItemsOnEnd.add(itemId);
+										
+										// Add item deletion info to manager.
+										if (endtime > System.currentTimeMillis())
+										{
+											ItemDeletionInfoManager.getInstance().addItemDate(itemId, (int) (endtime / 1000));
+										}
 									}
-									
-									_destroyItemsOnEnd.add(itemId);
-									
-									// Add item deletion info to manager.
-									if (endtime > System.currentTimeMillis())
+									catch (NumberFormatException nfe)
 									{
-										ItemDeletionInfoManager.getInstance().addItemDate(itemId, (int) (endtime / 1000));
+										LOGGER.warning("Wrong number format in config.xml destroyItemsOnEnd block for " + getName() + " event");
 									}
-								}
-								catch (NumberFormatException nfe)
-								{
-									LOGGER.warning("Wrong number format in config.xml destroyItemsOnEnd block for " + getName() + " event");
 								}
 							}
 						}
@@ -520,6 +700,9 @@ public class LongTimeEvent extends Script
 		{
 			EventShrineManager.getInstance().setEnabled(true);
 		}
+		
+		// Register optional event-specific Special Craft recipes.
+		LimitShopCraftData.getInstance().registerEventCrafts(getName(), "config/Eventos/" + getName() + "/craft.xml");
 		
 		// Event enter announcement.
 		if (!_onEnterMsg.isEmpty())
@@ -587,6 +770,9 @@ public class LongTimeEvent extends Script
 		// Stop event drops.
 		EventDropManager.getInstance().removeDrops(this);
 		
+		// Unregister optional event-specific Special Craft recipes.
+		LimitShopCraftData.getInstance().unregisterEventCrafts(getName());
+		
 		// Disable town shrines.
 		if (_enableShrines)
 		{
@@ -594,7 +780,10 @@ public class LongTimeEvent extends Script
 		}
 		
 		// Destroy items that must exist only on event period.
-		destroyItemsOnEnd();
+		if (_destroyItemsOnEndEnabled)
+		{
+			destroyItemsOnEnd();
+		}
 		
 		// Clear player variables set during this event, so they don't carry over to the next run.
 		clearVariablesOnEnd();

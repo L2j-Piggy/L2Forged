@@ -952,7 +952,7 @@
 		<set name="is_freightable" val="true" />
 		<set name="enchant_enabled" val="true" />
 		<skills>
-			<skill id="50293" level="2" /> <!-- Blessed Talisman of Speed -->
+			<skill id="50293" level="2" type="ON_ENCHANT" type_value="0" /> <!-- Blessed Talisman of Speed -->
 			<skill id="50293" level="4" type="ON_ENCHANT" type_value="1" /> <!-- +1 Blessed Talisman of Speed -->
 			<skill id="50293" level="6" type="ON_ENCHANT" type_value="2" /> <!-- +2 Blessed Talisman of Speed -->
 			<skill id="50293" level="8" type="ON_ENCHANT" type_value="3" /> <!-- +3 Blessed Talisman of Speed -->
@@ -979,7 +979,7 @@
 		<set name="is_freightable" val="true" />
 		<set name="enchant_enabled" val="true" />
 		<skills>
-			<skill id="50193" level="2" /> <!-- Blessed Talisman of Eva -->
+			<skill id="50193" level="2" type="ON_ENCHANT" type_value="0" /> <!-- Blessed Talisman of Eva -->
 			<skill id="50193" level="4" type="ON_ENCHANT" type_value="1" /> <!-- +1 Blessed Talisman of Eva -->
 			<skill id="50193" level="6" type="ON_ENCHANT" type_value="2" /> <!-- +2 Blessed Talisman of Eva -->
 			<skill id="50193" level="8" type="ON_ENCHANT" type_value="3" /> <!-- +3 Blessed Talisman of Eva -->

@@ -71,7 +71,7 @@ public class SecretShop extends LongTimeEvent implements IXmlReader
 	@Override
 	public void load()
 	{
-		parseDatapackFile("data/scripts/events/SecretShop/SecretShop.xml");
+		parseDatapackFile("config/Eventos/SecretShop/SecretShop.xml");
 		_initialized = true;
 	}
 	

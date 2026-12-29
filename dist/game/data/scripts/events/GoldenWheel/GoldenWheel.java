@@ -103,7 +103,7 @@ public class GoldenWheel extends LongTimeEvent implements IXmlReader
 	@Override
 	public synchronized void load()
 	{
-		parseDatapackFile("data/scripts/events/GoldenWheel/rewards.xml");
+		parseDatapackFile("config/Eventos/GoldenWheel/rewards.xml");
 	}
 	
 	/**

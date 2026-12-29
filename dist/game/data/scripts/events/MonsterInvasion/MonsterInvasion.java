@@ -20,9 +20,12 @@
  */
 package events.MonsterInvasion;
 
+import java.io.File;
 import java.time.LocalDate;
 import java.time.LocalTime;
 import java.util.ArrayList;
+import java.util.Collections;
+import java.util.EnumMap;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
@@ -35,11 +38,15 @@ import java.util.logging.Logger;
 import org.l2jmobius.commons.threads.ThreadPool;
 import org.l2jmobius.commons.util.ConfigReader;
 import org.l2jmobius.commons.util.Rnd;
+import org.l2jmobius.gameserver.data.xml.SpawnData;
 import org.l2jmobius.gameserver.entity.Location;
 import org.l2jmobius.gameserver.entity.World;
 import org.l2jmobius.gameserver.entity.actor.Npc;
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.item.enums.ItemProcessType;
+import org.l2jmobius.gameserver.entity.spawns.NpcSpawnTemplate;
+import org.l2jmobius.gameserver.entity.spawns.SpawnGroup;
+import org.l2jmobius.gameserver.entity.spawns.SpawnTemplate;
 import org.l2jmobius.gameserver.handler.AdminCommandHandler;
 import org.l2jmobius.gameserver.handler.IAdminCommandHandler;
 import org.l2jmobius.gameserver.mechanics.events.EventType;
@@ -54,12 +61,12 @@ import org.l2jmobius.gameserver.network.serverpackets.PopupEventHud;
 
 /**
  * Monster Invasion event covering Abandoned Coal Mines, Tayga Camp, Shifting Mirage, and Legion of Darkness invasions.<br>
- * Configured via {@code ./config/Custom/MonsterInvasion.ini}.
+ * Configured via {@code ./config/Eventos/MonsterInvasion.ini}.
  */
 public class MonsterInvasion extends Script implements IAdminCommandHandler
 {
 	private static final Logger LOGGER = Logger.getLogger(MonsterInvasion.class.getName());
-	private static final String CONFIG_FILE = "./config/Custom/MonsterInvasion.ini";
+	private static final String CONFIG_FILE = "./config/Eventos/MonsterInvasion.ini";
 	private static final String[] ADMIN_COMMANDS =
 	{
 		"admin_monster_invasion"
@@ -231,7 +238,9 @@ public class MonsterInvasion extends Script implements IAdminCommandHandler
 			PopupEventHud.LEGION_OF_DARKNESS_INVASION_ABANDONED_COAL_MINES,
 			NpcStringId.BROKEN_HAMMER_S_VANGUARD_HAS_INVADED_THE_ABANDONED_COAL_MINES,
 			NpcStringId.THE_LEGION_OF_DARKNESS_HAS_APPEARED_IN_THE_ABANDONED_COAL_MINES,
-			new Location(138620, -169457, -1544),
+			new Location(148866, -175827, -1520),
+			"AbandonedCoalMinesDepths.xml",
+			"AbandonedCoalMinesDepths_npcs",
 			COAL_MINES_MINIONS,
 			COAL_MINES_MID_BOSSES,
 			COAL_MINES_FINAL_BOSSES),
@@ -242,6 +251,8 @@ public class MonsterInvasion extends Script implements IAdminCommandHandler
 			NpcStringId.THE_VALIANT_OL_MAHUM_S_ALLIANCE_HAS_INVADED_THE_TAYGA_CAMP,
 			NpcStringId.THE_LEGION_OF_DARKNESS_HAS_APPEARED_IN_THE_TAYGA_CAMP,
 			new Location(-53536, 140535, -2856),
+			"TaygaCamp.xml",
+			null,
 			TAYGA_MINIONS,
 			TAYGA_MID_BOSSES,
 			TAYGA_FINAL_BOSSES),
@@ -252,6 +263,8 @@ public class MonsterInvasion extends Script implements IAdminCommandHandler
 			NpcStringId.THE_MONSTER_INVASION_STARTS_IN_THE_SHIFTING_MIRAGE,
 			null,
 			new Location(-36037, 184767, -3936),
+			"ShiftingMirage.xml",
+			null,
 			MIRAGE_MINIONS,
 			MIRAGE_MID_BOSSES,
 			MIRAGE_FINAL_BOSSES);
@@ -262,11 +275,13 @@ public class MonsterInvasion extends Script implements IAdminCommandHandler
 		final NpcStringId startMessage;
 		final NpcStringId lodMessage;
 		final Location anchor;
+		final String spawnFileName;
+		final String excludedSpawnName;
 		final int[] minions;
 		final int[] midBosses;
 		final int[] finalBosses;
 		
-		InvasionZone(String displayName, int hudId, int lodHudId, NpcStringId startMessage, NpcStringId lodMessage, Location anchor, int[] minions, int[] midBosses, int[] finalBosses)
+		InvasionZone(String displayName, int hudId, int lodHudId, NpcStringId startMessage, NpcStringId lodMessage, Location anchor, String spawnFileName, String excludedSpawnName, int[] minions, int[] midBosses, int[] finalBosses)
 		{
 			this.displayName = displayName;
 			this.hudId = hudId;
@@ -274,9 +289,19 @@ public class MonsterInvasion extends Script implements IAdminCommandHandler
 			this.startMessage = startMessage;
 			this.lodMessage = lodMessage;
 			this.anchor = anchor;
+			this.spawnFileName = spawnFileName;
+			this.excludedSpawnName = excludedSpawnName;
 			this.minions = minions;
 			this.midBosses = midBosses;
 			this.finalBosses = finalBosses;
+		}
+	}
+	
+	private record SpawnPoint(NpcSpawnTemplate territoryEntry, Location fixedLocation)
+	{
+		Location nextLocation()
+		{
+			return (territoryEntry != null) ? territoryEntry.getSpawnLocation() : fixedLocation;
 		}
 	}
 	
@@ -323,6 +348,8 @@ public class MonsterInvasion extends Script implements IAdminCommandHandler
 	private final Set<Npc> _activeLoDBosses = ConcurrentHashMap.newKeySet();
 	private final Set<Npc> _activeSupplies = ConcurrentHashMap.newKeySet();
 	private final Set<Integer> _claimedSupplyPlayers = ConcurrentHashMap.newKeySet();
+	private final Map<InvasionZone, List<SpawnPoint>> _zoneSpawnCache = new EnumMap<>(InvasionZone.class);
+	private final Map<InvasionZone, List<SpawnPoint>> _zoneSpawnDeck = new EnumMap<>(InvasionZone.class);
 	
 	private ScheduledFuture<?> _schedulerTask;
 	private ScheduledFuture<?> _endTask;
@@ -456,6 +483,7 @@ public class MonsterInvasion extends Script implements IAdminCommandHandler
 		_midBossKills = 0;
 		_midBossesSpawned = 0;
 		_claimedSupplyPlayers.clear();
+		_zoneSpawnDeck.remove(zone);
 		
 		World.broadcastToAllOnlinePlayers(new PopupEventHud(zone.hudId, true));
 		World.broadcastToAllOnlinePlayers(new ExShowScreenMessage(zone.startMessage, ExShowScreenMessage.TOP_CENTER, 10000, true));
@@ -505,11 +533,11 @@ public class MonsterInvasion extends Script implements IAdminCommandHandler
 		World.broadcastToAllOnlinePlayers(new PopupEventHud(zone.lodHudId, true));
 		World.broadcastToAllOnlinePlayers(new ExShowScreenMessage(zone.lodMessage, ExShowScreenMessage.TOP_CENTER, 10000, true));
 		
-		final Location anchor = zone.anchor;
+		_zoneSpawnDeck.remove(zone);
 		for (int i = 0; i < Math.min(12, _minionWaveSize); i++)
 		{
 			final int minionId = LOD_MINIONS[Rnd.get(LOD_MINIONS.length)];
-			final Npc npc = spawnNear(minionId, anchor, 320, 0);
+			final Npc npc = spawnInZone(minionId, zone, 0);
 			if (npc != null)
 			{
 				_activeLoDMinions.add(npc);
@@ -517,16 +545,18 @@ public class MonsterInvasion extends Script implements IAdminCommandHandler
 		}
 		
 		final int midBossId = LOD_MID_BOSSES[Rnd.get(LOD_MID_BOSSES.length)];
-		final Npc midBoss = spawnNear(midBossId, anchor, 160, 0);
+		final Npc midBoss = spawnInZone(midBossId, zone, 0);
 		if (midBoss != null)
 		{
 			_activeLoDBosses.add(midBoss);
+			LOGGER.info("MonsterInvasion: Spawned LoD mid-boss " + midBoss.getName() + " at " + midBoss.getX() + "," + midBoss.getY() + "," + midBoss.getZ() + ".");
 		}
 		
-		final Npc warchief = spawnNear(LOD_WARCHIEF, anchor, 120, 0);
+		final Npc warchief = spawnInZone(LOD_WARCHIEF, zone, 0);
 		if (warchief != null)
 		{
 			_activeLoDBosses.add(warchief);
+			LOGGER.info("MonsterInvasion: Spawned LoD Warchief " + warchief.getName() + " at " + warchief.getX() + "," + warchief.getY() + "," + warchief.getZ() + ".");
 			World.broadcastToAllOnlinePlayers(new ExShowScreenMessage(NpcStringId.THE_LEGION_OF_DARKNESS_WARCHIEF_HAS_APPEARED, ExShowScreenMessage.TOP_CENTER, 8000, true));
 		}
 		
@@ -589,7 +619,7 @@ public class MonsterInvasion extends Script implements IAdminCommandHandler
 		for (int i = 0; i < toSpawn; i++)
 		{
 			final int minionId = zone.minions[Rnd.get(zone.minions.length)];
-			final Npc npc = spawnNear(minionId, zone.anchor, 350, 0);
+			final Npc npc = spawnInZone(minionId, zone, 0);
 			if (npc != null)
 			{
 				_activeMinions.add(npc);
@@ -604,6 +634,110 @@ public class MonsterInvasion extends Script implements IAdminCommandHandler
 			return;
 		}
 		spawnMinionWave(_currentZone);
+	}
+	
+	private synchronized List<SpawnPoint> getZoneSpawnPoints(InvasionZone zone)
+	{
+		final List<SpawnPoint> cached = _zoneSpawnCache.get(zone);
+		if (cached != null)
+		{
+			return cached;
+		}
+		
+		final List<SpawnPoint> points = new ArrayList<>();
+		final Set<String> seenFixed = new HashSet<>();
+		for (SpawnTemplate template : SpawnData.getInstance().getSpawns())
+		{
+			final File file = template.getFile();
+			if ((file == null) || !file.getName().equalsIgnoreCase(zone.spawnFileName))
+			{
+				continue;
+			}
+			if ((zone.excludedSpawnName != null) && zone.excludedSpawnName.equalsIgnoreCase(template.getName()))
+			{
+				continue;
+			}
+			
+			final boolean templateHasTerritories = !template.getTerritories().isEmpty();
+			for (SpawnGroup group : template.getGroups())
+			{
+				final List<NpcSpawnTemplate> spawns = group.getSpawns();
+				if (spawns.isEmpty())
+				{
+					continue;
+				}
+				
+				if (!group.getTerritories().isEmpty() || templateHasTerritories)
+				{
+					points.add(new SpawnPoint(spawns.get(0), null));
+				}
+				else
+				{
+					for (NpcSpawnTemplate entry : spawns)
+					{
+						final Location loc = entry.getSpawnLocation();
+						if ((loc == null) || ((loc.getX() == 0) && (loc.getY() == 0)))
+						{
+							continue;
+						}
+						
+						final String key = loc.getX() + "," + loc.getY() + "," + loc.getZ();
+						if (seenFixed.add(key))
+						{
+							points.add(new SpawnPoint(null, new Location(loc.getX(), loc.getY(), loc.getZ(), -1)));
+						}
+					}
+				}
+			}
+		}
+		
+		LOGGER.info("MonsterInvasion: Loaded " + points.size() + " spawn points for " + zone.displayName + " (" + zone.spawnFileName + ").");
+		_zoneSpawnCache.put(zone, points);
+		return points;
+	}
+	
+	private synchronized Location pickZoneLocation(InvasionZone zone)
+	{
+		final List<SpawnPoint> points = getZoneSpawnPoints(zone);
+		if (points.isEmpty())
+		{
+			return null;
+		}
+		
+		List<SpawnPoint> deck = _zoneSpawnDeck.get(zone);
+		if ((deck == null) || deck.isEmpty())
+		{
+			deck = new ArrayList<>(points);
+			Collections.shuffle(deck);
+			_zoneSpawnDeck.put(zone, deck);
+		}
+		
+		final SpawnPoint point = deck.remove(deck.size() - 1);
+		final Location loc = point.nextLocation();
+		if ((loc == null) || ((loc.getX() == 0) && (loc.getY() == 0)))
+		{
+			return null;
+		}
+		return loc;
+	}
+	
+	private synchronized void clearSpawnCache()
+	{
+		_zoneSpawnCache.clear();
+		_zoneSpawnDeck.clear();
+	}
+	
+	private Npc spawnInZone(int npcId, InvasionZone zone, long despawnMs)
+	{
+		final Location loc = pickZoneLocation(zone);
+		if (loc == null)
+		{
+			LOGGER.warning("MonsterInvasion: Falling back to anchor spawn for " + zone.displayName + " (npcId=" + npcId + ").");
+			return spawnNear(npcId, zone.anchor, 350, despawnMs);
+		}
+		
+		final int heading = (loc.getHeading() >= 0) ? loc.getHeading() : Rnd.get(65536);
+		return addSpawn(npcId, loc.getX(), loc.getY(), loc.getZ(), heading, false, despawnMs);
 	}
 	
 	private Npc spawnNear(int npcId, Location anchor, int radius, long despawnMs)
@@ -714,10 +848,11 @@ public class MonsterInvasion extends Script implements IAdminCommandHandler
 			_phase = InvasionPhase.MID_BOSS;
 			
 			final int midBossId = zone.midBosses[Rnd.get(zone.midBosses.length)];
-			final Npc midBoss = spawnNear(midBossId, zone.anchor, 160, 0);
+			final Npc midBoss = spawnInZone(midBossId, zone, 0);
 			if (midBoss != null)
 			{
 				_activeMidBosses.add(midBoss);
+				LOGGER.info("MonsterInvasion: Spawned mid-boss " + midBoss.getName() + " at " + midBoss.getX() + "," + midBoss.getY() + "," + midBoss.getZ() + ".");
 				World.broadcastToAllOnlinePlayers(new ExShowScreenMessage(midBoss.getName() + " has appeared in " + zone.displayName + "!", ExShowScreenMessage.TOP_CENTER, 8000, 0));
 			}
 		}
@@ -739,10 +874,11 @@ public class MonsterInvasion extends Script implements IAdminCommandHandler
 			_respawnTask = null;
 			
 			final int finalBossId = zone.finalBosses[Rnd.get(zone.finalBosses.length)];
-			final Npc finalBoss = spawnNear(finalBossId, zone.anchor, 120, 0);
+			final Npc finalBoss = spawnInZone(finalBossId, zone, 0);
 			if (finalBoss != null)
 			{
 				_activeFinalBosses.add(finalBoss);
+				LOGGER.info("MonsterInvasion: Spawned final boss " + finalBoss.getName() + " at " + finalBoss.getX() + "," + finalBoss.getY() + "," + finalBoss.getZ() + ".");
 				World.broadcastToAllOnlinePlayers(new ExShowScreenMessage("Final Boss " + finalBoss.getName() + " has appeared in " + zone.displayName + "!", ExShowScreenMessage.TOP_CENTER, 9000, 0));
 			}
 		}
@@ -896,12 +1032,15 @@ public class MonsterInvasion extends Script implements IAdminCommandHandler
 			case "reload":
 			{
 				loadConfig();
-				player.sendMessage("MonsterInvasion config reloaded (enabled=" + _enabled + ", hours=" + _scheduleHours + ").");
+				clearSpawnCache();
+				player.sendMessage("MonsterInvasion config and spawn cache reloaded (enabled=" + _enabled + ", hours=" + _scheduleHours + ").");
 				return true;
 			}
 			default:
 			{
-				player.sendMessage("MonsterInvasion: enabled=" + _enabled + ", phase=" + _phase + ", zone=" + (_currentZone != null ? _currentZone.displayName : "NONE") + ", minions=" + countAlive(_activeMinions) + ", midKills=" + _midBossKills + "/" + _midBossKillsForFinalBoss);
+				final InvasionZone zone = _currentZone;
+				final int spotCount = (zone != null) ? getZoneSpawnPoints(zone).size() : 0;
+				player.sendMessage("MonsterInvasion: enabled=" + _enabled + ", phase=" + _phase + ", zone=" + (zone != null ? zone.displayName : "NONE") + ", spots=" + spotCount + ", minions=" + countAlive(_activeMinions) + ", midKills=" + _midBossKills + "/" + _midBossKillsForFinalBoss);
 				player.sendMessage("Usage: //monster_invasion <status|start coal|tayga|mirage|rotate|lod|stop|reload>");
 				return true;
 			}
@@ -953,6 +1092,7 @@ public class MonsterInvasion extends Script implements IAdminCommandHandler
 		cancelTimer(_schedulerTask);
 		_schedulerTask = null;
 		stopInvasion(true);
+		clearSpawnCache();
 		AdminCommandHandler.getInstance().removeHandler(this);
 		super.unload();
 	}

@@ -15,3 +15,7 @@ dist/libs/Dashboard.jar
 dist/db_installer/DatabaseInstaller.jar
 # Made by the login server on first run. Private.
 dist/login/launcher-session.key
+# Local runtime configs & launchers.
+dist/game/config/ipconfig.xml
+dist/game/GameServer.bat
+dist/login/LoginServer.bat

@@ -76,7 +76,7 @@ public class BalthusFestival extends LongTimeEvent implements IXmlReader
 	@Override
 	public synchronized void load()
 	{
-		parseDatapackFile("data/scripts/events/BalthusFestival/rewards.xml");
+		parseDatapackFile("config/Eventos/BalthusFestival/rewards.xml");
 	}
 	
 	/**

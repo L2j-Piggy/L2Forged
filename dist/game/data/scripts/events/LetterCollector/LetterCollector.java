@@ -84,7 +84,7 @@ public class LetterCollector extends LongTimeEvent implements IXmlReader
 	@Override
 	public synchronized void load()
 	{
-		parseDatapackFile("data/scripts/events/LetterCollector/rewards.xml");
+		parseDatapackFile("config/Eventos/LetterCollector/rewards.xml");
 	}
 	
 	/**

@@ -2739,8 +2739,8 @@
 					<value level="16">340</value>
 					<value level="17">360</value>
 					<value level="18">395</value>
-					<value level="19">910</value>
-					<value level="20">410</value>
+					<value level="19">430</value>
+					<value level="20">480</value>
 					<value level="21">530</value>
 					<value level="22">600</value>
 				</amount>
@@ -2750,36 +2750,36 @@
 				<amount>
 					<value level="9">10</value>
 					<value level="10">12</value>
-					<value level="11">12</value>
-					<value level="12">15</value>
+					<value level="11">15</value>
+					<value level="12">17</value>
 					<value level="13">20</value>
 					<value level="14">40</value>
 					<value level="15">50</value>
-					<value level="16">50</value>
-					<value level="17">50</value>
-					<value level="18">50</value>
-					<value level="19">50</value>
-					<value level="20">50</value>
-					<value level="21">50</value>
-					<value level="22">60</value>
+					<value level="16">52</value>
+					<value level="17">55</value>
+					<value level="18">57</value>
+					<value level="19">60</value>
+					<value level="20">62</value>
+					<value level="21">65</value>
+					<value level="22">70</value>
 				</amount>
 			</effect>
 			<effect name="SpModify">
 				<amount>
 					<value level="9">10</value>
 					<value level="10">12</value>
-					<value level="11">12</value>
-					<value level="12">15</value>
+					<value level="11">15</value>
+					<value level="12">17</value>
 					<value level="13">20</value>
 					<value level="14">40</value>
 					<value level="15">50</value>
-					<value level="16">50</value>
-					<value level="17">50</value>
-					<value level="18">50</value>
-					<value level="19">50</value>
-					<value level="20">50</value>
-					<value level="21">50</value>
-					<value level="22">60</value>
+					<value level="16">52</value>
+					<value level="17">55</value>
+					<value level="18">57</value>
+					<value level="19">60</value>
+					<value level="20">62</value>
+					<value level="21">65</value>
+					<value level="22">70</value>
 				</amount>
 			</effect>
 			<effect name="PvpDamageBonus">

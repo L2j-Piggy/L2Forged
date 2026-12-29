@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<event name="Event Craft Nov 2026" active="01 01 2020-02 01 2020" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/eventConfig.xsd">
+	<messages>
+		<add type="onEnd" text="Event Craft Nov 2026: Event end!" />
+		<add type="onEnter" text="Event Craft Nov 2026: Event ongoing!" />
+	</messages>
+</event>

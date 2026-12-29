@@ -1034,7 +1034,7 @@
 		<set name="is_freightable" val="true" />
 		<set name="enchant_enabled" val="true" />
 		<skills>
-			<skill id="50352" level="1" /> <!-- Talisman of Authority -->
+			<skill id="50352" level="1" type="ON_ENCHANT" type_value="0" /> <!-- Talisman of Authority -->
 			<skill id="50352" level="3" type="ON_ENCHANT" type_value="1" /> <!-- +1 Talisman of Authority -->
 			<skill id="50352" level="5" type="ON_ENCHANT" type_value="2" /> <!-- +2 Talisman of Authority -->
 			<skill id="50352" level="7" type="ON_ENCHANT" type_value="3" /> <!-- +3 Talisman of Authority -->

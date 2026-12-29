@@ -942,7 +942,7 @@
 		<set name="is_freightable" val="true" />
 		<set name="is_stackable" val="true" />
 		<skills>
-			<skill id="18024" level="31" /> <!-- Venir's Transcendent Talisman -->
+			<skill id="18024" level="31" type="ON_ENCHANT" type_value="0" /> <!-- Venir's Transcendent Talisman -->
 			<skill id="18024" level="32" type="ON_ENCHANT" type_value="1" /> <!-- +1 Venir's Transcendent Talisman -->
 			<skill id="18024" level="33" type="ON_ENCHANT" type_value="2" /> <!-- +2 Venir's Transcendent Talisman -->
 			<skill id="18024" level="34" type="ON_ENCHANT" type_value="3" /> <!-- +3 Venir's Transcendent Talisman -->

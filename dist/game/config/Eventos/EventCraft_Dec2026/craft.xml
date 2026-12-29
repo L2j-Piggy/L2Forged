@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list enabled="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../data/xsd/LimitShop.xsd">
+	<!-- Event Craft Dec 2026 (13 recipes) - migrated from LimitShopCraft.xml -->
+	<product id="426120301" category="6"> <!-- Package: Fire Spirit King Ignis -->
+		<ingredient id="92314" count="1500" />
+		<production id="105023" count="1" chance="10" id2="92314" count2="75" chance2="90" accountBuyLimit="5" />
+	</product>
+	<product id="426120302" category="6"> <!-- Package: Water Spirit Queen Nebula -->
+		<ingredient id="92314" count="1500" />
+		<production id="105024" count="1" chance="10" id2="92314" count2="75" chance2="90" accountBuyLimit="5" />
+	</product>
+	<product id="426120303" category="6"> <!-- Package: Wind Spirit King Procella -->
+		<ingredient id="92314" count="1500" />
+		<production id="105025" count="1" chance="10" id2="92314" count2="75" chance2="90" accountBuyLimit="5" />
+	</product>
+	<product id="426120304" category="6"> <!-- Package: Earth Spirit King Petram -->
+		<ingredient id="92314" count="1500" />
+		<production id="105026" count="1" chance="10" id2="92314" count2="75" chance2="90" accountBuyLimit="5" />
+	</product>
+	<product id="426120305" category="6"> <!-- Package: Light Spirit Queen Rumiel -->
+		<ingredient id="92314" count="1500" />
+		<production id="106221" count="1" chance="10" id2="92314" count2="75" chance2="90" accountBuyLimit="5" />
+	</product>
+	<product id="426120329" category="6"> <!-- Package: Agathion Valakas -->
+		<ingredient id="92314" count="1900" />
+		<production id="99954" count="1" chance="25" id2="92314" count2="70" chance2="75" />
+	</product>
+	<product id="426120317" category="6"> <!-- Heroic Doll Summon Coupon - Ferion -->
+		<ingredient id="92314" count="1250" />
+		<production id="101393" count="1" chance="25" id2="105908" count2="1" chance2="75" />
+	</product>
+	<product id="426120318" category="6"> <!-- Heroic Doll Summon Coupon - Andreas van Halter -->
+		<ingredient id="92314" count="1000" />
+		<production id="100936" count="1" chance="25" id2="105909" count2="1" chance2="75" />
+	</product>
+	<product id="426120319" category="6"> <!-- Heroic Doll Summon Coupon - Kelbim -->
+		<ingredient id="92314" count="1000" />
+		<production id="100937" count="1" chance="25" id2="105910" count2="1" chance2="75" />
+	</product>
+	<product id="426120320" category="6"> <!-- Summon Coupon: Doll (Legendary) - 1-time (Time-limited) -->
+		<ingredient id="92314" count="1000" />
+		<production id="105674" count="1" chance="25" id2="105911" count2="1" chance2="75" />
+	</product>
+	<product id="426120341" category="6"> <!-- Challenge Pack: Heroic Ferion Doll (Time-limited) -->
+		<ingredient id="92314" count="500" />
+		<production id="106870" count="1" chance="100" accountBuyLimit="3" />
+	</product>
+	<product id="426120342" category="6"> <!-- Challenge Pack: Heroic Andreas van Halter Doll (Time-limited) -->
+		<ingredient id="92314" count="500" />
+		<production id="106871" count="1" chance="100" accountBuyLimit="3" />
+	</product>
+	<product id="426120343" category="6"> <!-- Challenge Pack: Heroic Kelbim Doll (Time-limited) -->
+		<ingredient id="92314" count="500" />
+		<production id="106872" count="1" chance="100" accountBuyLimit="3" />
+	</product>
+</list>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="rewards.xsd">
+	<configuration>
+		<param name="guaranteeRoll" value="100" />
+		<param name="showProbability" value="false" />
+	</configuration>
+	<rewards>
+		<!-- MINIMAL CHANCE VALUE IS 0.000001 -->
+		<!-- Veruti's Game (UR: 0.50%, SR: 9.50%, R: 90.00% -> Total: 100.00%) -->
+		<reward rank="RANK_UR">
+			<item id="106257" count="1" chance="0.05" /> <!-- Package: Dragon Weapon Pack Coupon (Time-limited) Sealed -->
+			<item id="104582" count="1" chance="0.05" /> <!-- Immortal Ring -->
+			<item id="106319" count="1" chance="0.05" /> <!-- Transcendent Talisman of Hellbound -->
+			<item id="107047" count="1" chance="0.10" /> <!-- Spirit Ruler Agathion Coupon (Time-limited) Sealed -->
+			<item id="107048" count="1" chance="0.10" /> <!-- Transcendent Equipment Pack (Time-limited) Sealed -->
+			<item id="105035" count="1" chance="0.15" /> <!-- Package: Giran Seal (10,000 pcs.) Sealed -->
+		</reward>
+		<reward rank="RANK_SR">
+			<item id="93739" count="1" chance="0.30" /> <!-- Package: Giran Seal (1000 pcs.) Sealed -->
+			<item id="94329" count="1" chance="0.50" /> <!-- Package: Giran Seal (500 pcs.) Sealed -->
+			<item id="107062" count="3" chance="0.20" /> <!-- Legendary Doll Challenge Coupon (Time-limited) Sealed -->
+			<item id="107062" count="1" chance="0.50" /> <!-- Legendary Doll Challenge Coupon (Time-limited) Sealed -->
+			<item id="106759" count="1" chance="0.30" /> <!-- Rare Armor Pack (from +6) (Time-limited) Sealed -->
+			<item id="98136" count="1" chance="0.50" /> <!-- Aden Essence -->
+			<item id="101809" count="1" chance="0.60" /> <!-- Stable Scroll: Enchant Weapon -->
+			<item id="101810" count="1" chance="0.60" /> <!-- Stable Scroll: Enchant Armor -->
+			<item id="107049" count="1" chance="0.30" /> <!-- Package: Selected Jewel Coupon (5000 pcs.) (Time-limited) Sealed -->
+			<item id="103321" count="1" chance="0.60" /> <!-- Package: Selected Jewel Coupon (2000 pcs.) (Time-limited) Sealed -->
+			<item id="98040" count="1" chance="0.60" /> <!-- Transcendent Upgrade Stone Sealed -->
+			<item id="103234" count="1" chance="1.50" /> <!-- Package: Giran Seal (100 pcs.) Sealed -->
+			<item id="107053" count="1" chance="1.00" /> <!-- Package: Peculiar Ticket (10 pcs.) (Time-limited) Sealed -->
+			<item id="106756" count="1" chance="2.00" /> <!-- Peculiar Ticket (Time-limited) Sealed -->
+		</reward>
+		<reward rank="RANK_R">
+			<item id="101531" count="1" chance="6.00" /> <!-- Greater Upgrade Stone Sealed -->
+			<item id="94186" count="1" chance="7.00" /> <!-- Augmenting Stone: Weapon -->
+			<item id="94188" count="1" chance="7.00" /> <!-- Augmenting Stone: Armor -->
+			<item id="94423" count="1" chance="7.00" /> <!-- Augmenting Stone: Accessory -->
+			<item id="97787" count="1" chance="7.00" /> <!-- Augmenting Stone: Special Equipment -->
+			<item id="97597" count="500" chance="4.00" /> <!-- Selected Jewel Coupon Sealed -->
+			<item id="97597" count="100" chance="8.00" /> <!-- Selected Jewel Coupon Sealed -->
+			<item id="97597" count="50" chance="12.00" /> <!-- Selected Jewel Coupon Sealed -->
+			<item id="95803" count="1" chance="8.00" /> <!-- Hardin's Soul Crystal Lv. 1 -->
+			<item id="92314" count="5" chance="10.00" /> <!-- Giran Seal -->
+			<item id="92314" count="2" chance="14.00" /> <!-- Giran Seal -->
+		</reward>
+	</rewards>
+	<!-- Currency count sends from server side, it can be var or donate items. -->
+	<!-- You can change send count in UniqueGachaManager by method getCurrencyCount (Player player) -->
+	<roll currencyItemId="91663"> <!-- L-Coin -->
+		<game gameCount="1" costCount="120" />
+		<game gameCount="11" costCount="1200" />
+	</roll>
+</list>

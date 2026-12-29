@@ -83,7 +83,7 @@ public class CrossEvent extends LongTimeEvent implements IXmlReader
 	{
 		CrossEventManager.getInstance().getRegularRewardsList().clear();
 		CrossEventManager.getInstance().getAdvancedRewardList().clear();
-		parseDatapackFile("data/scripts/events/CrossEvent/CrossEvent.xml");
+		parseDatapackFile("config/Eventos/CrossEvent/CrossEvent.xml");
 		final String className = getClass().getSimpleName();
 		LOGGER.info(className + ": Loaded: " + CrossEventManager.getInstance().getRegularRewardsList().size() + " normal rewards.");
 		LOGGER.info(className + ": Loaded: " + CrossEventManager.getInstance().getAdvancedRewardList().size() + " advanced rewards.");
